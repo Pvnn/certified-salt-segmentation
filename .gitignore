@@ -1,0 +1,32 @@
+# Environments
+env/
+venv/
+.env
+
+# PyCache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Data & Checkpoints (Prevent large uploads)
+data/
+checkpoints/
+*.ckpt
+*.pth
+*.pt
+*.zip
+
+# Logs (Ignore log files but keep the directory if needed)
+logs/*.log
+
+# IDE & OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# TensorBoard / PyTorch Lightning Logs
+*.tfevents.*
+lightning_logs/
+tb_logs/
+runs/

@@ -1,0 +1,14 @@
+torch>=2.0.0
+torchvision
+pytorch-lightning==2.4.0
+segmentation-models-pytorch==0.3.3
+torchmetrics
+scikit-image
+scipy
+tensorboard
+thop
+matplotlib
+opencv-python
+pyyaml
+scikit-learn
+tqdm
