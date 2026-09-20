@@ -1,4 +1,4 @@
-﻿import os
+import os
 import torch
 import yaml
 import numpy as np
@@ -96,7 +96,7 @@ def main():
         all_uncert_ens.extend(ens_epistemic)
             
         # ---------------------------------------------------------
-        # 2. MC DROPOUT INFERENCE (20 passes, 1 model)
+        # 2. MC DROPOUT INFERENCE (30 passes, 1 model)
         # ---------------------------------------------------------
         for m_layer in m1.modules():
             if m_layer.__class__.__name__.startswith('Dropout'):
@@ -104,7 +104,7 @@ def main():
                 
         mc_preds = []
         with torch.no_grad():
-            for _ in range(20):
+            for _ in range(30):
                 masks, _, _, _, _ = m1(img)
                 p = torch.softmax(masks, dim=1)[:, 1].squeeze().cpu().numpy().flatten()
                 mc_preds.append(p)
