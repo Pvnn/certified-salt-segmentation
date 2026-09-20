@@ -30,9 +30,11 @@ def sparsification_curve(errors, uncertainties, fractions):
     return np.array(curve)
 
 def main():
+    torch.manual_seed(42)
+    np.random.seed(42)
     os.makedirs('figures', exist_ok=True)
     print("="*50)
-    print(" PAPER 1: MC DROPOUT (T) ABLATION STUDY")
+    print(" PAPER 1: MC DROPOUT (T) ABLATION STUDY (FULL EVAL)")
     print("="*50)
 
     with open('src/config/saltformer_mtl.yaml') as f:
@@ -61,8 +63,7 @@ def main():
             m.train()
             
     with torch.no_grad():
-        for i, batch in enumerate(tqdm(val_loader, total=100)):
-            if i >= 100: break 
+        for i, batch in enumerate(tqdm(val_loader, total=len(val_loader))):
             
             img = batch['input'].cuda()
             mask = batch['mask'].squeeze().cpu().numpy().flatten()

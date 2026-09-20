@@ -35,9 +35,11 @@ def sparsification_curve(errors, uncertainties, fractions):
     return np.array(curve)
 
 def main():
+    torch.manual_seed(42)
+    np.random.seed(42)
     os.makedirs('figures', exist_ok=True)
     print("="*50)
-    print(" PAPER 1: DEEP ENSEMBLE vs MC DROPOUT UQ SHOWDOWN")
+    print(" PAPER 1: DEEP ENSEMBLE vs MC DROPOUT UQ SHOWDOWN (FULL EVAL)")
     print("="*50)
 
     with open('src/config/saltformer_mtl.yaml') as f:
@@ -69,8 +71,7 @@ def main():
 
     print("Extracting Predictions...")
     
-    for i, batch in enumerate(tqdm(val_loader, total=100)):
-        if i >= 100: break # Process 100 images for speed vs RAM trade-off
+    for i, batch in enumerate(tqdm(val_loader, total=len(val_loader))):
         
         img = batch['input'].cuda()
         mask = batch['mask'].squeeze().numpy().flatten()
