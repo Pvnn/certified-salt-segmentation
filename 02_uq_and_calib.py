@@ -1,4 +1,4 @@
-﻿import os
+import os
 import torch
 import yaml
 import numpy as np
@@ -13,7 +13,7 @@ from src.mt_module import MultiTaskModule
 # ONFIGURATION
 
 CHECKPOINT_PATH = r"checkpoints\mit_b0-baseline-epoch=43-val_mAP=0.8375.ckpt"
-MC_SAMPLES = 20
+MC_SAMPLES = 30
 NUM_BINS = 10
 
 def calc_entropy(p):
@@ -129,8 +129,8 @@ def main():
             all_y_prob_standard.extend(flat_seg[idx])
             all_y_prob_fused.extend(flat_fused[idx])
             
-            # Save 1 visual decomposition example
-            if not saved_visual and np.sum(mask) > 1500:
+            # Save 1 visual decomposition example (Hardcoded optimal visualization crop)
+            if not saved_visual and i == 28:
                 # 1. Total Uncertainty (Predictive Entropy)
                 total_uq = calc_entropy(mean_seg)
                 

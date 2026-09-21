@@ -1,4 +1,4 @@
-﻿import os
+import os
 import torch
 import yaml
 import numpy as np
@@ -13,7 +13,7 @@ from src.mt_module import MultiTaskModule
 from src.utils.logger import setup_logging
 
 CHECKPOINT_PATH = r"checkpoints\mit_b0-baseline-epoch=43-val_mAP=0.8375.ckpt"
-MC_SAMPLES = 20
+MC_SAMPLES = 30
 NUM_IMAGES = 100  # Subset to save RAM/time but enough for statistical significance
 
 def calc_entropy(p):
