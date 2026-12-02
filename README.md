@@ -111,3 +111,7 @@ variation.
 ## Citation
 
 The citation will be added when the paper is published.
+
+## License
+
+MIT, see [LICENSE](LICENSE). The TGS and F3 data keep their own terms.
