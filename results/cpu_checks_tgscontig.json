@@ -1,0 +1,77 @@
+{
+  "order_check_coverage_correlation": 0.9999693606689449,
+  "n_windows": 351,
+  "contiguous_alarm_rate": 0.1282051282051282,
+  "contiguous_wilson95": [
+    0.09721262924410451,
+    0.16724790751370516
+  ],
+  "random_alarm_rate": 0.002,
+  "random_wilson95": [
+    0.000548632102457155,
+    0.007262958889587807
+  ],
+  "depth_range_per_window_mean": 90.91168091168092,
+  "depth_range_all": 894.0,
+  "surveys_of_random_windows": {
+    "10": {
+      "per_batch_0.01": {
+        "n_surveys": 1000,
+        "alarms": 762,
+        "rate": 0.762,
+        "wilson95": [
+          0.7346338110423086,
+          0.7873608940984228
+        ]
+      },
+      "bonferroni_0.01/10": {
+        "n_surveys": 1000,
+        "alarms": 0,
+        "rate": 0.0,
+        "wilson95": [
+          0.0,
+          0.003826898586390522
+        ]
+      },
+      "two_consecutive_0.01": {
+        "n_surveys": 1000,
+        "alarms": 125,
+        "rate": 0.125,
+        "wilson95": [
+          0.10592590591609449,
+          0.14694426802369845
+        ]
+      }
+    },
+    "20": {
+      "per_batch_0.01": {
+        "n_surveys": 500,
+        "alarms": 473,
+        "rate": 0.946,
+        "wilson95": [
+          0.9225729387555679,
+          0.9626259015148662
+        ]
+      },
+      "bonferroni_0.01/20": {
+        "n_surveys": 500,
+        "alarms": 0,
+        "rate": 0.0,
+        "wilson95": [
+          0.0,
+          0.007624618530903363
+        ]
+      },
+      "two_consecutive_0.01": {
+        "n_surveys": 500,
+        "alarms": 124,
+        "rate": 0.248,
+        "wilson95": [
+          0.21216358811767894,
+          0.28767921962189635
+        ]
+      }
+    }
+  },
+  "definitions": "Further CPU analyses (F3 after adaptation, RCPS confidence level, re-splits, workload). No GPU; reads cached outputs only.\n\nParts (run one at a time: python e51_cpu_checks.py <part>; each writes results/cpu_checks_<part>.json):\n  f3        from the e34 re-run per-tile outputs (results/cache/v2_mtl_cnaug_long/f3_blocked_tiles,\n            protocol P, K = 80 / 100, three draws each; the re-run reproduces the published\n            ranges, see results/f3_blocked_rerun_*.json):\n              monitor after adaptation (reference = calibration half, four statistics, KS,\n                  Bonferroni, level 0.01, as e34) on held-out batches of n = 10 / 25 consecutive\n                  tiles in survey order (volume, inline, lateral, depth) against random batches\n              sections per draw (fine-tune / calibration / held-out); RCPS at alpha 0.10 with\n                  delta 0.05 / 0.10 / 0.20: threshold, held-out missed salt and precision, and over\n                  R = 200 block resplits of the non-fine-tuning tiles the share above alpha (Wilson)\n              section-level RCPS with every test-volume inline section not used for fine-tuning\n                  as calibration: number of salt sections, threshold; minimum number of units the\n                  Hoeffding-Bentkus bound needs at zero loss\n              model vs image-blind depth prior (e38 construction) on held-out tiles by depth\n                  offset (0 / 77 / 154): missed salt, precision, area at each one's RCPS threshold;\n                  pixel AUROC of the model within 10-sample depth bins (the prior is constant within\n                  a bin, AUROC 0.5)\n  tgsdelta  on TGS: RCPS alpha 0.10 at delta 0.05 / 0.10 / 0.20, original protocol (validation ->\n            test) and clean protocol (calibration -> test); missed salt with 95% percentile\n            image-bootstrap interval, precision, mAP\n  resplits  clean protocol, models fixed: 1000 random re-splits of the 700 calibration + test images\n            into 300 calibration and 400 test; RCPS and CRC alpha 0.10: share of re-splits with test\n            missed salt above alpha (Wilson), threshold, missed salt, precision (2.5 / 50 / 97.5\n            percentiles); mAP on the first 200 re-splits\n  workload  per 1000 TGS test tiles at the certified threshold (original and clean):\n            tiles with predicted salt, false-salt pixels per tile and per flagged tile; referral of\n            the 10% most uncertain tiles (ensemble entropy): missed salt, false salt and mAP on the\n            accepted 90%; F3 after adaptation (K = 100) per held-out section\n  tgscontig on TGS: clean-protocol test tiles ordered by their TGS depth value; MMD monitor\n            (e42, reference = calibration part) on all windows of 50 consecutive tiles vs random\n            batches; surveys of 20 windows drawn at random starts (two-in-a-row rule)\n  f3counts  F3 tile counts per depth offset, salt and salt-free\nIntervals: Wilson 95% for rates, percentile bootstrap 95% for means.\n"
+}

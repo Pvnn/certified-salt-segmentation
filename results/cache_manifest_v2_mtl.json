@@ -1,0 +1,115 @@
+{
+  "set": "v2_mtl",
+  "members": [
+    "mtl_seed0",
+    "mtl_seed1",
+    "mtl_seed2"
+  ],
+  "primary": "mtl_seed0",
+  "splits": {
+    "val": {
+      "mask": [
+        360,
+        128,
+        128
+      ],
+      "sdm_det": [
+        360,
+        128,
+        128
+      ],
+      "sdm_mc_mean": [
+        360,
+        128,
+        128
+      ],
+      "z_mc": [
+        360,
+        30,
+        128,
+        128
+      ],
+      "z_det_mtl_seed0": [
+        360,
+        128,
+        128
+      ],
+      "z_det_mtl_seed1": [
+        360,
+        128,
+        128
+      ],
+      "z_det_mtl_seed2": [
+        360,
+        128,
+        128
+      ]
+    },
+    "test": {
+      "mask": [
+        400,
+        128,
+        128
+      ],
+      "sdm_det": [
+        400,
+        128,
+        128
+      ],
+      "sdm_mc_mean": [
+        400,
+        128,
+        128
+      ],
+      "z_mc": [
+        400,
+        30,
+        128,
+        128
+      ],
+      "z_det_mtl_seed0": [
+        400,
+        128,
+        128
+      ],
+      "z_det_mtl_seed1": [
+        400,
+        128,
+        128
+      ],
+      "z_det_mtl_seed2": [
+        400,
+        128,
+        128
+      ]
+    }
+  },
+  "provenance": {
+    "script": "eval\\e01_cache_predictions.py",
+    "timestamp_utc": "2026-10-29T16:05:06+00:00",
+    "git": {
+      "commit": "677c38c170db6723f5e76eb3850b84a5280938e8",
+      "dirty": true
+    },
+    "seed": 0,
+    "python": "3.13.0",
+    "torch": "2.6.0+cu124",
+    "cuda": "12.4",
+    "gpu": "NVIDIA GeForce RTX 4050 Laptop GPU",
+    "mc_passes": 30,
+    "checkpoints": {
+      "mtl_seed0": {
+        "path": "mtl_seed0-epoch=43-val_mAP=0.7972.ckpt",
+        "sha256": "36c837f08ca44a9ad977be113de7067fe3a0a19dea97eb9e14c8687415b4428d"
+      },
+      "mtl_seed1": {
+        "path": "mtl_seed1-epoch=42-val_mAP=0.8281.ckpt",
+        "sha256": "86758a6afd68e1753db870b47ecfde8bb03c645892e2cee6227972315588c3fc"
+      },
+      "mtl_seed2": {
+        "path": "mtl_seed2-epoch=23-val_mAP=0.7997.ckpt",
+        "sha256": "c06c5faac15f30d837ad5361e1e7e09ccf61e3e01bda3870c796e3a22e843dc5"
+      }
+    }
+  }
+}

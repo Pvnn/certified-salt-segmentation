@@ -1,0 +1,115 @@
+{
+  "set": "v2_mtl_svls_long",
+  "members": [
+    "mtl_svls_long_seed0",
+    "mtl_svls_long_seed1",
+    "mtl_svls_long_seed2"
+  ],
+  "primary": "mtl_svls_long_seed0",
+  "splits": {
+    "val": {
+      "mask": [
+        360,
+        128,
+        128
+      ],
+      "sdm_det": [
+        360,
+        128,
+        128
+      ],
+      "sdm_mc_mean": [
+        360,
+        128,
+        128
+      ],
+      "z_mc": [
+        360,
+        30,
+        128,
+        128
+      ],
+      "z_det_mtl_svls_long_seed0": [
+        360,
+        128,
+        128
+      ],
+      "z_det_mtl_svls_long_seed1": [
+        360,
+        128,
+        128
+      ],
+      "z_det_mtl_svls_long_seed2": [
+        360,
+        128,
+        128
+      ]
+    },
+    "test": {
+      "mask": [
+        400,
+        128,
+        128
+      ],
+      "sdm_det": [
+        400,
+        128,
+        128
+      ],
+      "sdm_mc_mean": [
+        400,
+        128,
+        128
+      ],
+      "z_mc": [
+        400,
+        30,
+        128,
+        128
+      ],
+      "z_det_mtl_svls_long_seed0": [
+        400,
+        128,
+        128
+      ],
+      "z_det_mtl_svls_long_seed1": [
+        400,
+        128,
+        128
+      ],
+      "z_det_mtl_svls_long_seed2": [
+        400,
+        128,
+        128
+      ]
+    }
+  },
+  "provenance": {
+    "script": "eval\\e01_cache_predictions.py",
+    "timestamp_utc": "2026-10-31T03:04:17+00:00",
+    "git": {
+      "commit": "677c38c170db6723f5e76eb3850b84a5280938e8",
+      "dirty": true
+    },
+    "seed": 0,
+    "python": "3.13.0",
+    "torch": "2.6.0+cu124",
+    "cuda": "12.4",
+    "gpu": "NVIDIA GeForce RTX 4050 Laptop GPU",
+    "mc_passes": 30,
+    "checkpoints": {
+      "mtl_svls_long_seed0": {
+        "path": "mtl_svls_long_seed0-epoch=52-val_mAP=0.8228.ckpt",
+        "sha256": "d524dd8921ce729818fc81a1276b6c96143e8a8a29645b4b4edcf5eaee56e215"
+      },
+      "mtl_svls_long_seed1": {
+        "path": "mtl_svls_long_seed1-epoch=48-val_mAP=0.8264.ckpt",
+        "sha256": "95af318749b1ff3f62c33ed934fedb981f33dcdfae7f449ea8146eb38d6ccbb2"
+      },
+      "mtl_svls_long_seed2": {
+        "path": "mtl_svls_long_seed2-epoch=60-val_mAP=0.8439.ckpt",
+        "sha256": "d0691659e5fb20d579a27814d475eb229dc044c582d8f240afcf30e490186fd9"
+      }
+    }
+  }
+}

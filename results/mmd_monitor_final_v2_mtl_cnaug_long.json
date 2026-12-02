@@ -1,0 +1,1558 @@
+{
+  "set": "v2_mtl_cnaug_long",
+  "statistics": [
+    "maha",
+    "gda",
+    "knn",
+    "amplitude",
+    "ens_mi",
+    "ens_entropy",
+    "pred_share"
+  ],
+  "n": 50,
+  "level": 0.01,
+  "permutations": 200,
+  "permutations_refined": 2000,
+  "seed": 42,
+  "gamma": 0.12339788407725558,
+  "n_reference": 360,
+  "per_batch": {
+    "clean": {
+      "n_batches": 1000,
+      "alarms": 18,
+      "rate": 0.018,
+      "wilson95": [
+        0.011415645858738454,
+        0.02827348437854201
+      ],
+      "pool_bootstrap": {
+        "n_pools": 200,
+        "batches_per_pool": 200,
+        "mean": 0.024475000000000004,
+        "ci95": [
+          0.0,
+          0.08512500000000003
+        ]
+      }
+    },
+    "conditions": [
+      {
+        "label": "legacy_band",
+        "verdict": "inconclusive",
+        "missed_salt": 0.07817785649341971,
+        "missed_ci95": [
+          0.053798628927638405,
+          0.10631224209904032
+        ],
+        "n_batches": 500,
+        "alarms": 500,
+        "rate": 1.0,
+        "alarm_rate": 1.0,
+        "wilson95": [
+          0.9923753814690964,
+          0.9999999999999999
+        ],
+        "e35_ks7_rate": 1.0
+      },
+      {
+        "label": "dead_traces",
+        "verdict": "holds",
+        "missed_salt": 0.06713205351597691,
+        "missed_ci95": [
+          0.04273466936763997,
+          0.09254992994318956
+        ],
+        "n_batches": 500,
+        "alarms": 500,
+        "rate": 1.0,
+        "alarm_rate": 1.0,
+        "wilson95": [
+          0.9923753814690964,
+          0.9999999999999999
+        ],
+        "e35_ks7_rate": 1.0
+      },
+      {
+        "label": "shadow_zone",
+        "verdict": "inconclusive",
+        "missed_salt": 0.09825048434401126,
+        "missed_ci95": [
+          0.07022530080780831,
+          0.1285305577471295
+        ],
+        "n_batches": 500,
+        "alarms": 500,
+        "rate": 1.0,
+        "alarm_rate": 1.0,
+        "wilson95": [
+          0.9923753814690964,
+          0.9999999999999999
+        ],
+        "e35_ks7_rate": 1.0
+      },
+      {
+        "label": "footprint",
+        "verdict": "inconclusive",
+        "missed_salt": 0.11056995998091504,
+        "missed_ci95": [
+          0.0797679589280567,
+          0.14447515367310365
+        ],
+        "n_batches": 500,
+        "alarms": 500,
+        "rate": 1.0,
+        "alarm_rate": 1.0,
+        "wilson95": [
+          0.9923753814690964,
+          0.9999999999999999
+        ],
+        "e35_ks7_rate": 1.0
+      },
+      {
+        "label": "coherent_noise",
+        "verdict": "broken",
+        "missed_salt": 0.14234113733654957,
+        "missed_ci95": [
+          0.10823980820057705,
+          0.1799199279839952
+        ],
+        "n_batches": 500,
+        "alarms": 500,
+        "rate": 1.0,
+        "alarm_rate": 1.0,
+        "wilson95": [
+          0.9923753814690964,
+          0.9999999999999999
+        ],
+        "e35_ks7_rate": 1.0
+      },
+      {
+        "label": "random_noise",
+        "verdict": "broken",
+        "missed_salt": 0.5173366974422156,
+        "missed_ci95": [
+          0.45922325532872277,
+          0.5756271425708506
+        ],
+        "n_batches": 500,
+        "alarms": 500,
+        "rate": 1.0,
+        "alarm_rate": 1.0,
+        "wilson95": [
+          0.9923753814690964,
+          0.9999999999999999
+        ],
+        "e35_ks7_rate": 1.0
+      },
+      {
+        "label": "coherent A=0.025 L=5",
+        "verdict": "broken",
+        "missed_salt": 0.14400581073359142,
+        "missed_ci95": [
+          0.10673652198674612,
+          0.18210310594852105
+        ],
+        "n_batches": 500,
+        "alarms": 495,
+        "rate": 0.99,
+        "alarm_rate": 0.99,
+        "wilson95": [
+          0.976806564621235,
+          0.9957213092184797
+        ],
+        "e35_ks7_rate": 0.882
+      },
+      {
+        "label": "coherent A=0.05 L=5",
+        "verdict": "inconclusive",
+        "missed_salt": 0.1272326465719706,
+        "missed_ci95": [
+          0.09401998986428346,
+          0.16532532616080306
+        ],
+        "n_batches": 500,
+        "alarms": 500,
+        "rate": 1.0,
+        "alarm_rate": 1.0,
+        "wilson95": [
+          0.9923753814690964,
+          0.9999999999999999
+        ],
+        "e35_ks7_rate": 1.0
+      },
+      {
+        "label": "coherent A=0.1 L=5",
+        "verdict": "inconclusive",
+        "missed_salt": 0.10888736078985287,
+        "missed_ci95": [
+          0.07745400819540044,
+          0.14249388601032217
+        ],
+        "n_batches": 500,
+        "alarms": 500,
+        "rate": 1.0,
+        "alarm_rate": 1.0,
+        "wilson95": [
+          0.9923753814690964,
+          0.9999999999999999
+        ],
+        "e35_ks7_rate": 1.0
+      },
+      {
+        "label": "coherent A=0.15 L=5",
+        "verdict": "inconclusive",
+        "missed_salt": 0.10373768160516852,
+        "missed_ci95": [
+          0.07195312755785523,
+          0.13860704839594146
+        ],
+        "n_batches": 500,
+        "alarms": 500,
+        "rate": 1.0,
+        "alarm_rate": 1.0,
+        "wilson95": [
+          0.9923753814690964,
+          0.9999999999999999
+        ],
+        "e35_ks7_rate": 1.0
+      },
+      {
+        "label": "coherent A=0.2 L=5",
+        "verdict": "inconclusive",
+        "missed_salt": 0.10182517858394331,
+        "missed_ci95": [
+          0.0702848004976291,
+          0.1361022639849047
+        ],
+        "n_batches": 500,
+        "alarms": 500,
+        "rate": 1.0,
+        "alarm_rate": 1.0,
+        "wilson95": [
+          0.9923753814690964,
+          0.9999999999999999
+        ],
+        "e35_ks7_rate": 1.0
+      },
+      {
+        "label": "coherent A=0.3 L=5",
+        "verdict": "broken",
+        "missed_salt": 0.2755131263467978,
+        "missed_ci95": [
+          0.22675974400523966,
+          0.32464553346000513
+        ],
+        "n_batches": 500,
+        "alarms": 500,
+        "rate": 1.0,
+        "alarm_rate": 1.0,
+        "wilson95": [
+          0.9923753814690964,
+          0.9999999999999999
+        ],
+        "e35_ks7_rate": 1.0
+      },
+      {
+        "label": "coherent A=0.025 L=10",
+        "verdict": "broken",
+        "missed_salt": 0.14978911720258942,
+        "missed_ci95": [
+          0.1104569861438298,
+          0.19221497312332977
+        ],
+        "n_batches": 500,
+        "alarms": 296,
+        "rate": 0.592,
+        "alarm_rate": 0.592,
+        "wilson95": [
+          0.5483787038455701,
+          0.6342183663447436
+        ],
+        "e35_ks7_rate": 0.464
+      },
+      {
+        "label": "coherent A=0.05 L=10",
+        "verdict": "broken",
+        "missed_salt": 0.1540162926074466,
+        "missed_ci95": [
+          0.11620482358873752,
+          0.19485088490314093
+        ],
+        "n_batches": 500,
+        "alarms": 491,
+        "rate": 0.982,
+        "alarm_rate": 0.982,
+        "wilson95": [
+          0.9661479527879661,
+          0.9905019149482431
+        ],
+        "e35_ks7_rate": 0.886
+      },
+      {
+        "label": "coherent A=0.1 L=10",
+        "verdict": "broken",
+        "missed_salt": 0.15206402748939546,
+        "missed_ci95": [
+          0.11458306262473149,
+          0.19091563277145232
+        ],
+        "n_batches": 500,
+        "alarms": 500,
+        "rate": 1.0,
+        "alarm_rate": 1.0,
+        "wilson95": [
+          0.9923753814690964,
+          0.9999999999999999
+        ],
+        "e35_ks7_rate": 1.0
+      },
+      {
+        "label": "coherent A=0.15 L=10",
+        "verdict": "broken",
+        "missed_salt": 0.14495905868909273,
+        "missed_ci95": [
+          0.10784251382774251,
+          0.18593773115723441
+        ],
+        "n_batches": 500,
+        "alarms": 500,
+        "rate": 1.0,
+        "alarm_rate": 1.0,
+        "wilson95": [
+          0.9923753814690964,
+          0.9999999999999999
+        ],
+        "e35_ks7_rate": 1.0
+      },
+      {
+        "label": "coherent A=0.2 L=10",
+        "verdict": "broken",
+        "missed_salt": 0.16974661896823828,
+        "missed_ci95": [
+          0.13005434374335315,
+          0.2120928670818989
+        ],
+        "n_batches": 500,
+        "alarms": 500,
+        "rate": 1.0,
+        "alarm_rate": 1.0,
+        "wilson95": [
+          0.9923753814690964,
+          0.9999999999999999
+        ],
+        "e35_ks7_rate": 1.0
+      },
+      {
+        "label": "coherent A=0.3 L=10",
+        "verdict": "broken",
+        "missed_salt": 0.28138470996974496,
+        "missed_ci95": [
+          0.23465323441193295,
+          0.3333349134067589
+        ],
+        "n_batches": 500,
+        "alarms": 500,
+        "rate": 1.0,
+        "alarm_rate": 1.0,
+        "wilson95": [
+          0.9923753814690964,
+          0.9999999999999999
+        ],
+        "e35_ks7_rate": 1.0
+      },
+      {
+        "label": "coherent A=0.025 L=20",
+        "verdict": "inconclusive",
+        "missed_salt": 0.08275515085541678,
+        "missed_ci95": [
+          0.053237290017973914,
+          0.11346156763416682
+        ],
+        "n_batches": 500,
+        "alarms": 0,
+        "rate": 0.0,
+        "alarm_rate": 0.0,
+        "wilson95": [
+          0.0,
+          0.007624618530903363
+        ],
+        "e35_ks7_rate": 0.016
+      },
+      {
+        "label": "coherent A=0.05 L=20",
+        "verdict": "inconclusive",
+        "missed_salt": 0.08266179675194137,
+        "missed_ci95": [
+          0.055365195396911655,
+          0.11308956084349733
+        ],
+        "n_batches": 500,
+        "alarms": 7,
+        "rate": 0.014,
+        "alarm_rate": 0.014,
+        "wilson95": [
+          0.006797703071787358,
+          0.02861342614025071
+        ],
+        "e35_ks7_rate": 0.008
+      },
+      {
+        "label": "coherent A=0.1 L=20",
+        "verdict": "inconclusive",
+        "missed_salt": 0.0940393150396693,
+        "missed_ci95": [
+          0.06486675416804562,
+          0.12526000127309114
+        ],
+        "n_batches": 500,
+        "alarms": 29,
+        "rate": 0.058,
+        "alarm_rate": 0.058,
+        "wilson95": [
+          0.040683464783922846,
+          0.08205669799739573
+        ],
+        "e35_ks7_rate": 0.662
+      },
+      {
+        "label": "coherent A=0.15 L=20",
+        "verdict": "inconclusive",
+        "missed_salt": 0.10781525296140693,
+        "missed_ci95": [
+          0.07550422153653007,
+          0.14192230625200294
+        ],
+        "n_batches": 500,
+        "alarms": 213,
+        "rate": 0.426,
+        "alarm_rate": 0.426,
+        "wilson95": [
+          0.38338181137240096,
+          0.4697466321701727
+        ],
+        "e35_ks7_rate": 1.0
+      },
+      {
+        "label": "coherent A=0.2 L=20",
+        "verdict": "inconclusive",
+        "missed_salt": 0.10347492585654552,
+        "missed_ci95": [
+          0.07193615782700467,
+          0.13544758853668976
+        ],
+        "n_batches": 500,
+        "alarms": 493,
+        "rate": 0.986,
+        "alarm_rate": 0.986,
+        "wilson95": [
+          0.9713865738597492,
+          0.9932022969282127
+        ],
+        "e35_ks7_rate": 1.0
+      },
+      {
+        "label": "coherent A=0.3 L=20",
+        "verdict": "broken",
+        "missed_salt": 0.15619179852939585,
+        "missed_ci95": [
+          0.11755377090861982,
+          0.1956348299039066
+        ],
+        "n_batches": 500,
+        "alarms": 500,
+        "rate": 1.0,
+        "alarm_rate": 1.0,
+        "wilson95": [
+          0.9923753814690964,
+          0.9999999999999999
+        ],
+        "e35_ks7_rate": 1.0
+      }
+    ],
+    "by_verdict": {
+      "broken": {
+        "n_conditions": 11,
+        "mean_alarm_rate": 0.9603636363636364,
+        "min_alarm_rate": 0.592,
+        "n_rate_ge_0.9": 10,
+        "conditions": [
+          "coherent_noise",
+          "random_noise",
+          "coherent A=0.025 L=5",
+          "coherent A=0.3 L=5",
+          "coherent A=0.025 L=10",
+          "coherent A=0.05 L=10",
+          "coherent A=0.1 L=10",
+          "coherent A=0.15 L=10",
+          "coherent A=0.2 L=10",
+          "coherent A=0.3 L=10",
+          "coherent A=0.3 L=20"
+        ]
+      },
+      "inconclusive": {
+        "n_conditions": 12,
+        "mean_alarm_rate": 0.707,
+        "min_alarm_rate": 0.0,
+        "n_rate_ge_0.9": 8,
+        "conditions": [
+          "legacy_band",
+          "shadow_zone",
+          "footprint",
+          "coherent A=0.05 L=5",
+          "coherent A=0.1 L=5",
+          "coherent A=0.15 L=5",
+          "coherent A=0.2 L=5",
+          "coherent A=0.025 L=20",
+          "coherent A=0.05 L=20",
+          "coherent A=0.1 L=20",
+          "coherent A=0.15 L=20",
+          "coherent A=0.2 L=20"
+        ]
+      },
+      "holds": {
+        "n_conditions": 1,
+        "mean_alarm_rate": 1.0,
+        "min_alarm_rate": 1.0,
+        "n_rate_ge_0.9": 1,
+        "conditions": [
+          "dead_traces"
+        ]
+      }
+    }
+  },
+  "survey": {
+    "clean": {
+      "10": {
+        "per_batch_0.01": {
+          "n_surveys": 1000,
+          "alarms": 95,
+          "rate": 0.095,
+          "wilson95": [
+            0.07834495566471479,
+            0.11475483219026154
+          ]
+        },
+        "bonferroni_0.01/10": {
+          "n_surveys": 1000,
+          "alarms": 18,
+          "rate": 0.018,
+          "wilson95": [
+            0.011415645858738454,
+            0.02827348437854201
+          ]
+        },
+        "two_consecutive_0.01": {
+          "n_surveys": 1000,
+          "alarms": 1,
+          "rate": 0.001,
+          "wilson95": [
+            0.0001765418290572713,
+            0.0056427029601604705
+          ]
+        }
+      },
+      "20": {
+        "per_batch_0.01": {
+          "n_surveys": 500,
+          "alarms": 91,
+          "rate": 0.182,
+          "wilson95": [
+            0.15064591449727432,
+            0.21820334288838023
+          ]
+        },
+        "bonferroni_0.01/20": {
+          "n_surveys": 500,
+          "alarms": 10,
+          "rate": 0.02,
+          "wilson95": [
+            0.010899065235569357,
+            0.03642056855409787
+          ]
+        },
+        "two_consecutive_0.01": {
+          "n_surveys": 500,
+          "alarms": 1,
+          "rate": 0.002,
+          "wilson95": [
+            0.000353127309584542,
+            0.011240992747195207
+          ]
+        }
+      }
+    },
+    "harmful": {
+      "coherent_noise": {
+        "10": {
+          "per_batch_0.01": {
+            "n_surveys": 200,
+            "alarms": 200,
+            "rate": 1.0,
+            "wilson95": [
+              0.9811539940816791,
+              1.0
+            ],
+            "mean_delay_batches": 1.0,
+            "median_delay_batches": 1.0,
+            "mean_delay_tiles": 50.0
+          },
+          "bonferroni_0.01/10": {
+            "n_surveys": 200,
+            "alarms": 200,
+            "rate": 1.0,
+            "wilson95": [
+              0.9811539940816791,
+              1.0
+            ],
+            "mean_delay_batches": 1.0,
+            "median_delay_batches": 1.0,
+            "mean_delay_tiles": 50.0
+          },
+          "two_consecutive_0.01": {
+            "n_surveys": 200,
+            "alarms": 200,
+            "rate": 1.0,
+            "wilson95": [
+              0.9811539940816791,
+              1.0
+            ],
+            "mean_delay_batches": 2.0,
+            "median_delay_batches": 2.0,
+            "mean_delay_tiles": 100.0
+          }
+        },
+        "20": {
+          "per_batch_0.01": {
+            "n_surveys": 100,
+            "alarms": 100,
+            "rate": 1.0,
+            "wilson95": [
+              0.9630051925239981,
+              0.9999999999999999
+            ],
+            "mean_delay_batches": 1.0,
+            "median_delay_batches": 1.0,
+            "mean_delay_tiles": 50.0
+          },
+          "bonferroni_0.01/20": {
+            "n_surveys": 100,
+            "alarms": 100,
+            "rate": 1.0,
+            "wilson95": [
+              0.9630051925239981,
+              0.9999999999999999
+            ],
+            "mean_delay_batches": 1.0,
+            "median_delay_batches": 1.0,
+            "mean_delay_tiles": 50.0
+          },
+          "two_consecutive_0.01": {
+            "n_surveys": 100,
+            "alarms": 100,
+            "rate": 1.0,
+            "wilson95": [
+              0.9630051925239981,
+              0.9999999999999999
+            ],
+            "mean_delay_batches": 2.0,
+            "median_delay_batches": 2.0,
+            "mean_delay_tiles": 100.0
+          }
+        }
+      },
+      "random_noise": {
+        "10": {
+          "per_batch_0.01": {
+            "n_surveys": 200,
+            "alarms": 200,
+            "rate": 1.0,
+            "wilson95": [
+              0.9811539940816791,
+              1.0
+            ],
+            "mean_delay_batches": 1.0,
+            "median_delay_batches": 1.0,
+            "mean_delay_tiles": 50.0
+          },
+          "bonferroni_0.01/10": {
+            "n_surveys": 200,
+            "alarms": 200,
+            "rate": 1.0,
+            "wilson95": [
+              0.9811539940816791,
+              1.0
+            ],
+            "mean_delay_batches": 1.0,
+            "median_delay_batches": 1.0,
+            "mean_delay_tiles": 50.0
+          },
+          "two_consecutive_0.01": {
+            "n_surveys": 200,
+            "alarms": 200,
+            "rate": 1.0,
+            "wilson95": [
+              0.9811539940816791,
+              1.0
+            ],
+            "mean_delay_batches": 2.0,
+            "median_delay_batches": 2.0,
+            "mean_delay_tiles": 100.0
+          }
+        },
+        "20": {
+          "per_batch_0.01": {
+            "n_surveys": 100,
+            "alarms": 100,
+            "rate": 1.0,
+            "wilson95": [
+              0.9630051925239981,
+              0.9999999999999999
+            ],
+            "mean_delay_batches": 1.0,
+            "median_delay_batches": 1.0,
+            "mean_delay_tiles": 50.0
+          },
+          "bonferroni_0.01/20": {
+            "n_surveys": 100,
+            "alarms": 100,
+            "rate": 1.0,
+            "wilson95": [
+              0.9630051925239981,
+              0.9999999999999999
+            ],
+            "mean_delay_batches": 1.0,
+            "median_delay_batches": 1.0,
+            "mean_delay_tiles": 50.0
+          },
+          "two_consecutive_0.01": {
+            "n_surveys": 100,
+            "alarms": 100,
+            "rate": 1.0,
+            "wilson95": [
+              0.9630051925239981,
+              0.9999999999999999
+            ],
+            "mean_delay_batches": 2.0,
+            "median_delay_batches": 2.0,
+            "mean_delay_tiles": 100.0
+          }
+        }
+      },
+      "coherent A=0.025 L=5": {
+        "10": {
+          "per_batch_0.01": {
+            "n_surveys": 200,
+            "alarms": 200,
+            "rate": 1.0,
+            "wilson95": [
+              0.9811539940816791,
+              1.0
+            ],
+            "mean_delay_batches": 1.005,
+            "median_delay_batches": 1.0,
+            "mean_delay_tiles": 50.24999999999999
+          },
+          "bonferroni_0.01/10": {
+            "n_surveys": 200,
+            "alarms": 200,
+            "rate": 1.0,
+            "wilson95": [
+              0.9811539940816791,
+              1.0
+            ],
+            "mean_delay_batches": 1.125,
+            "median_delay_batches": 1.0,
+            "mean_delay_tiles": 56.25
+          },
+          "two_consecutive_0.01": {
+            "n_surveys": 200,
+            "alarms": 200,
+            "rate": 1.0,
+            "wilson95": [
+              0.9811539940816791,
+              1.0
+            ],
+            "mean_delay_batches": 2.065,
+            "median_delay_batches": 2.0,
+            "mean_delay_tiles": 103.25
+          }
+        },
+        "20": {
+          "per_batch_0.01": {
+            "n_surveys": 100,
+            "alarms": 100,
+            "rate": 1.0,
+            "wilson95": [
+              0.9630051925239981,
+              0.9999999999999999
+            ],
+            "mean_delay_batches": 1.0,
+            "median_delay_batches": 1.0,
+            "mean_delay_tiles": 50.0
+          },
+          "bonferroni_0.01/20": {
+            "n_surveys": 100,
+            "alarms": 100,
+            "rate": 1.0,
+            "wilson95": [
+              0.9630051925239981,
+              0.9999999999999999
+            ],
+            "mean_delay_batches": 1.26,
+            "median_delay_batches": 1.0,
+            "mean_delay_tiles": 63.0
+          },
+          "two_consecutive_0.01": {
+            "n_surveys": 100,
+            "alarms": 100,
+            "rate": 1.0,
+            "wilson95": [
+              0.9630051925239981,
+              0.9999999999999999
+            ],
+            "mean_delay_batches": 2.08,
+            "median_delay_batches": 2.0,
+            "mean_delay_tiles": 104.0
+          }
+        }
+      },
+      "coherent A=0.3 L=5": {
+        "10": {
+          "per_batch_0.01": {
+            "n_surveys": 200,
+            "alarms": 200,
+            "rate": 1.0,
+            "wilson95": [
+              0.9811539940816791,
+              1.0
+            ],
+            "mean_delay_batches": 1.0,
+            "median_delay_batches": 1.0,
+            "mean_delay_tiles": 50.0
+          },
+          "bonferroni_0.01/10": {
+            "n_surveys": 200,
+            "alarms": 200,
+            "rate": 1.0,
+            "wilson95": [
+              0.9811539940816791,
+              1.0
+            ],
+            "mean_delay_batches": 1.0,
+            "median_delay_batches": 1.0,
+            "mean_delay_tiles": 50.0
+          },
+          "two_consecutive_0.01": {
+            "n_surveys": 200,
+            "alarms": 200,
+            "rate": 1.0,
+            "wilson95": [
+              0.9811539940816791,
+              1.0
+            ],
+            "mean_delay_batches": 2.0,
+            "median_delay_batches": 2.0,
+            "mean_delay_tiles": 100.0
+          }
+        },
+        "20": {
+          "per_batch_0.01": {
+            "n_surveys": 100,
+            "alarms": 100,
+            "rate": 1.0,
+            "wilson95": [
+              0.9630051925239981,
+              0.9999999999999999
+            ],
+            "mean_delay_batches": 1.0,
+            "median_delay_batches": 1.0,
+            "mean_delay_tiles": 50.0
+          },
+          "bonferroni_0.01/20": {
+            "n_surveys": 100,
+            "alarms": 100,
+            "rate": 1.0,
+            "wilson95": [
+              0.9630051925239981,
+              0.9999999999999999
+            ],
+            "mean_delay_batches": 1.0,
+            "median_delay_batches": 1.0,
+            "mean_delay_tiles": 50.0
+          },
+          "two_consecutive_0.01": {
+            "n_surveys": 100,
+            "alarms": 100,
+            "rate": 1.0,
+            "wilson95": [
+              0.9630051925239981,
+              0.9999999999999999
+            ],
+            "mean_delay_batches": 2.0,
+            "median_delay_batches": 2.0,
+            "mean_delay_tiles": 100.0
+          }
+        }
+      },
+      "coherent A=0.025 L=10": {
+        "10": {
+          "per_batch_0.01": {
+            "n_surveys": 200,
+            "alarms": 200,
+            "rate": 1.0,
+            "wilson95": [
+              0.9811539940816791,
+              1.0
+            ],
+            "mean_delay_batches": 1.715,
+            "median_delay_batches": 1.0,
+            "mean_delay_tiles": 85.75
+          },
+          "bonferroni_0.01/10": {
+            "n_surveys": 200,
+            "alarms": 186,
+            "rate": 0.93,
+            "wilson95": [
+              0.8859442178331628,
+              0.9578482170770813
+            ],
+            "mean_delay_batches": 3.4731182795698925,
+            "median_delay_batches": 3.0,
+            "mean_delay_tiles": 173.65591397849462
+          },
+          "two_consecutive_0.01": {
+            "n_surveys": 200,
+            "alarms": 189,
+            "rate": 0.945,
+            "wilson95": [
+              0.9042120755340645,
+              0.9690149791986299
+            ],
+            "mean_delay_batches": 4.063492063492063,
+            "median_delay_batches": 3.0,
+            "mean_delay_tiles": 203.17460317460316
+          }
+        },
+        "20": {
+          "per_batch_0.01": {
+            "n_surveys": 100,
+            "alarms": 100,
+            "rate": 1.0,
+            "wilson95": [
+              0.9630051925239981,
+              0.9999999999999999
+            ],
+            "mean_delay_batches": 1.63,
+            "median_delay_batches": 1.0,
+            "mean_delay_tiles": 81.5
+          },
+          "bonferroni_0.01/20": {
+            "n_surveys": 100,
+            "alarms": 98,
+            "rate": 0.98,
+            "wilson95": [
+              0.9299868370580063,
+              0.9944981477650318
+            ],
+            "mean_delay_batches": 6.510204081632653,
+            "median_delay_batches": 5.0,
+            "mean_delay_tiles": 325.51020408163265
+          },
+          "two_consecutive_0.01": {
+            "n_surveys": 100,
+            "alarms": 100,
+            "rate": 1.0,
+            "wilson95": [
+              0.9630051925239981,
+              0.9999999999999999
+            ],
+            "mean_delay_batches": 4.36,
+            "median_delay_batches": 3.0,
+            "mean_delay_tiles": 218.00000000000003
+          }
+        }
+      },
+      "coherent A=0.05 L=10": {
+        "10": {
+          "per_batch_0.01": {
+            "n_surveys": 200,
+            "alarms": 200,
+            "rate": 1.0,
+            "wilson95": [
+              0.9811539940816791,
+              1.0
+            ],
+            "mean_delay_batches": 1.005,
+            "median_delay_batches": 1.0,
+            "mean_delay_tiles": 50.24999999999999
+          },
+          "bonferroni_0.01/10": {
+            "n_surveys": 200,
+            "alarms": 200,
+            "rate": 1.0,
+            "wilson95": [
+              0.9811539940816791,
+              1.0
+            ],
+            "mean_delay_batches": 1.18,
+            "median_delay_batches": 1.0,
+            "mean_delay_tiles": 59.0
+          },
+          "two_consecutive_0.01": {
+            "n_surveys": 200,
+            "alarms": 200,
+            "rate": 1.0,
+            "wilson95": [
+              0.9811539940816791,
+              1.0
+            ],
+            "mean_delay_batches": 2.075,
+            "median_delay_batches": 2.0,
+            "mean_delay_tiles": 103.75000000000001
+          }
+        },
+        "20": {
+          "per_batch_0.01": {
+            "n_surveys": 100,
+            "alarms": 100,
+            "rate": 1.0,
+            "wilson95": [
+              0.9630051925239981,
+              0.9999999999999999
+            ],
+            "mean_delay_batches": 1.0,
+            "median_delay_batches": 1.0,
+            "mean_delay_tiles": 50.0
+          },
+          "bonferroni_0.01/20": {
+            "n_surveys": 100,
+            "alarms": 100,
+            "rate": 1.0,
+            "wilson95": [
+              0.9630051925239981,
+              0.9999999999999999
+            ],
+            "mean_delay_batches": 1.36,
+            "median_delay_batches": 1.0,
+            "mean_delay_tiles": 68.0
+          },
+          "two_consecutive_0.01": {
+            "n_surveys": 100,
+            "alarms": 100,
+            "rate": 1.0,
+            "wilson95": [
+              0.9630051925239981,
+              0.9999999999999999
+            ],
+            "mean_delay_batches": 2.08,
+            "median_delay_batches": 2.0,
+            "mean_delay_tiles": 104.0
+          }
+        }
+      },
+      "coherent A=0.1 L=10": {
+        "10": {
+          "per_batch_0.01": {
+            "n_surveys": 200,
+            "alarms": 200,
+            "rate": 1.0,
+            "wilson95": [
+              0.9811539940816791,
+              1.0
+            ],
+            "mean_delay_batches": 1.0,
+            "median_delay_batches": 1.0,
+            "mean_delay_tiles": 50.0
+          },
+          "bonferroni_0.01/10": {
+            "n_surveys": 200,
+            "alarms": 200,
+            "rate": 1.0,
+            "wilson95": [
+              0.9811539940816791,
+              1.0
+            ],
+            "mean_delay_batches": 1.0,
+            "median_delay_batches": 1.0,
+            "mean_delay_tiles": 50.0
+          },
+          "two_consecutive_0.01": {
+            "n_surveys": 200,
+            "alarms": 200,
+            "rate": 1.0,
+            "wilson95": [
+              0.9811539940816791,
+              1.0
+            ],
+            "mean_delay_batches": 2.0,
+            "median_delay_batches": 2.0,
+            "mean_delay_tiles": 100.0
+          }
+        },
+        "20": {
+          "per_batch_0.01": {
+            "n_surveys": 100,
+            "alarms": 100,
+            "rate": 1.0,
+            "wilson95": [
+              0.9630051925239981,
+              0.9999999999999999
+            ],
+            "mean_delay_batches": 1.0,
+            "median_delay_batches": 1.0,
+            "mean_delay_tiles": 50.0
+          },
+          "bonferroni_0.01/20": {
+            "n_surveys": 100,
+            "alarms": 100,
+            "rate": 1.0,
+            "wilson95": [
+              0.9630051925239981,
+              0.9999999999999999
+            ],
+            "mean_delay_batches": 1.0,
+            "median_delay_batches": 1.0,
+            "mean_delay_tiles": 50.0
+          },
+          "two_consecutive_0.01": {
+            "n_surveys": 100,
+            "alarms": 100,
+            "rate": 1.0,
+            "wilson95": [
+              0.9630051925239981,
+              0.9999999999999999
+            ],
+            "mean_delay_batches": 2.0,
+            "median_delay_batches": 2.0,
+            "mean_delay_tiles": 100.0
+          }
+        }
+      },
+      "coherent A=0.15 L=10": {
+        "10": {
+          "per_batch_0.01": {
+            "n_surveys": 200,
+            "alarms": 200,
+            "rate": 1.0,
+            "wilson95": [
+              0.9811539940816791,
+              1.0
+            ],
+            "mean_delay_batches": 1.0,
+            "median_delay_batches": 1.0,
+            "mean_delay_tiles": 50.0
+          },
+          "bonferroni_0.01/10": {
+            "n_surveys": 200,
+            "alarms": 200,
+            "rate": 1.0,
+            "wilson95": [
+              0.9811539940816791,
+              1.0
+            ],
+            "mean_delay_batches": 1.0,
+            "median_delay_batches": 1.0,
+            "mean_delay_tiles": 50.0
+          },
+          "two_consecutive_0.01": {
+            "n_surveys": 200,
+            "alarms": 200,
+            "rate": 1.0,
+            "wilson95": [
+              0.9811539940816791,
+              1.0
+            ],
+            "mean_delay_batches": 2.0,
+            "median_delay_batches": 2.0,
+            "mean_delay_tiles": 100.0
+          }
+        },
+        "20": {
+          "per_batch_0.01": {
+            "n_surveys": 100,
+            "alarms": 100,
+            "rate": 1.0,
+            "wilson95": [
+              0.9630051925239981,
+              0.9999999999999999
+            ],
+            "mean_delay_batches": 1.0,
+            "median_delay_batches": 1.0,
+            "mean_delay_tiles": 50.0
+          },
+          "bonferroni_0.01/20": {
+            "n_surveys": 100,
+            "alarms": 100,
+            "rate": 1.0,
+            "wilson95": [
+              0.9630051925239981,
+              0.9999999999999999
+            ],
+            "mean_delay_batches": 1.0,
+            "median_delay_batches": 1.0,
+            "mean_delay_tiles": 50.0
+          },
+          "two_consecutive_0.01": {
+            "n_surveys": 100,
+            "alarms": 100,
+            "rate": 1.0,
+            "wilson95": [
+              0.9630051925239981,
+              0.9999999999999999
+            ],
+            "mean_delay_batches": 2.0,
+            "median_delay_batches": 2.0,
+            "mean_delay_tiles": 100.0
+          }
+        }
+      },
+      "coherent A=0.2 L=10": {
+        "10": {
+          "per_batch_0.01": {
+            "n_surveys": 200,
+            "alarms": 200,
+            "rate": 1.0,
+            "wilson95": [
+              0.9811539940816791,
+              1.0
+            ],
+            "mean_delay_batches": 1.0,
+            "median_delay_batches": 1.0,
+            "mean_delay_tiles": 50.0
+          },
+          "bonferroni_0.01/10": {
+            "n_surveys": 200,
+            "alarms": 200,
+            "rate": 1.0,
+            "wilson95": [
+              0.9811539940816791,
+              1.0
+            ],
+            "mean_delay_batches": 1.0,
+            "median_delay_batches": 1.0,
+            "mean_delay_tiles": 50.0
+          },
+          "two_consecutive_0.01": {
+            "n_surveys": 200,
+            "alarms": 200,
+            "rate": 1.0,
+            "wilson95": [
+              0.9811539940816791,
+              1.0
+            ],
+            "mean_delay_batches": 2.0,
+            "median_delay_batches": 2.0,
+            "mean_delay_tiles": 100.0
+          }
+        },
+        "20": {
+          "per_batch_0.01": {
+            "n_surveys": 100,
+            "alarms": 100,
+            "rate": 1.0,
+            "wilson95": [
+              0.9630051925239981,
+              0.9999999999999999
+            ],
+            "mean_delay_batches": 1.0,
+            "median_delay_batches": 1.0,
+            "mean_delay_tiles": 50.0
+          },
+          "bonferroni_0.01/20": {
+            "n_surveys": 100,
+            "alarms": 100,
+            "rate": 1.0,
+            "wilson95": [
+              0.9630051925239981,
+              0.9999999999999999
+            ],
+            "mean_delay_batches": 1.0,
+            "median_delay_batches": 1.0,
+            "mean_delay_tiles": 50.0
+          },
+          "two_consecutive_0.01": {
+            "n_surveys": 100,
+            "alarms": 100,
+            "rate": 1.0,
+            "wilson95": [
+              0.9630051925239981,
+              0.9999999999999999
+            ],
+            "mean_delay_batches": 2.0,
+            "median_delay_batches": 2.0,
+            "mean_delay_tiles": 100.0
+          }
+        }
+      },
+      "coherent A=0.3 L=10": {
+        "10": {
+          "per_batch_0.01": {
+            "n_surveys": 200,
+            "alarms": 200,
+            "rate": 1.0,
+            "wilson95": [
+              0.9811539940816791,
+              1.0
+            ],
+            "mean_delay_batches": 1.0,
+            "median_delay_batches": 1.0,
+            "mean_delay_tiles": 50.0
+          },
+          "bonferroni_0.01/10": {
+            "n_surveys": 200,
+            "alarms": 200,
+            "rate": 1.0,
+            "wilson95": [
+              0.9811539940816791,
+              1.0
+            ],
+            "mean_delay_batches": 1.0,
+            "median_delay_batches": 1.0,
+            "mean_delay_tiles": 50.0
+          },
+          "two_consecutive_0.01": {
+            "n_surveys": 200,
+            "alarms": 200,
+            "rate": 1.0,
+            "wilson95": [
+              0.9811539940816791,
+              1.0
+            ],
+            "mean_delay_batches": 2.0,
+            "median_delay_batches": 2.0,
+            "mean_delay_tiles": 100.0
+          }
+        },
+        "20": {
+          "per_batch_0.01": {
+            "n_surveys": 100,
+            "alarms": 100,
+            "rate": 1.0,
+            "wilson95": [
+              0.9630051925239981,
+              0.9999999999999999
+            ],
+            "mean_delay_batches": 1.0,
+            "median_delay_batches": 1.0,
+            "mean_delay_tiles": 50.0
+          },
+          "bonferroni_0.01/20": {
+            "n_surveys": 100,
+            "alarms": 100,
+            "rate": 1.0,
+            "wilson95": [
+              0.9630051925239981,
+              0.9999999999999999
+            ],
+            "mean_delay_batches": 1.0,
+            "median_delay_batches": 1.0,
+            "mean_delay_tiles": 50.0
+          },
+          "two_consecutive_0.01": {
+            "n_surveys": 100,
+            "alarms": 100,
+            "rate": 1.0,
+            "wilson95": [
+              0.9630051925239981,
+              0.9999999999999999
+            ],
+            "mean_delay_batches": 2.0,
+            "median_delay_batches": 2.0,
+            "mean_delay_tiles": 100.0
+          }
+        }
+      },
+      "coherent A=0.3 L=20": {
+        "10": {
+          "per_batch_0.01": {
+            "n_surveys": 200,
+            "alarms": 200,
+            "rate": 1.0,
+            "wilson95": [
+              0.9811539940816791,
+              1.0
+            ],
+            "mean_delay_batches": 1.0,
+            "median_delay_batches": 1.0,
+            "mean_delay_tiles": 50.0
+          },
+          "bonferroni_0.01/10": {
+            "n_surveys": 200,
+            "alarms": 200,
+            "rate": 1.0,
+            "wilson95": [
+              0.9811539940816791,
+              1.0
+            ],
+            "mean_delay_batches": 1.0,
+            "median_delay_batches": 1.0,
+            "mean_delay_tiles": 50.0
+          },
+          "two_consecutive_0.01": {
+            "n_surveys": 200,
+            "alarms": 200,
+            "rate": 1.0,
+            "wilson95": [
+              0.9811539940816791,
+              1.0
+            ],
+            "mean_delay_batches": 2.0,
+            "median_delay_batches": 2.0,
+            "mean_delay_tiles": 100.0
+          }
+        },
+        "20": {
+          "per_batch_0.01": {
+            "n_surveys": 100,
+            "alarms": 100,
+            "rate": 1.0,
+            "wilson95": [
+              0.9630051925239981,
+              0.9999999999999999
+            ],
+            "mean_delay_batches": 1.0,
+            "median_delay_batches": 1.0,
+            "mean_delay_tiles": 50.0
+          },
+          "bonferroni_0.01/20": {
+            "n_surveys": 100,
+            "alarms": 100,
+            "rate": 1.0,
+            "wilson95": [
+              0.9630051925239981,
+              0.9999999999999999
+            ],
+            "mean_delay_batches": 1.0,
+            "median_delay_batches": 1.0,
+            "mean_delay_tiles": 50.0
+          },
+          "two_consecutive_0.01": {
+            "n_surveys": 100,
+            "alarms": 100,
+            "rate": 1.0,
+            "wilson95": [
+              0.9630051925239981,
+              0.9999999999999999
+            ],
+            "mean_delay_batches": 2.0,
+            "median_delay_batches": 2.0,
+            "mean_delay_tiles": 100.0
+          }
+        }
+      }
+    },
+    "clean_per_batch_rate_refined": 0.01,
+    "clean_per_batch_rate_bonferroni_20": 0.001
+  },
+  "f3": {
+    "random_all_588": {
+      "n_batches": 500,
+      "alarm_rate": 1.0
+    },
+    "test1_inline": {
+      "n_tiles": 101,
+      "n_sections": 20,
+      "contiguous": {
+        "n_windows": 52,
+        "alarm_rate": 1.0,
+        "alarms": 52,
+        "sections_per_window_mean": 10.615384615384615
+      },
+      "random": {
+        "n_batches": 500,
+        "alarm_rate": 1.0
+      }
+    },
+    "test1_crossline": {
+      "n_tiles": 50,
+      "n_sections": 27,
+      "contiguous": {
+        "n_windows": 1,
+        "alarm_rate": 1.0,
+        "alarms": 1,
+        "sections_per_window_mean": 27.0
+      },
+      "random": {
+        "n_batches": 500,
+        "alarm_rate": 1.0
+      }
+    },
+    "test2_inline": {
+      "n_tiles": 54,
+      "n_sections": 30,
+      "contiguous": {
+        "n_windows": 5,
+        "alarm_rate": 1.0,
+        "alarms": 5,
+        "sections_per_window_mean": 28.8
+      },
+      "random": {
+        "n_batches": 500,
+        "alarm_rate": 1.0
+      }
+    },
+    "test2_crossline": {
+      "n_tiles": 79,
+      "n_sections": 19,
+      "contiguous": {
+        "n_windows": 30,
+        "alarm_rate": 1.0,
+        "alarms": 30,
+        "sections_per_window_mean": 13.333333333333334
+      },
+      "random": {
+        "n_batches": 500,
+        "alarm_rate": 1.0
+      }
+    },
+    "train_inline": {
+      "n_tiles": 164,
+      "n_sections": 35,
+      "contiguous": {
+        "n_windows": 115,
+        "alarm_rate": 1.0,
+        "alarms": 115,
+        "sections_per_window_mean": 10.71304347826087
+      },
+      "random": {
+        "n_batches": 500,
+        "alarm_rate": 1.0
+      }
+    },
+    "train_crossline": {
+      "n_tiles": 140,
+      "n_sections": 48,
+      "contiguous": {
+        "n_windows": 91,
+        "alarm_rate": 1.0,
+        "alarms": 91,
+        "sections_per_window_mean": 13.846153846153847
+      },
+      "random": {
+        "n_batches": 500,
+        "alarm_rate": 1.0
+      }
+    }
+  },
+  "minutes": 18.816207245985666,
+  "definitions": "Final survey monitor: MMD test on the seven standardized per-tile statistics. CPU only.\n\nUses the per-tile statistics cached by e35 (results/cache/<set>/monitor_extended_stats.npz;\nno GPU pass). The monitor of record is the kernel two-sample test of e37 (mmd7):\n  statistics  maha, gda, knn, amplitude (column score), ens_mi, ens_entropy, pred_share,\n              standardized by the mean and sd of the 360 reference (TGS validation) tiles\n  kernel      Gaussian, bandwidth by the median heuristic on the reference\n  test        batch of n = 50 tiles against the 360 reference tiles; permutation p-value\n              p = (1 + #{perm MMD >= observed}) / (1 + perms), 200 permutations; alarm if p < 0.01\nAll draws are FRESH (seed 42, not the seeds of e35 / e37).\n  (1) per batch   clean TGS test: 1000 batches of n = 50 (without replacement); false-alarm\n                  rate with a Wilson 95% interval, and a pool-resampling bootstrap (B_POOL pools\n                  of 400 tiles drawn with replacement from the 400 test tiles, B_PER_POOL batches\n                  each; percentile 95% interval of the per-pool false-alarm rate). Every\n                  perturbation condition of e35: 500 batches; conditions grouped by the e35\n                  verdict on missed salt at the clean RCPS threshold (alpha 0.10): 'broken' =\n                  harmful, 'inconclusive' = borderline, 'holds' = benign\n  (2) survey      a survey is scanned as m = 10 or 20 consecutive batches of 50 (each batch drawn\n                  independently from the condition's tiles, so batches of one survey can share\n                  tiles when m x 50 > 400). Rules: (i) per batch p < 0.01, alarm at the first\n                  rejecting batch; (ii) Bonferroni alpha spending, p < 0.01 / m per batch;\n                  (iii) sequential, alarm when two consecutive batches have p < 0.01.\n                  Survey-level false-alarm rate on clean TGS test (Wilson 95%), detection rate\n                  and delay (index of the alarming batch, 1-based) on each harmful condition.\n                  Bonferroni needs p-values below 0.0005, so batches whose 200-permutation count\n                  is <= 1 are refined to 2000 permutations (sequential Monte Carlo p-value;\n                  the min attainable p is then 1/2001 < 0.01/20)\n  (3) F3          zero-shot model, cached F3 tiles (all 588, e20 order). Contiguous batches: per\n                  volume and orientation, tiles sorted by section (inline or crossline number),\n                  then lateral position and depth; every window of 50 consecutive tiles. Random\n                  batches: 500 random batches of 50 from the same volume / orientation pool and\n                  from all 588 tiles. Alarm rate at p < 0.01.\n",
+  "provenance": {
+    "script": "eval\\e42_mmd_monitor_final.py",
+    "timestamp_utc": "2026-11-12T15:03:52+00:00",
+    "git": {
+      "commit": "677c38c170db6723f5e76eb3850b84a5280938e8",
+      "dirty": true
+    },
+    "seed": 42,
+    "python": "3.13.0",
+    "torch": "2.6.0+cu124",
+    "cuda": "12.4",
+    "gpu": null,
+    "B_clean": 1000,
+    "B_cond": 500,
+    "B_pool": 200,
+    "B_per_pool": 200,
+    "surveys_clean": 500,
+    "surveys_harmful": 100
+  }
+}

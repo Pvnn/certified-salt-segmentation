@@ -1,0 +1,186 @@
+{
+  "n_params_per_model": 5754088,
+  "timing": {
+    "fp32": {
+      "deterministic": {
+        "ms_mean": 17.77671099989675,
+        "ms_std": 3.257075589452593,
+        "fps": 56.25337555444357
+      },
+      "ensemble_3_sequential": {
+        "ms_mean": 56.793054493609816,
+        "ms_std": 6.685082291346452,
+        "fps": 17.607786883737994
+      },
+      "mc_T2_sequential": {
+        "ms_mean": 36.363117983564734,
+        "ms_std": 4.148138428165483,
+        "fps": 27.50039203051774
+      },
+      "mc_T2_batched": {
+        "ms_mean": 20.46887750038877,
+        "ms_std": 3.3770113724166997,
+        "fps": 48.85465751509855
+      },
+      "mc_T3_sequential": {
+        "ms_mean": 53.687184837392785,
+        "ms_std": 5.943701336991175,
+        "fps": 18.626419005369534
+      },
+      "mc_T3_batched": {
+        "ms_mean": 21.20553450193256,
+        "ms_std": 3.4443915760381496,
+        "fps": 47.15750031713962
+      },
+      "mc_T5_sequential": {
+        "ms_mean": 87.5159049697686,
+        "ms_std": 7.823731169526473,
+        "fps": 11.426494422304595
+      },
+      "mc_T5_batched": {
+        "ms_mean": 25.95023899921216,
+        "ms_std": 2.71139474818106,
+        "fps": 38.53529056246301
+      },
+      "mc_T10_sequential": {
+        "ms_mean": 179.6163349878043,
+        "ms_std": 9.74458731368062,
+        "fps": 5.567422362046852
+      },
+      "mc_T10_batched": {
+        "ms_mean": 41.35687400237657,
+        "ms_std": 3.279141057312857,
+        "fps": 24.179777222585415
+      },
+      "mc_T20_sequential": {
+        "ms_mean": 363.1687600398436,
+        "ms_std": 21.56454117298535,
+        "fps": 2.753540805355309
+      },
+      "mc_T20_batched": {
+        "ms_mean": 71.1160950048361,
+        "ms_std": 2.728668112309805,
+        "fps": 14.061514484618387
+      },
+      "mc_T30_sequential": {
+        "ms_mean": 484.8206200171262,
+        "ms_std": 43.49273311956884,
+        "fps": 2.062618541192978
+      },
+      "mc_T30_batched": {
+        "ms_mean": 101.61688050138764,
+        "ms_std": 2.604817788333497,
+        "fps": 9.840884654851655
+      }
+    },
+    "amp_fp16": {
+      "deterministic": {
+        "ms_mean": 25.006895994301885,
+        "ms_std": 5.026246119954465,
+        "fps": 39.98896945178089
+      },
+      "ensemble_3_sequential": {
+        "ms_mean": 72.39101699669845,
+        "ms_std": 10.795143404045994,
+        "fps": 13.813868646790903
+      },
+      "mc_T2_sequential": {
+        "ms_mean": 41.59792100545019,
+        "ms_std": 6.309551936498513,
+        "fps": 24.039662940582517
+      },
+      "mc_T2_batched": {
+        "ms_mean": 24.35975800268352,
+        "ms_std": 4.492985842962449,
+        "fps": 41.051310932146286
+      },
+      "mc_T3_sequential": {
+        "ms_mean": 62.52202422668536,
+        "ms_std": 6.773824474252243,
+        "fps": 15.994363784101294
+      },
+      "mc_T3_batched": {
+        "ms_mean": 24.780275002121925,
+        "ms_std": 4.39707905171701,
+        "fps": 40.354677254968735
+      },
+      "mc_T5_sequential": {
+        "ms_mean": 115.36835249280557,
+        "ms_std": 16.18983240901262,
+        "fps": 8.66788836273241
+      },
+      "mc_T5_batched": {
+        "ms_mean": 28.938720505684614,
+        "ms_std": 3.624231951822626,
+        "fps": 34.55577795167425
+      },
+      "mc_T10_sequential": {
+        "ms_mean": 242.3447000212036,
+        "ms_std": 13.248918633757354,
+        "fps": 4.126353907935706
+      },
+      "mc_T10_batched": {
+        "ms_mean": 44.83207150246017,
+        "ms_std": 3.31538776155247,
+        "fps": 22.30546049930182
+      },
+      "mc_T20_sequential": {
+        "ms_mean": 429.42052002763376,
+        "ms_std": 36.78057408289724,
+        "fps": 2.328719642777315
+      },
+      "mc_T20_batched": {
+        "ms_mean": 69.95151350041851,
+        "ms_std": 3.7174453637939466,
+        "fps": 14.295616348515704
+      },
+      "mc_T30_sequential": {
+        "ms_mean": 640.2243000105955,
+        "ms_std": 52.01550444899779,
+        "fps": 1.5619525844043256
+      },
+      "mc_T30_batched": {
+        "ms_mean": 100.30525300302543,
+        "ms_std": 4.306214748252269,
+        "fps": 9.969567595526007
+      }
+    }
+  },
+  "memory_mib": {
+    "tile_128": {
+      "deterministic_1_model": 157.107421875,
+      "ensemble_3_models_sequential": 157.107421875,
+      "mc_T5_batched": 419.908203125,
+      "mc_T5_sequential": 157.107421875
+    },
+    "tile_512": {
+      "deterministic_1_model": 1419.568359375,
+      "ensemble_3_models_sequential": 1419.568359375,
+      "mc_T5_batched": 6616.10400390625,
+      "mc_T5_sequential": 1419.568359375
+    },
+    "tile_1024": {
+      "deterministic_1_model": 5432.318359375,
+      "ensemble_3_models_sequential": 5432.318359375,
+      "oom": "CUDA out of memory. Tried to allocate 9.69 GiB. GPU 0 has a total capacity of 6.00 GiB of which 0 bytes is free. Of the allocated memory 10.20 GiB is allocated by PyTorch, and 592.09 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)"
+    }
+  },
+  "weights_mib_per_model": 21.950103759765625,
+  "provenance": {
+    "script": "eval\\e03_throughput.py",
+    "timestamp_utc": "2026-10-29T03:54:10+00:00",
+    "git": {
+      "commit": "677c38c170db6723f5e76eb3850b84a5280938e8",
+      "dirty": true
+    },
+    "seed": 0,
+    "python": "3.13.0",
+    "torch": "2.6.0+cu124",
+    "cuda": "12.4",
+    "gpu": "NVIDIA GeForce RTX 4050 Laptop GPU",
+    "warmup": 30,
+    "iters": 200,
+    "batch": 1,
+    "cudnn_benchmark": true
+  }
+}

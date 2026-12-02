@@ -1,0 +1,273 @@
+{
+  "model": "mtl_long_seed0",
+  "set": "v2_mtl_long",
+  "skipped": {
+    "no_predicted_salt": 165,
+    "gt_empty_or_full": 6
+  },
+  "random_deletion_auc": {
+    "mean": 0.6896745164270663,
+    "median": 0.769603717327118,
+    "n": 229
+  },
+  "pred_logit_target": {
+    "dec_s4/gradcam": {
+      "band_ratio": {
+        "mean": 2.4817724582046226,
+        "median": 0.7452674222279744,
+        "n": 229
+      },
+      "salt_ratio": {
+        "mean": 4.507842641948222,
+        "median": 2.2058983682024427,
+        "n": 229
+      },
+      "auc_morf": {
+        "mean": 0.7874253039727548,
+        "median": 0.8372271001338959,
+        "n": 229
+      },
+      "auc_lerf": {
+        "mean": 0.8280367152082152,
+        "median": 0.8818309724330903,
+        "n": 229
+      },
+      "faithfulness_gap": {
+        "mean": 0.04061141123546046,
+        "median": -0.014905184507370106,
+        "n": 229
+      }
+    },
+    "dec_s4/hirescam": {
+      "band_ratio": {
+        "mean": 3.5123873555104215,
+        "median": 0.706446491418666,
+        "n": 229
+      },
+      "salt_ratio": {
+        "mean": 6.750100746326328,
+        "median": 2.433273033902214,
+        "n": 229
+      },
+      "auc_morf": {
+        "mean": 0.782416824037875,
+        "median": 0.8511943876743319,
+        "n": 229
+      },
+      "auc_lerf": {
+        "mean": 0.857940512664787,
+        "median": 0.9377579391002655,
+        "n": 229
+      },
+      "faithfulness_gap": {
+        "mean": 0.0755236886269118,
+        "median": 0.019058275222778365,
+        "n": 229
+      }
+    },
+    "dec_s1/gradcam": {
+      "band_ratio": {
+        "mean": 4.336559595526745,
+        "median": 0.45891163928940165,
+        "n": 229
+      },
+      "salt_ratio": {
+        "mean": 9.831882602279553,
+        "median": 2.4967888922489334,
+        "n": 229
+      },
+      "auc_morf": {
+        "mean": 0.7517648774571565,
+        "median": 0.7953809648752213,
+        "n": 229
+      },
+      "auc_lerf": {
+        "mean": 0.7842905688339511,
+        "median": 0.8314248263835908,
+        "n": 229
+      },
+      "faithfulness_gap": {
+        "mean": 0.03252569137679466,
+        "median": -0.005292075872421309,
+        "n": 229
+      }
+    },
+    "dec_s1/hirescam": {
+      "band_ratio": {
+        "mean": 5.164686166375267,
+        "median": 0.4653588747882885,
+        "n": 229
+      },
+      "salt_ratio": {
+        "mean": 11.532113415747467,
+        "median": 2.6256194975332905,
+        "n": 229
+      },
+      "auc_morf": {
+        "mean": 0.7494610400838669,
+        "median": 0.7912651896476747,
+        "n": 229
+      },
+      "auc_lerf": {
+        "mean": 0.7839616214532679,
+        "median": 0.8401981592178345,
+        "n": 229
+      },
+      "faithfulness_gap": {
+        "mean": 0.034500581369400804,
+        "median": -0.0032449066638946533,
+        "n": 229
+      }
+    },
+    "vit_s16/gradcam": {
+      "band_ratio": {
+        "mean": 2.13975880804575,
+        "median": 0.8571285277374031,
+        "n": 229
+      },
+      "salt_ratio": {
+        "mean": 1.220818557475186,
+        "median": 0.3300967478556341,
+        "n": 229
+      },
+      "auc_morf": {
+        "mean": 0.8093433571434437,
+        "median": 0.8851429164409637,
+        "n": 229
+      },
+      "auc_lerf": {
+        "mean": 0.8260325316320922,
+        "median": 0.8809363603591919,
+        "n": 229
+      },
+      "faithfulness_gap": {
+        "mean": 0.01668917448864843,
+        "median": 0.012277275323867687,
+        "n": 229
+      }
+    },
+    "vit_s16/hirescam": {
+      "band_ratio": {
+        "mean": 1.3514115562777473,
+        "median": 0.9439547470868644,
+        "n": 229
+      },
+      "salt_ratio": {
+        "mean": 1.495635054122174,
+        "median": 1.163477402061352,
+        "n": 229
+      },
+      "auc_morf": {
+        "mean": 0.8049663429542985,
+        "median": 0.8564810156822205,
+        "n": 229
+      },
+      "auc_lerf": {
+        "mean": 0.8172093727479497,
+        "median": 0.8614266648888589,
+        "n": 229
+      },
+      "faithfulness_gap": {
+        "mean": 0.0122430297936512,
+        "median": 0.019900530576705933,
+        "n": 229
+      }
+    },
+    "vit_s32/gradcam": {
+      "band_ratio": {
+        "mean": 0.9137084239498535,
+        "median": 0.6791200268176175,
+        "n": 229
+      },
+      "salt_ratio": {
+        "mean": 0.9793218943145944,
+        "median": 0.7136139381075933,
+        "n": 229
+      },
+      "auc_morf": {
+        "mean": 0.8340068912552465,
+        "median": 0.9048748254776001,
+        "n": 229
+      },
+      "auc_lerf": {
+        "mean": 0.794238037983282,
+        "median": 0.8526912152767181,
+        "n": 229
+      },
+      "faithfulness_gap": {
+        "mean": -0.03976885327196468,
+        "median": -0.0018808126449585405,
+        "n": 229
+      }
+    },
+    "vit_s32/hirescam": {
+      "band_ratio": {
+        "mean": 1.1803243506845174,
+        "median": 0.76204383618144,
+        "n": 229
+      },
+      "salt_ratio": {
+        "mean": 0.6723175068391962,
+        "median": 0.4652372483401796,
+        "n": 229
+      },
+      "auc_morf": {
+        "mean": 0.8110953546604996,
+        "median": 0.8920229911804199,
+        "n": 229
+      },
+      "auc_lerf": {
+        "mean": 0.7853051420511408,
+        "median": 0.8516633689403533,
+        "n": 229
+      },
+      "faithfulness_gap": {
+        "mean": -0.025790212609358827,
+        "median": 0.0,
+        "n": 229
+      }
+    }
+  },
+  "legacy_target_dec_s1": {
+    "gradcam": {
+      "band_ratio": {
+        "mean": 4.33619370573796,
+        "median": 0.45893625969434304,
+        "n": 229
+      },
+      "salt_ratio": {
+        "mean": 9.840841748462127,
+        "median": 2.4967890410697957,
+        "n": 229
+      }
+    },
+    "hirescam": {
+      "band_ratio": {
+        "mean": 7.448225372170625,
+        "median": 4.134471667518497,
+        "n": 229
+      },
+      "salt_ratio": {
+        "mean": 9.482089520939176,
+        "median": 2.420658659802523,
+        "n": 229
+      }
+    }
+  },
+  "definitions": "Quantitative attribution evaluation (Grad-CAM vs HiResCAM) on the test split.\n\nRuns on CPU by default so it can share the machine with a GPU training run.\n\nExplained layers:\n  dec_s1      final decoder feature (16 channels, 128x128, stride 1): the input of the\n              mask, edge and distance heads\n  dec_s4      decoder block 3 output (64 channels, 32x32, stride 4)\n  vit_s16     MiT encoder stage 3 output (160 channels, 8x8, stride 16)\n  vit_s32     MiT encoder stage 4 output (256 channels, 4x4, stride 32)\nThe legacy scripts explained segmentation_head[0], the final 3x3 convolution whose output\nIS the 2-channel logit map. With a target built from z = l1 - l0, both Grad-CAM and\nHiResCAM at that layer reduce to ReLU(z) on the predicted pixels (the prediction itself),\nso it is not explained here. Before this fix (2026-10-30) the legacy logit was rebuilt as\nlog(clamp(p1)) - log(clamp(p0)) from the softmax output, and the clamp zeroed gradients\nat saturated pixels, which made the two methods differ at that layer artificially.\nTarget score: sum of the salt logit z = l1 - l0 over the model's predicted-salt pixels\n(images with no predicted salt are skipped; their count is reported). z is taken from the\npre-activation output of segmentation_head[0] for every model (legacy heads end in\nSoftmax), so no clamp enters the gradient. The legacy target (sum of softmax salt\nprobability over all pixels) is also reported for dec_s1.\nMaps: Grad-CAM = ReLU(sum_k mean(dS/dA_k) A_k); HiResCAM = ReLU(sum_k dS/dA_k * A_k);\nbilinearly upsampled to 128x128.\nMetrics, on test images whose ground truth contains salt and background:\n  band_mass / band_area       attribution mass inside the 5-px ground-truth boundary band,\n                              divided by the band's share of the image (1.0 = uniform)\n  salt_mass / salt_area       the same for the ground-truth salt region\n  deletion AUC (MoRF / LeRF)  pixels are replaced by the image median in 10 steps of 5% (up to\n                              50%), most-relevant first (MoRF) or least-relevant first (LeRF);\n                              AUC of the mean salt probability over the clean prediction's\n                              salt pixels, normalised by its clean value (bounded, so a few\n                              images with a near-zero logit sum cannot dominate the mean).\n                              Faithfulness gap = AUC_LeRF - AUC_MoRF (higher = more faithful);\n                              both orders delete with the same spatial statistics. Random-order\n                              deletion is reported for reference only: scattered single-pixel\n                              replacement acts like impulse noise, to which this model is fragile.\n",
+  "provenance": {
+    "script": "eval\\e11_attribution.py",
+    "timestamp_utc": "2026-10-30T09:27:37+00:00",
+    "git": {
+      "commit": "677c38c170db6723f5e76eb3850b84a5280938e8",
+      "dirty": true
+    },
+    "seed": 0,
+    "python": "3.13.0",
+    "torch": "2.6.0+cu124",
+    "cuda": "12.4",
+    "gpu": "NVIDIA GeForce RTX 4050 Laptop GPU",
+    "device": "cpu",
+    "threads": 8
+  }
+}

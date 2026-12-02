@@ -1,0 +1,399 @@
+{
+  "reference": "v2_mtl_long",
+  "sets": {
+    "v2_ce_long": {
+      "members": [
+        "ce_long_seed0",
+        "ce_long_seed1",
+        "ce_long_seed2"
+      ],
+      "per_seed": {
+        "ce_long_seed0": {
+          "kaggle_map": 0.75575,
+          "hd95_px": 17.66442953469762,
+          "ece_pct": 2.0703086704265927,
+          "band_ece_pct": 12.050060648590739
+        },
+        "ce_long_seed1": {
+          "kaggle_map": 0.7562500000000001,
+          "hd95_px": 16.202091941944396,
+          "ece_pct": 1.2435207597749312,
+          "band_ece_pct": 9.295530305054383
+        },
+        "ce_long_seed2": {
+          "kaggle_map": 0.7602500000000001,
+          "hd95_px": 16.444103907536864,
+          "ece_pct": 2.175922099625829,
+          "band_ece_pct": 9.193827090307186
+        }
+      },
+      "ensemble": {
+        "kaggle_map": 0.7709999999999999,
+        "hd95_px": 15.836466921710752,
+        "ece_pct": 1.6190728312984952,
+        "band_ece_pct": 9.27083756649477
+      },
+      "seed_mean_std": {
+        "kaggle_map": [
+          0.7574166666666667,
+          0.0024664414311581445
+        ],
+        "hd95_px": [
+          16.77020846139296,
+          0.783814993368389
+        ],
+        "ece_pct": [
+          1.8299171766091176,
+          0.5105723429287815
+        ],
+        "band_ece_pct": [
+          10.17980601465077,
+          1.6204860946033832
+        ]
+      },
+      "paired_vs_reference": {
+        "kaggle_map": {
+          "delta": -0.0345000000000002,
+          "ci95": [
+            -0.053750000000000075,
+            -0.017249999999999984
+          ]
+        },
+        "ece_pct": {
+          "delta": 0.3886966860091612,
+          "ci95": [
+            -0.70780347200845,
+            0.7755716119872303
+          ]
+        },
+        "band_ece_pct": {
+          "delta": 2.587646831988806,
+          "ci95": [
+            1.5832836615594288,
+            3.6128608903950434
+          ]
+        },
+        "hd95_px": {
+          "delta": 4.067071397038087,
+          "ci95": [
+            2.4164513171724917,
+            5.858580477357059
+          ]
+        },
+        "n_hd95_images": 222
+      }
+    },
+    "v2_ce_lovasz_long": {
+      "members": [
+        "ce_lovasz_long_seed0",
+        "ce_lovasz_long_seed1",
+        "ce_lovasz_long_seed2"
+      ],
+      "per_seed": {
+        "ce_lovasz_long_seed0": {
+          "kaggle_map": 0.797,
+          "hd95_px": 12.619854568281943,
+          "ece_pct": 2.0503034380421266,
+          "band_ece_pct": 7.745311438951788
+        },
+        "ce_lovasz_long_seed1": {
+          "kaggle_map": 0.7872499999999999,
+          "hd95_px": 13.718393330802927,
+          "ece_pct": 1.5562911041594405,
+          "band_ece_pct": 6.140770567089411
+        },
+        "ce_lovasz_long_seed2": {
+          "kaggle_map": 0.772,
+          "hd95_px": 14.56953490501907,
+          "ece_pct": 2.0692745756969284,
+          "band_ece_pct": 9.444792958487572
+        }
+      },
+      "ensemble": {
+        "kaggle_map": 0.8,
+        "hd95_px": 11.480383873351418,
+        "ece_pct": 2.271624047396623,
+        "band_ece_pct": 7.728218712247862
+      },
+      "seed_mean_std": {
+        "kaggle_map": [
+          0.7854166666666668,
+          0.012600429886846454
+        ],
+        "hd95_px": [
+          13.63592760136798,
+          0.9774527104997348
+        ],
+        "ece_pct": [
+          1.8919563726328317,
+          0.2908493688500368
+        ],
+        "band_ece_pct": [
+          7.77695832150959,
+          1.6522385223074862
+        ]
+      },
+      "paired_vs_reference": {
+        "kaggle_map": {
+          "delta": -0.00550000000000006,
+          "ci95": [
+            -0.017750000000000044,
+            0.006006250000000078
+          ]
+        },
+        "ece_pct": {
+          "delta": 1.0412479021072891,
+          "ci95": [
+            0.1056410627633975,
+            1.5384176842283597
+          ]
+        },
+        "band_ece_pct": {
+          "delta": 1.0450279777418983,
+          "ci95": [
+            0.345336632592873,
+            1.68504925984445
+          ]
+        },
+        "hd95_px": {
+          "delta": 0.7860598947443634,
+          "ci95": [
+            -0.24269636835490474,
+            1.8607853977018038
+          ]
+        },
+        "n_hd95_images": 229
+      }
+    },
+    "v2_mtl_ce_long": {
+      "members": [
+        "mtl_ce_long_seed0",
+        "mtl_ce_long_seed1",
+        "mtl_ce_long_seed2"
+      ],
+      "per_seed": {
+        "mtl_ce_long_seed0": {
+          "kaggle_map": 0.7622500000000001,
+          "hd95_px": 16.775654695699856,
+          "ece_pct": 2.042042264128919,
+          "band_ece_pct": 11.751970303176297
+        },
+        "mtl_ce_long_seed1": {
+          "kaggle_map": 0.8,
+          "hd95_px": 11.615180009218957,
+          "ece_pct": 2.0581543336563755,
+          "band_ece_pct": 9.219896750512595
+        },
+        "mtl_ce_long_seed2": {
+          "kaggle_map": 0.7805000000000001,
+          "hd95_px": 13.8454860803258,
+          "ece_pct": 2.1394256797347744,
+          "band_ece_pct": 9.173126090618966
+        }
+      },
+      "ensemble": {
+        "kaggle_map": 0.7977500000000001,
+        "hd95_px": 12.879803335843457,
+        "ece_pct": 1.7204704563420055,
+        "band_ece_pct": 9.09711940895823
+      },
+      "seed_mean_std": {
+        "kaggle_map": [
+          0.7809166666666667,
+          0.018878448912273815
+        ],
+        "hd95_px": [
+          14.078773595081538,
+          2.5881348585145663
+        ],
+        "ece_pct": [
+          2.0798740925066896,
+          0.05219859530823158
+        ],
+        "band_ece_pct": [
+          10.048331048102618,
+          1.4755801934248498
+        ]
+      },
+      "paired_vs_reference": {
+        "kaggle_map": {
+          "delta": -0.007750000000000035,
+          "ci95": [
+            -0.022756249999999936,
+            0.008000000000000007
+          ]
+        },
+        "ece_pct": {
+          "delta": 0.4900943110526714,
+          "ci95": [
+            -0.7898896691576156,
+            1.0373960674487586
+          ]
+        },
+        "band_ece_pct": {
+          "delta": 2.4139286744522668,
+          "ci95": [
+            1.618761196347927,
+            3.355652396881779
+          ]
+        },
+        "hd95_px": {
+          "delta": 1.7407251761373712,
+          "ci95": [
+            0.06449856781956492,
+            3.7133299171368686
+          ]
+        },
+        "n_hd95_images": 227
+      }
+    },
+    "v2_mtl_long": {
+      "members": [
+        "mtl_long_seed0",
+        "mtl_long_seed1",
+        "mtl_long_seed2"
+      ],
+      "per_seed": {
+        "mtl_long_seed0": {
+          "kaggle_map": 0.78625,
+          "hd95_px": 12.78811489957966,
+          "ece_pct": 1.6053181296659595,
+          "band_ece_pct": 7.036528375260796
+        },
+        "mtl_long_seed1": {
+          "kaggle_map": 0.8080000000000002,
+          "hd95_px": 11.944754715902983,
+          "ece_pct": 1.5087975198444892,
+          "band_ece_pct": 6.158577336351052
+        },
+        "mtl_long_seed2": {
+          "kaggle_map": 0.7875,
+          "hd95_px": 12.351698761905562,
+          "ece_pct": 1.8212251293347934,
+          "band_ece_pct": 6.891693783028222
+        }
+      },
+      "ensemble": {
+        "kaggle_map": 0.8055000000000001,
+        "hd95_px": 10.21244041004907,
+        "ece_pct": 1.230376145289334,
+        "band_ece_pct": 6.683190734505963
+      },
+      "seed_mean_std": {
+        "kaggle_map": [
+          0.7939166666666667,
+          0.012212527720883
+        ],
+        "hd95_px": [
+          12.361522792462734,
+          0.42176591082623216
+        ],
+        "ece_pct": [
+          1.6451135929484142,
+          0.15997034714707412
+        ],
+        "band_ece_pct": [
+          6.69559983154669,
+          0.4706794397850897
+        ]
+      }
+    },
+    "v2_mtl_cnaug_long": {
+      "members": [
+        "mtl_cnaug_long_seed0",
+        "mtl_cnaug_long_seed1",
+        "mtl_cnaug_long_seed2"
+      ],
+      "per_seed": {
+        "mtl_cnaug_long_seed0": {
+          "kaggle_map": 0.7897500000000001,
+          "hd95_px": 14.080808421676524,
+          "ece_pct": 1.6269244808480199,
+          "band_ece_pct": 5.942526189273402
+        },
+        "mtl_cnaug_long_seed1": {
+          "kaggle_map": 0.78375,
+          "hd95_px": 12.468584535940183,
+          "ece_pct": 1.8722661027406946,
+          "band_ece_pct": 6.737419534444672
+        },
+        "mtl_cnaug_long_seed2": {
+          "kaggle_map": 0.7822499999999999,
+          "hd95_px": 13.373724202992546,
+          "ece_pct": 1.666340465172074,
+          "band_ece_pct": 7.0351647185413535
+        }
+      },
+      "ensemble": {
+        "kaggle_map": 0.8,
+        "hd95_px": 12.738682645235592,
+        "ece_pct": 1.5000391298464206,
+        "band_ece_pct": 6.4749542953651815
+      },
+      "seed_mean_std": {
+        "kaggle_map": [
+          0.78525,
+          0.003968626966596974
+        ],
+        "hd95_px": [
+          13.307705720203083,
+          0.8081369280555516
+        ],
+        "ece_pct": [
+          1.721843682920263,
+          0.131751976241475
+        ],
+        "band_ece_pct": [
+          6.5717034807531425,
+          0.5648549342517317
+        ]
+      },
+      "paired_vs_reference": {
+        "kaggle_map": {
+          "delta": -0.00550000000000006,
+          "ci95": [
+            -0.01624999999999999,
+            0.0052499999999998685
+          ]
+        },
+        "ece_pct": {
+          "delta": 0.2696629845570866,
+          "ci95": [
+            -0.5206015605619224,
+            1.103271217669924
+          ]
+        },
+        "band_ece_pct": {
+          "delta": -0.20823643914078183,
+          "ci95": [
+            -0.9147953312840226,
+            0.4850645835441377
+          ]
+        },
+        "hd95_px": {
+          "delta": 1.6237465465580139,
+          "ci95": [
+            0.33768884075626526,
+            3.0053325839428173
+          ]
+        },
+        "n_hd95_images": 226
+      }
+    }
+  },
+  "n_boot": 2000,
+  "definitions": "Loss ablation, paired comparison against the main model (V-G). GPU for uncached sets, then CPU.\n\nFor each ablation set (default: every v2 *_long set with three finished seeds), the\ndeterministic test logits of each seed are taken from the e01 cache when the set has one,\notherwise computed once and stored in results/cache/ablation/<member>_test_z.npy (keyed\nby checkpoint SHA-256 in a sidecar JSON). Then, on the 400 test images:\n  per seed     Kaggle mAP, HD95 (images where truth and prediction both contain salt),\n               ECE and boundary-band ECE (5 px), raw probabilities\n  ensemble     the same for the mean probability of the three seeds\n  paired test  ensemble(variant) - ensemble(reference) by paired image bootstrap\n               (B = 2000, 95% percentile CI) for mAP, HD95 (on images both models and the\n               truth have salt), ECE and boundary-band ECE (ECE from resampled per-image\n               bin statistics)\nSeed-level summaries (mean \u00b1 std over three seeds) are reported alongside, since with\nthree seeds a test across seeds has little power; the image bootstrap measures test-set\nsampling only, not seed variation.\nOutputs: results/ablation_compare.json, results/ablation_compare.md,\nfigures/clean/<reference>/Fig_Loss_Ablation.png (dot plot: seeds, seed mean, ensemble).\n",
+  "provenance": {
+    "script": "eval\\e23_ablation_compare.py",
+    "timestamp_utc": "2026-10-30T22:55:12+00:00",
+    "git": {
+      "commit": "677c38c170db6723f5e76eb3850b84a5280938e8",
+      "dirty": true
+    },
+    "seed": 0,
+    "python": "3.13.0",
+    "torch": "2.6.0+cu124",
+    "cuda": "12.4",
+    "gpu": "NVIDIA GeForce RTX 4050 Laptop GPU"
+  }
+}

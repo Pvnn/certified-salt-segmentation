@@ -1,0 +1,283 @@
+{
+  "salt_share_by_offset": {
+    "0": [
+      0,
+      72
+    ],
+    "77": [
+      62,
+      132
+    ],
+    "154": [
+      330,
+      384
+    ]
+  },
+  "P": {
+    "80": [
+      {
+        "rcps": {
+          "threshold": 0.0,
+          "missed_salt": 0.0,
+          "salt_precision": 0.11871105073732267,
+          "predicted_area_over_gt_area": 6.378031804454511,
+          "background_fpr": 1.0,
+          "kaggle_map": 0.002857142857142857,
+          "empty_images_with_predicted_salt": 1.0
+        },
+        "crc": {
+          "threshold": 0.01200000000000001,
+          "missed_salt": 0.1530842467364531,
+          "salt_precision": 0.22546104006298354,
+          "predicted_area_over_gt_area": 4.047482540581352,
+          "background_fpr": 0.4424187433060756,
+          "kaggle_map": 0.10857142857142857,
+          "empty_images_with_predicted_salt": 0.5882352941176471
+        }
+      },
+      {
+        "rcps": {
+          "threshold": 0.04999999999999993,
+          "missed_salt": 0.23691656094728822,
+          "salt_precision": 0.27009271335959034,
+          "predicted_area_over_gt_area": 3.2823803066882737,
+          "background_fpr": 0.34209523866882074,
+          "kaggle_map": 0.24054054054054055,
+          "empty_images_with_predicted_salt": 0.1111111111111111
+        },
+        "crc": {
+          "threshold": 0.13,
+          "missed_salt": 0.30408482414474175,
+          "salt_precision": 0.36696697620072566,
+          "predicted_area_over_gt_area": 2.057611535535933,
+          "background_fpr": 0.18598597031150485,
+          "kaggle_map": 0.2608108108108108,
+          "empty_images_with_predicted_salt": 0.1111111111111111
+        }
+      },
+      {
+        "rcps": {
+          "threshold": 0.019000000000000017,
+          "missed_salt": 0.0028999369952460046,
+          "salt_precision": 0.17501024278130403,
+          "predicted_area_over_gt_area": 4.942510192341362,
+          "background_fpr": 0.5844105856041123,
+          "kaggle_map": 0.1295774647887324,
+          "empty_images_with_predicted_salt": 0.5909090909090909
+        },
+        "crc": {
+          "threshold": 0.031000000000000028,
+          "missed_salt": 0.10273206782179116,
+          "salt_precision": 0.2320670535604153,
+          "predicted_area_over_gt_area": 3.671831620019509,
+          "background_fpr": 0.3961670564899761,
+          "kaggle_map": 0.1422535211267606,
+          "empty_images_with_predicted_salt": 0.5909090909090909
+        }
+      }
+    ],
+    "100": [
+      {
+        "rcps": {
+          "threshold": 0.010000000000000009,
+          "missed_salt": 0.007336904911218218,
+          "salt_precision": 0.17217840083453817,
+          "predicted_area_over_gt_area": 4.764083510261854,
+          "background_fpr": 0.5379170919757796,
+          "kaggle_map": 0.14545454545454545,
+          "empty_images_with_predicted_salt": 0.6190476190476191
+        },
+        "crc": {
+          "threshold": 0.018000000000000016,
+          "missed_salt": 0.043711615909334256,
+          "salt_precision": 0.1935764308138131,
+          "predicted_area_over_gt_area": 4.278025477707007,
+          "background_fpr": 0.46331374433884664,
+          "kaggle_map": 0.14909090909090908,
+          "empty_images_with_predicted_salt": 0.6190476190476191
+        }
+      },
+      {
+        "rcps": {
+          "threshold": 0.01200000000000001,
+          "missed_salt": 0.019020687450998067,
+          "salt_precision": 0.1895431243765029,
+          "predicted_area_over_gt_area": 4.699728588661038,
+          "background_fpr": 0.6192438938957683,
+          "kaggle_map": 0.12352941176470587,
+          "empty_images_with_predicted_salt": 0.6
+        },
+        "crc": {
+          "threshold": 0.016000000000000014,
+          "missed_salt": 0.037361615734323755,
+          "salt_precision": 0.20389030053447824,
+          "predicted_area_over_gt_area": 4.370778045838359,
+          "background_fpr": 0.5604552233709529,
+          "kaggle_map": 0.12352941176470587,
+          "empty_images_with_predicted_salt": 0.6
+        }
+      },
+      {
+        "rcps": {
+          "threshold": 0.0,
+          "missed_salt": 0.0,
+          "salt_precision": 0.11740417606117047,
+          "predicted_area_over_gt_area": 5.962309208109281,
+          "background_fpr": 1.0,
+          "kaggle_map": 0.002,
+          "empty_images_with_predicted_salt": 1.0
+        },
+        "crc": {
+          "threshold": 0.014000000000000012,
+          "missed_salt": 0.07525026418830848,
+          "salt_precision": 0.1993580490124484,
+          "predicted_area_over_gt_area": 4.321198356768311,
+          "background_fpr": 0.5236289563007588,
+          "kaggle_map": 0.128,
+          "empty_images_with_predicted_salt": 0.6
+        }
+      }
+    ]
+  },
+  "T": {
+    "100": [
+      {
+        "rcps": {
+          "threshold": 0.0,
+          "missed_salt": 0.0,
+          "salt_precision": 0.11198712333705424,
+          "predicted_area_over_gt_area": 6.221913491350829,
+          "background_fpr": 1.0,
+          "kaggle_map": 0.0012903225806451613,
+          "empty_images_with_predicted_salt": 1.0
+        },
+        "crc": {
+          "threshold": 0.0030000000000000027,
+          "missed_salt": 0.03680328638097248,
+          "salt_precision": 0.19470202363318448,
+          "predicted_area_over_gt_area": 4.471929022019665,
+          "background_fpr": 0.5149748662118987,
+          "kaggle_map": 0.12193548387096775,
+          "empty_images_with_predicted_salt": 0.6170212765957447
+        }
+      },
+      {
+        "rcps": {
+          "threshold": 0.10699999999999998,
+          "missed_salt": 0.05532768420756417,
+          "salt_precision": 0.20886454808328225,
+          "predicted_area_over_gt_area": 4.138815941807996,
+          "background_fpr": 0.46687880941765675,
+          "kaggle_map": 0.12387096774193548,
+          "empty_images_with_predicted_salt": 0.6170212765957447
+        },
+        "crc": {
+          "threshold": 0.11599999999999999,
+          "missed_salt": 0.08308394753937198,
+          "salt_precision": 0.22006245161025684,
+          "predicted_area_over_gt_area": 3.9106562978274004,
+          "background_fpr": 0.4333409776894008,
+          "kaggle_map": 0.12903225806451613,
+          "empty_images_with_predicted_salt": 0.6170212765957447
+        }
+      },
+      {
+        "rcps": {
+          "threshold": 0.009000000000000008,
+          "missed_salt": 0.01451289397629231,
+          "salt_precision": 0.17951967148938947,
+          "predicted_area_over_gt_area": 4.8415476452682285,
+          "background_fpr": 0.5731977955766242,
+          "kaggle_map": 0.12064516129032257,
+          "empty_images_with_predicted_salt": 0.6170212765957447
+        },
+        "crc": {
+          "threshold": 0.10299999999999998,
+          "missed_salt": 0.07843005322044148,
+          "salt_precision": 0.20833778972022704,
+          "predicted_area_over_gt_area": 4.173039888405085,
+          "background_fpr": 0.4691827993441997,
+          "kaggle_map": 0.12387096774193548,
+          "empty_images_with_predicted_salt": 0.6170212765957447
+        }
+      }
+    ],
+    "164": [
+      {
+        "rcps": {
+          "threshold": 0.016000000000000014,
+          "missed_salt": 0.027944382312966917,
+          "salt_precision": 0.1893904689465018,
+          "predicted_area_over_gt_area": 4.595135229769186,
+          "background_fpr": 0.5343483233932964,
+          "kaggle_map": 0.12129032258064516,
+          "empty_images_with_predicted_salt": 0.6170212765957447
+        },
+        "crc": {
+          "threshold": 0.03300000000000003,
+          "missed_salt": 0.052093393351167985,
+          "salt_precision": 0.20024108956856687,
+          "predicted_area_over_gt_area": 4.348722814270143,
+          "background_fpr": 0.4956697809108559,
+          "kaggle_map": 0.1232258064516129,
+          "empty_images_with_predicted_salt": 0.6170212765957447
+        }
+      },
+      {
+        "rcps": {
+          "threshold": 0.018000000000000016,
+          "missed_salt": 0.027944382312966917,
+          "salt_precision": 0.1893904689465018,
+          "predicted_area_over_gt_area": 4.595135229769186,
+          "background_fpr": 0.5343483233932964,
+          "kaggle_map": 0.12129032258064516,
+          "empty_images_with_predicted_salt": 0.6170212765957447
+        },
+        "crc": {
+          "threshold": 0.051999999999999935,
+          "missed_salt": 0.052093393351167985,
+          "salt_precision": 0.20024108956856687,
+          "predicted_area_over_gt_area": 4.348722814270143,
+          "background_fpr": 0.4956697809108559,
+          "kaggle_map": 0.1232258064516129,
+          "empty_images_with_predicted_salt": 0.6170212765957447
+        }
+      },
+      {
+        "rcps": {
+          "threshold": 0.026000000000000023,
+          "missed_salt": 0.027944382312966917,
+          "salt_precision": 0.1893904689465018,
+          "predicted_area_over_gt_area": 4.595135229769186,
+          "background_fpr": 0.5343483233932964,
+          "kaggle_map": 0.12129032258064516,
+          "empty_images_with_predicted_salt": 0.6170212765957447
+        },
+        "crc": {
+          "threshold": 0.05999999999999994,
+          "missed_salt": 0.052093393351167985,
+          "salt_precision": 0.20024108956856687,
+          "predicted_area_over_gt_area": 4.348722814270143,
+          "background_fpr": 0.4956697809108559,
+          "kaggle_map": 0.1232258064516129,
+          "empty_images_with_predicted_salt": 0.6170212765957447
+        }
+      }
+    ]
+  },
+  "definitions": "Depth-only baseline for the F3 re-certification (depth-shortcut check). CPU.\n\nOn F3 the salt label (Zechstein interval) lies deep: no tile at the shallowest offset contains\nsalt, most tiles at the deepest offset do. A model could renew the certificate by learning\ndepth, not salt. This baseline sees no image at all. For every split of e34 (same sections,\nsame seeds), it estimates the salt frequency of each absolute depth sample (tile offset + row)\nfrom the labels of the fine-tuning half and uses it as the probability for every pixel at that\ndepth. The same RCPS / CRC calibration and the same cost metrics as e34 are then applied on the\nsame held-out sections. If the depth prior certifies at a cost similar to the fine-tuned\nensemble, depth explains much of the F3 result; if it is far worse, the model uses the image.\nNative 101 x 101 tiles (the e34 numbers are at 128 x 128; the comparison is approximate).\n",
+  "provenance": {
+    "script": "eval\\e38_f3_depth_baseline.py",
+    "timestamp_utc": "2026-11-09T11:47:45+00:00",
+    "git": {
+      "commit": "677c38c170db6723f5e76eb3850b84a5280938e8",
+      "dirty": true
+    },
+    "seed": 0,
+    "python": "3.13.0",
+    "torch": "2.6.0+cu124",
+    "cuda": "12.4",
+    "gpu": "NVIDIA GeForce RTX 4050 Laptop GPU",
+    "tiles": "data_external/f3_facies/tiles/f3_tiles.npz"
+  }
+}

@@ -1,0 +1,750 @@
+{
+  "set": "v2_mtl",
+  "members": [
+    "mtl_seed0",
+    "mtl_seed1",
+    "mtl_seed2"
+  ],
+  "temperatures": {
+    "deterministic": 0.9217775860466253,
+    "mc_dropout": 0.7476161338140724,
+    "ensemble": 0.7693624400446347
+  },
+  "perturbations": {
+    "legacy_band": {
+      "roi_fraction": 0.0625,
+      "segmentation": {
+        "deterministic": {
+          "kaggle_map_clean": 0.7767500000000002,
+          "kaggle_map_perturbed": 0.6764999999999999
+        },
+        "mc_dropout": {
+          "kaggle_map_clean": 0.7762500000000001,
+          "kaggle_map_perturbed": 0.67675
+        },
+        "ensemble": {
+          "kaggle_map_clean": 0.7955000000000001,
+          "kaggle_map_perturbed": 0.7404999999999999
+        }
+      },
+      "scores": {
+        "deterministic/total_entropy": {
+          "roi_mean_clean_bits": 0.21554428339004517,
+          "roi_mean_perturbed_bits": 0.4934239983558655,
+          "abs_change_bits": 0.2778797149658203,
+          "rel_change_pct": 128.92001342773438,
+          "detection_auroc": 0.77969375
+        },
+        "deterministic/total_entropy/calibrated": {
+          "roi_mean_clean_bits": 0.19894659519195557,
+          "roi_mean_perturbed_bits": 0.4661482572555542,
+          "abs_change_bits": 0.26720166206359863,
+          "rel_change_pct": 134.3082275390625,
+          "detection_auroc": 0.77989375
+        },
+        "mc_dropout/total_entropy": {
+          "roi_mean_clean_bits": 0.29494136571884155,
+          "roi_mean_perturbed_bits": 0.5559825301170349,
+          "abs_change_bits": 0.26104116439819336,
+          "rel_change_pct": 88.50611877441406,
+          "detection_auroc": 0.7694749999999999
+        },
+        "mc_dropout/aleatoric": {
+          "roi_mean_clean_bits": 0.254894495010376,
+          "roi_mean_perturbed_bits": 0.5184540748596191,
+          "abs_change_bits": 0.26355957984924316,
+          "rel_change_pct": 103.39947509765625,
+          "detection_auroc": 0.7780625
+        },
+        "mc_dropout/mutual_information": {
+          "roi_mean_clean_bits": 0.04004690796136856,
+          "roi_mean_perturbed_bits": 0.03752853721380234,
+          "abs_change_bits": -0.002518370747566223,
+          "rel_change_pct": -6.288552284240723,
+          "detection_auroc": 0.54224375
+        },
+        "mc_dropout/total_entropy/calibrated": {
+          "roi_mean_clean_bits": 0.2371770441532135,
+          "roi_mean_perturbed_bits": 0.4693339169025421,
+          "abs_change_bits": 0.2321568727493286,
+          "rel_change_pct": 97.88336181640625,
+          "detection_auroc": 0.76415
+        },
+        "mc_dropout/aleatoric/calibrated": {
+          "roi_mean_clean_bits": 0.19798648357391357,
+          "roi_mean_perturbed_bits": 0.42784130573272705,
+          "abs_change_bits": 0.22985482215881348,
+          "rel_change_pct": 116.0962142944336,
+          "detection_auroc": 0.7754499999999999
+        },
+        "mc_dropout/mutual_information/calibrated": {
+          "roi_mean_clean_bits": 0.03919054940342903,
+          "roi_mean_perturbed_bits": 0.04149261862039566,
+          "abs_change_bits": 0.002302069216966629,
+          "rel_change_pct": 5.874041557312012,
+          "detection_auroc": 0.58851875
+        },
+        "ensemble/total_entropy": {
+          "roi_mean_clean_bits": 0.23806232213974,
+          "roi_mean_perturbed_bits": 0.48660439252853394,
+          "abs_change_bits": 0.24854207038879395,
+          "rel_change_pct": 104.402099609375,
+          "detection_auroc": 0.7760374999999999
+        },
+        "ensemble/aleatoric": {
+          "roi_mean_clean_bits": 0.21638977527618408,
+          "roi_mean_perturbed_bits": 0.4402407705783844,
+          "abs_change_bits": 0.22385099530220032,
+          "rel_change_pct": 103.44804382324219,
+          "detection_auroc": 0.7743
+        },
+        "ensemble/mutual_information": {
+          "roi_mean_clean_bits": 0.021672535687685013,
+          "roi_mean_perturbed_bits": 0.04636354371905327,
+          "abs_change_bits": 0.024691008031368256,
+          "rel_change_pct": 113.9276351928711,
+          "detection_auroc": 0.7462374999999999
+        },
+        "ensemble/total_entropy/calibrated": {
+          "roi_mean_clean_bits": 0.18187454342842102,
+          "roi_mean_perturbed_bits": 0.4032365083694458,
+          "abs_change_bits": 0.22136196494102478,
+          "rel_change_pct": 121.71134948730469,
+          "detection_auroc": 0.7746250000000001
+        },
+        "ensemble/aleatoric/calibrated": {
+          "roi_mean_clean_bits": 0.1605651080608368,
+          "roi_mean_perturbed_bits": 0.35001426935195923,
+          "abs_change_bits": 0.18944916129112244,
+          "rel_change_pct": 117.98899841308594,
+          "detection_auroc": 0.7726875000000001
+        },
+        "ensemble/mutual_information/calibrated": {
+          "roi_mean_clean_bits": 0.02130942791700363,
+          "roi_mean_perturbed_bits": 0.053222235292196274,
+          "abs_change_bits": 0.03191280737519264,
+          "rel_change_pct": 149.7591094970703,
+          "detection_auroc": 0.7643062500000001
+        },
+        "baseline/column_amplitude": {
+          "detection_auroc": 0.9725
+        }
+      }
+    },
+    "dead_traces": {
+      "roi_fraction": 0.046875,
+      "segmentation": {
+        "deterministic": {
+          "kaggle_map_clean": 0.7767500000000002,
+          "kaggle_map_perturbed": 0.735
+        },
+        "mc_dropout": {
+          "kaggle_map_clean": 0.7762500000000001,
+          "kaggle_map_perturbed": 0.7352500000000001
+        },
+        "ensemble": {
+          "kaggle_map_clean": 0.7955000000000001,
+          "kaggle_map_perturbed": 0.7765000000000001
+        }
+      },
+      "scores": {
+        "deterministic/total_entropy": {
+          "roi_mean_clean_bits": 0.22944068908691406,
+          "roi_mean_perturbed_bits": 0.3079124093055725,
+          "abs_change_bits": 0.07847172021865845,
+          "rel_change_pct": 34.20130920410156,
+          "detection_auroc": 0.622425
+        },
+        "deterministic/total_entropy/calibrated": {
+          "roi_mean_clean_bits": 0.21165086328983307,
+          "roi_mean_perturbed_bits": 0.2853032052516937,
+          "abs_change_bits": 0.07365234196186066,
+          "rel_change_pct": 34.798980712890625,
+          "detection_auroc": 0.6219125
+        },
+        "mc_dropout/total_entropy": {
+          "roi_mean_clean_bits": 0.3088778555393219,
+          "roi_mean_perturbed_bits": 0.3842686712741852,
+          "abs_change_bits": 0.07539081573486328,
+          "rel_change_pct": 24.407970428466797,
+          "detection_auroc": 0.60913125
+        },
+        "mc_dropout/aleatoric": {
+          "roi_mean_clean_bits": 0.26869311928749084,
+          "roi_mean_perturbed_bits": 0.3439960479736328,
+          "abs_change_bits": 0.07530292868614197,
+          "rel_change_pct": 28.02562713623047,
+          "detection_auroc": 0.6171374999999999
+        },
+        "mc_dropout/mutual_information": {
+          "roi_mean_clean_bits": 0.040184732526540756,
+          "roi_mean_perturbed_bits": 0.040272608399391174,
+          "abs_change_bits": 8.787587285041809e-05,
+          "rel_change_pct": 0.2186797559261322,
+          "detection_auroc": 0.5280375
+        },
+        "mc_dropout/total_entropy/calibrated": {
+          "roi_mean_clean_bits": 0.2478766292333603,
+          "roi_mean_perturbed_bits": 0.31012874841690063,
+          "abs_change_bits": 0.062252119183540344,
+          "rel_change_pct": 25.114154815673828,
+          "detection_auroc": 0.602775
+        },
+        "mc_dropout/aleatoric/calibrated": {
+          "roi_mean_clean_bits": 0.2083810567855835,
+          "roi_mean_perturbed_bits": 0.26933392882347107,
+          "abs_change_bits": 0.06095287203788757,
+          "rel_change_pct": 29.25067901611328,
+          "detection_auroc": 0.61254375
+        },
+        "mc_dropout/mutual_information/calibrated": {
+          "roi_mean_clean_bits": 0.03949557617306709,
+          "roi_mean_perturbed_bits": 0.04079483076930046,
+          "abs_change_bits": 0.001299254596233368,
+          "rel_change_pct": 3.2896206378936768,
+          "detection_auroc": 0.5413250000000001
+        },
+        "ensemble/total_entropy": {
+          "roi_mean_clean_bits": 0.25396910309791565,
+          "roi_mean_perturbed_bits": 0.32392260432243347,
+          "abs_change_bits": 0.06995350122451782,
+          "rel_change_pct": 27.544097900390625,
+          "detection_auroc": 0.60910625
+        },
+        "ensemble/aleatoric": {
+          "roi_mean_clean_bits": 0.23205320537090302,
+          "roi_mean_perturbed_bits": 0.2956329584121704,
+          "abs_change_bits": 0.0635797530412674,
+          "rel_change_pct": 27.39878273010254,
+          "detection_auroc": 0.60959375
+        },
+        "ensemble/mutual_information": {
+          "roi_mean_clean_bits": 0.021915914490818977,
+          "roi_mean_perturbed_bits": 0.028289634734392166,
+          "abs_change_bits": 0.006373720243573189,
+          "rel_change_pct": 29.082611083984375,
+          "detection_auroc": 0.5955374999999999
+        },
+        "ensemble/total_entropy/calibrated": {
+          "roi_mean_clean_bits": 0.19458676874637604,
+          "roi_mean_perturbed_bits": 0.25173503160476685,
+          "abs_change_bits": 0.05714826285839081,
+          "rel_change_pct": 29.369037628173828,
+          "detection_auroc": 0.6058875
+        },
+        "ensemble/aleatoric/calibrated": {
+          "roi_mean_clean_bits": 0.1726927012205124,
+          "roi_mean_perturbed_bits": 0.22215014696121216,
+          "abs_change_bits": 0.04945744574069977,
+          "rel_change_pct": 28.63899040222168,
+          "detection_auroc": 0.6064124999999999
+        },
+        "ensemble/mutual_information/calibrated": {
+          "roi_mean_clean_bits": 0.021894078701734543,
+          "roi_mean_perturbed_bits": 0.029584862291812897,
+          "abs_change_bits": 0.007690783590078354,
+          "rel_change_pct": 35.12723159790039,
+          "detection_auroc": 0.5978375
+        },
+        "baseline/column_amplitude": {
+          "detection_auroc": 0.97325625
+        }
+      }
+    },
+    "shadow_zone": {
+      "roi_fraction": 0.125,
+      "segmentation": {
+        "deterministic": {
+          "kaggle_map_clean": 0.7767500000000002,
+          "kaggle_map_perturbed": 0.588
+        },
+        "mc_dropout": {
+          "kaggle_map_clean": 0.7762500000000001,
+          "kaggle_map_perturbed": 0.59075
+        },
+        "ensemble": {
+          "kaggle_map_clean": 0.7955000000000001,
+          "kaggle_map_perturbed": 0.64325
+        }
+      },
+      "scores": {
+        "deterministic/total_entropy": {
+          "roi_mean_clean_bits": 0.22188442945480347,
+          "roi_mean_perturbed_bits": 0.41010382771492004,
+          "abs_change_bits": 0.18821939826011658,
+          "rel_change_pct": 84.82767486572266,
+          "detection_auroc": 0.6880062499999999
+        },
+        "deterministic/total_entropy/calibrated": {
+          "roi_mean_clean_bits": 0.20514458417892456,
+          "roi_mean_perturbed_bits": 0.3893515467643738,
+          "abs_change_bits": 0.18420696258544922,
+          "rel_change_pct": 89.7937240600586,
+          "detection_auroc": 0.6895062499999999
+        },
+        "mc_dropout/total_entropy": {
+          "roi_mean_clean_bits": 0.3018428683280945,
+          "roi_mean_perturbed_bits": 0.4808695614337921,
+          "abs_change_bits": 0.17902669310569763,
+          "rel_change_pct": 59.311222076416016,
+          "detection_auroc": 0.6847687499999999
+        },
+        "mc_dropout/aleatoric": {
+          "roi_mean_clean_bits": 0.26140686869621277,
+          "roi_mean_perturbed_bits": 0.44086936116218567,
+          "abs_change_bits": 0.1794624924659729,
+          "rel_change_pct": 68.65254974365234,
+          "detection_auroc": 0.68839375
+        },
+        "mc_dropout/mutual_information": {
+          "roi_mean_clean_bits": 0.04043599218130112,
+          "roi_mean_perturbed_bits": 0.04000021517276764,
+          "abs_change_bits": -0.0004357770085334778,
+          "rel_change_pct": -1.0776958465576172,
+          "detection_auroc": 0.529725
+        },
+        "mc_dropout/total_entropy/calibrated": {
+          "roi_mean_clean_bits": 0.24410879611968994,
+          "roi_mean_perturbed_bits": 0.41227036714553833,
+          "abs_change_bits": 0.1681615710258484,
+          "rel_change_pct": 68.88795471191406,
+          "detection_auroc": 0.6874125
+        },
+        "mc_dropout/aleatoric/calibrated": {
+          "roi_mean_clean_bits": 0.20430897176265717,
+          "roi_mean_perturbed_bits": 0.370067298412323,
+          "abs_change_bits": 0.16575832664966583,
+          "rel_change_pct": 81.1312026977539,
+          "detection_auroc": 0.692725
+        },
+        "mc_dropout/mutual_information/calibrated": {
+          "roi_mean_clean_bits": 0.03979984298348427,
+          "roi_mean_perturbed_bits": 0.04220302030444145,
+          "abs_change_bits": 0.002403177320957184,
+          "rel_change_pct": 6.038157939910889,
+          "detection_auroc": 0.5653312500000001
+        },
+        "ensemble/total_entropy": {
+          "roi_mean_clean_bits": 0.24774062633514404,
+          "roi_mean_perturbed_bits": 0.4437665045261383,
+          "abs_change_bits": 0.19602587819099426,
+          "rel_change_pct": 79.12545013427734,
+          "detection_auroc": 0.6873625
+        },
+        "ensemble/aleatoric": {
+          "roi_mean_clean_bits": 0.2250787764787674,
+          "roi_mean_perturbed_bits": 0.39791131019592285,
+          "abs_change_bits": 0.17283253371715546,
+          "rel_change_pct": 76.7875747680664,
+          "detection_auroc": 0.6819624999999999
+        },
+        "ensemble/mutual_information": {
+          "roi_mean_clean_bits": 0.022661862894892693,
+          "roi_mean_perturbed_bits": 0.04585520178079605,
+          "abs_change_bits": 0.02319333888590336,
+          "rel_change_pct": 102.3452377319336,
+          "detection_auroc": 0.70289375
+        },
+        "ensemble/total_entropy/calibrated": {
+          "roi_mean_clean_bits": 0.19200050830841064,
+          "roi_mean_perturbed_bits": 0.387124627828598,
+          "abs_change_bits": 0.19512411952018738,
+          "rel_change_pct": 101.62686920166016,
+          "detection_auroc": 0.6913499999999999
+        },
+        "ensemble/aleatoric/calibrated": {
+          "roi_mean_clean_bits": 0.16894055902957916,
+          "roi_mean_perturbed_bits": 0.332275390625,
+          "abs_change_bits": 0.16333483159542084,
+          "rel_change_pct": 96.68183135986328,
+          "detection_auroc": 0.68610625
+        },
+        "ensemble/mutual_information/calibrated": {
+          "roi_mean_clean_bits": 0.023059936240315437,
+          "roi_mean_perturbed_bits": 0.05484927073121071,
+          "abs_change_bits": 0.03178933262825012,
+          "rel_change_pct": 137.85523986816406,
+          "detection_auroc": 0.7100500000000001
+        },
+        "baseline/column_amplitude": {
+          "detection_auroc": 0.9447656249999999
+        }
+      }
+    },
+    "footprint": {
+      "roi_fraction": 1.0,
+      "segmentation": {
+        "deterministic": {
+          "kaggle_map_clean": 0.7767500000000002,
+          "kaggle_map_perturbed": 0.6970000000000001
+        },
+        "mc_dropout": {
+          "kaggle_map_clean": 0.7762500000000001,
+          "kaggle_map_perturbed": 0.6972499999999999
+        },
+        "ensemble": {
+          "kaggle_map_clean": 0.7955000000000001,
+          "kaggle_map_perturbed": 0.7240000000000001
+        }
+      },
+      "scores": {
+        "deterministic/total_entropy": {
+          "roi_mean_clean_bits": 0.228719562292099,
+          "roi_mean_perturbed_bits": 0.3538930416107178,
+          "abs_change_bits": 0.12517347931861877,
+          "rel_change_pct": 54.72793197631836,
+          "detection_auroc": 0.67319375
+        },
+        "deterministic/total_entropy/calibrated": {
+          "roi_mean_clean_bits": 0.21095547080039978,
+          "roi_mean_perturbed_bits": 0.3251875936985016,
+          "abs_change_bits": 0.1142321228981018,
+          "rel_change_pct": 54.149871826171875,
+          "detection_auroc": 0.6677937500000001
+        },
+        "mc_dropout/total_entropy": {
+          "roi_mean_clean_bits": 0.30941417813301086,
+          "roi_mean_perturbed_bits": 0.43174460530281067,
+          "abs_change_bits": 0.1223304271697998,
+          "rel_change_pct": 39.53614044189453,
+          "detection_auroc": 0.66545625
+        },
+        "mc_dropout/aleatoric": {
+          "roi_mean_clean_bits": 0.26848873496055603,
+          "roi_mean_perturbed_bits": 0.39200130105018616,
+          "abs_change_bits": 0.12351256608963013,
+          "rel_change_pct": 46.00288391113281,
+          "detection_auroc": 0.6740062499999999
+        },
+        "mc_dropout/mutual_information": {
+          "roi_mean_clean_bits": 0.040925417095422745,
+          "roi_mean_perturbed_bits": 0.0397433340549469,
+          "abs_change_bits": -0.0011820830404758453,
+          "rel_change_pct": -2.888383626937866,
+          "detection_auroc": 0.5402875
+        },
+        "mc_dropout/total_entropy/calibrated": {
+          "roi_mean_clean_bits": 0.24870824813842773,
+          "roi_mean_perturbed_bits": 0.34194594621658325,
+          "abs_change_bits": 0.09323769807815552,
+          "rel_change_pct": 37.48878479003906,
+          "detection_auroc": 0.6455875
+        },
+        "mc_dropout/aleatoric/calibrated": {
+          "roi_mean_clean_bits": 0.2084224671125412,
+          "roi_mean_perturbed_bits": 0.3005389869213104,
+          "abs_change_bits": 0.09211651980876923,
+          "rel_change_pct": 44.197017669677734,
+          "detection_auroc": 0.6564312499999999
+        },
+        "mc_dropout/mutual_information/calibrated": {
+          "roi_mean_clean_bits": 0.04028579592704773,
+          "roi_mean_perturbed_bits": 0.04140697419643402,
+          "abs_change_bits": 0.0011211782693862915,
+          "rel_change_pct": 2.7830610275268555,
+          "detection_auroc": 0.5591625
+        },
+        "ensemble/total_entropy": {
+          "roi_mean_clean_bits": 0.252022922039032,
+          "roi_mean_perturbed_bits": 0.3950450122356415,
+          "abs_change_bits": 0.1430220901966095,
+          "rel_change_pct": 56.7496337890625,
+          "detection_auroc": 0.703325
+        },
+        "ensemble/aleatoric": {
+          "roi_mean_clean_bits": 0.23000651597976685,
+          "roi_mean_perturbed_bits": 0.3560533821582794,
+          "abs_change_bits": 0.12604686617851257,
+          "rel_change_pct": 54.80143356323242,
+          "detection_auroc": 0.701125
+        },
+        "ensemble/mutual_information": {
+          "roi_mean_clean_bits": 0.022016407921910286,
+          "roi_mean_perturbed_bits": 0.038991641253232956,
+          "abs_change_bits": 0.01697523333132267,
+          "rel_change_pct": 77.10264587402344,
+          "detection_auroc": 0.6701875
+        },
+        "ensemble/total_entropy/calibrated": {
+          "roi_mean_clean_bits": 0.1935284286737442,
+          "roi_mean_perturbed_bits": 0.3059585988521576,
+          "abs_change_bits": 0.11243017017841339,
+          "rel_change_pct": 58.094913482666016,
+          "detection_auroc": 0.688975
+        },
+        "ensemble/aleatoric/calibrated": {
+          "roi_mean_clean_bits": 0.17145149409770966,
+          "roi_mean_perturbed_bits": 0.2650032937526703,
+          "abs_change_bits": 0.09355179965496063,
+          "rel_change_pct": 54.5645866394043,
+          "detection_auroc": 0.68711875
+        },
+        "ensemble/mutual_information/calibrated": {
+          "roi_mean_clean_bits": 0.0220769215375185,
+          "roi_mean_perturbed_bits": 0.0409553237259388,
+          "abs_change_bits": 0.018878402188420296,
+          "rel_change_pct": 85.51193237304688,
+          "detection_auroc": 0.6608625000000001
+        },
+        "baseline/column_amplitude": {
+          "detection_auroc": 0.50561875
+        }
+      }
+    },
+    "coherent_noise": {
+      "roi_fraction": 1.0,
+      "segmentation": {
+        "deterministic": {
+          "kaggle_map_clean": 0.7767500000000002,
+          "kaggle_map_perturbed": 0.3385
+        },
+        "mc_dropout": {
+          "kaggle_map_clean": 0.7762500000000001,
+          "kaggle_map_perturbed": 0.3385
+        },
+        "ensemble": {
+          "kaggle_map_clean": 0.7955000000000001,
+          "kaggle_map_perturbed": 0.3375
+        }
+      },
+      "scores": {
+        "deterministic/total_entropy": {
+          "roi_mean_clean_bits": 0.228719562292099,
+          "roi_mean_perturbed_bits": 0.14115920662879944,
+          "abs_change_bits": -0.08756035566329956,
+          "rel_change_pct": -38.28284454345703,
+          "detection_auroc": 0.34081249999999996
+        },
+        "deterministic/total_entropy/calibrated": {
+          "roi_mean_clean_bits": 0.21095547080039978,
+          "roi_mean_perturbed_bits": 0.12145355343818665,
+          "abs_change_bits": -0.08950191736221313,
+          "rel_change_pct": -42.42692184448242,
+          "detection_auroc": 0.33255
+        },
+        "mc_dropout/total_entropy": {
+          "roi_mean_clean_bits": 0.30941417813301086,
+          "roi_mean_perturbed_bits": 0.19583790004253387,
+          "abs_change_bits": -0.11357627809047699,
+          "rel_change_pct": -36.70687484741211,
+          "detection_auroc": 0.33415
+        },
+        "mc_dropout/aleatoric": {
+          "roi_mean_clean_bits": 0.26848873496055603,
+          "roi_mean_perturbed_bits": 0.1720350682735443,
+          "abs_change_bits": -0.09645366668701172,
+          "rel_change_pct": -35.924659729003906,
+          "detection_auroc": 0.3406125
+        },
+        "mc_dropout/mutual_information": {
+          "roi_mean_clean_bits": 0.040925417095422745,
+          "roi_mean_perturbed_bits": 0.023802833631634712,
+          "abs_change_bits": -0.017122583463788033,
+          "rel_change_pct": -41.83850860595703,
+          "detection_auroc": 0.356125
+        },
+        "mc_dropout/total_entropy/calibrated": {
+          "roi_mean_clean_bits": 0.24870824813842773,
+          "roi_mean_perturbed_bits": 0.1276276409626007,
+          "abs_change_bits": -0.12108060717582703,
+          "rel_change_pct": -48.68379211425781,
+          "detection_auroc": 0.30220625
+        },
+        "mc_dropout/aleatoric/calibrated": {
+          "roi_mean_clean_bits": 0.2084224671125412,
+          "roi_mean_perturbed_bits": 0.10726629197597504,
+          "abs_change_bits": -0.10115617513656616,
+          "rel_change_pct": -48.53419876098633,
+          "detection_auroc": 0.31043125000000005
+        },
+        "mc_dropout/mutual_information/calibrated": {
+          "roi_mean_clean_bits": 0.04028579592704773,
+          "roi_mean_perturbed_bits": 0.020361335948109627,
+          "abs_change_bits": -0.019924459978938103,
+          "rel_change_pct": -49.45777893066406,
+          "detection_auroc": 0.32089375000000003
+        },
+        "ensemble/total_entropy": {
+          "roi_mean_clean_bits": 0.252022922039032,
+          "roi_mean_perturbed_bits": 0.09979405254125595,
+          "abs_change_bits": -0.15222886204719543,
+          "rel_change_pct": -60.40278244018555,
+          "detection_auroc": 0.24709375
+        },
+        "ensemble/aleatoric": {
+          "roi_mean_clean_bits": 0.23000651597976685,
+          "roi_mean_perturbed_bits": 0.09121939539909363,
+          "abs_change_bits": -0.13878712058067322,
+          "rel_change_pct": -60.34051513671875,
+          "detection_auroc": 0.24606249999999996
+        },
+        "ensemble/mutual_information": {
+          "roi_mean_clean_bits": 0.022016407921910286,
+          "roi_mean_perturbed_bits": 0.008574659004807472,
+          "abs_change_bits": -0.013441748917102814,
+          "rel_change_pct": -61.053321838378906,
+          "detection_auroc": 0.27075625
+        },
+        "ensemble/total_entropy/calibrated": {
+          "roi_mean_clean_bits": 0.1935284286737442,
+          "roi_mean_perturbed_bits": 0.055406082421541214,
+          "abs_change_bits": -0.1381223499774933,
+          "rel_change_pct": -71.37057495117188,
+          "detection_auroc": 0.22311249999999996
+        },
+        "ensemble/aleatoric/calibrated": {
+          "roi_mean_clean_bits": 0.17145149409770966,
+          "roi_mean_perturbed_bits": 0.05047009512782097,
+          "abs_change_bits": -0.12098139524459839,
+          "rel_change_pct": -70.56304931640625,
+          "detection_auroc": 0.22301875
+        },
+        "ensemble/mutual_information/calibrated": {
+          "roi_mean_clean_bits": 0.0220769215375185,
+          "roi_mean_perturbed_bits": 0.0049359919503331184,
+          "abs_change_bits": -0.017140928655862808,
+          "rel_change_pct": -77.64183807373047,
+          "detection_auroc": 0.23095
+        },
+        "baseline/column_amplitude": {
+          "detection_auroc": 0.14826249999999996
+        }
+      }
+    },
+    "random_noise": {
+      "roi_fraction": 1.0,
+      "segmentation": {
+        "deterministic": {
+          "kaggle_map_clean": 0.7767500000000002,
+          "kaggle_map_perturbed": 0.34600000000000003
+        },
+        "mc_dropout": {
+          "kaggle_map_clean": 0.7762500000000001,
+          "kaggle_map_perturbed": 0.34575
+        },
+        "ensemble": {
+          "kaggle_map_clean": 0.7955000000000001,
+          "kaggle_map_perturbed": 0.34125
+        }
+      },
+      "scores": {
+        "deterministic/total_entropy": {
+          "roi_mean_clean_bits": 0.228719562292099,
+          "roi_mean_perturbed_bits": 0.4812287986278534,
+          "abs_change_bits": 0.2525092363357544,
+          "rel_change_pct": 110.40123748779297,
+          "detection_auroc": 0.8010499999999999
+        },
+        "deterministic/total_entropy/calibrated": {
+          "roi_mean_clean_bits": 0.21095547080039978,
+          "roi_mean_perturbed_bits": 0.44094234704971313,
+          "abs_change_bits": 0.22998687624931335,
+          "rel_change_pct": 109.02153015136719,
+          "detection_auroc": 0.7919625000000001
+        },
+        "mc_dropout/total_entropy": {
+          "roi_mean_clean_bits": 0.30941417813301086,
+          "roi_mean_perturbed_bits": 0.5330678820610046,
+          "abs_change_bits": 0.22365370392799377,
+          "rel_change_pct": 72.28295135498047,
+          "detection_auroc": 0.7787562499999999
+        },
+        "mc_dropout/aleatoric": {
+          "roi_mean_clean_bits": 0.26848873496055603,
+          "roi_mean_perturbed_bits": 0.5024442076683044,
+          "abs_change_bits": 0.2339554727077484,
+          "rel_change_pct": 87.13790893554688,
+          "detection_auroc": 0.7953187499999999
+        },
+        "mc_dropout/mutual_information": {
+          "roi_mean_clean_bits": 0.040925417095422745,
+          "roi_mean_perturbed_bits": 0.03062371164560318,
+          "abs_change_bits": -0.010301705449819565,
+          "rel_change_pct": -25.17190170288086,
+          "detection_auroc": 0.4825750000000001
+        },
+        "mc_dropout/total_entropy/calibrated": {
+          "roi_mean_clean_bits": 0.24870824813842773,
+          "roi_mean_perturbed_bits": 0.4089529514312744,
+          "abs_change_bits": 0.16024470329284668,
+          "rel_change_pct": 64.43080139160156,
+          "detection_auroc": 0.7275375
+        },
+        "mc_dropout/aleatoric/calibrated": {
+          "roi_mean_clean_bits": 0.2084224671125412,
+          "roi_mean_perturbed_bits": 0.3757103383541107,
+          "abs_change_bits": 0.16728787124156952,
+          "rel_change_pct": 80.26383209228516,
+          "detection_auroc": 0.75466875
+        },
+        "mc_dropout/mutual_information/calibrated": {
+          "roi_mean_clean_bits": 0.04028579592704773,
+          "roi_mean_perturbed_bits": 0.033242616802453995,
+          "abs_change_bits": -0.007043179124593735,
+          "rel_change_pct": -17.483034133911133,
+          "detection_auroc": 0.5205562499999999
+        },
+        "ensemble/total_entropy": {
+          "roi_mean_clean_bits": 0.252022922039032,
+          "roi_mean_perturbed_bits": 0.4546770453453064,
+          "abs_change_bits": 0.20265412330627441,
+          "rel_change_pct": 80.4109878540039,
+          "detection_auroc": 0.7826937499999999
+        },
+        "ensemble/aleatoric": {
+          "roi_mean_clean_bits": 0.23000651597976685,
+          "roi_mean_perturbed_bits": 0.4056910574436188,
+          "abs_change_bits": 0.17568454146385193,
+          "rel_change_pct": 76.3824234008789,
+          "detection_auroc": 0.7832687500000001
+        },
+        "ensemble/mutual_information": {
+          "roi_mean_clean_bits": 0.022016407921910286,
+          "roi_mean_perturbed_bits": 0.04898597672581673,
+          "abs_change_bits": 0.02696956880390644,
+          "rel_change_pct": 122.49758911132812,
+          "detection_auroc": 0.65815625
+        },
+        "ensemble/total_entropy/calibrated": {
+          "roi_mean_clean_bits": 0.1935284286737442,
+          "roi_mean_perturbed_bits": 0.3399370610713959,
+          "abs_change_bits": 0.14640863239765167,
+          "rel_change_pct": 75.65225982666016,
+          "detection_auroc": 0.7461562500000001
+        },
+        "ensemble/aleatoric/calibrated": {
+          "roi_mean_clean_bits": 0.17145149409770966,
+          "roi_mean_perturbed_bits": 0.2849358022212982,
+          "abs_change_bits": 0.11348430812358856,
+          "rel_change_pct": 66.1903305053711,
+          "detection_auroc": 0.7466937500000002
+        },
+        "ensemble/mutual_information/calibrated": {
+          "roi_mean_clean_bits": 0.0220769215375185,
+          "roi_mean_perturbed_bits": 0.05500124767422676,
+          "abs_change_bits": 0.03292432427406311,
+          "rel_change_pct": 149.1345672607422,
+          "detection_auroc": 0.6568812500000001
+        },
+        "baseline/column_amplitude": {
+          "detection_auroc": 0.1763
+        }
+      }
+    }
+  },
+  "definitions": "OOD stress test on the test split with correct probabilities and simple baselines.\n\nPerturbations are applied to the raw grey-scale image in [0, 1] (the network input is\nre-normalised afterwards). \"Zero amplitude\" is the image median grey level. Each\nperturbation has a region of interest (ROI); whole-image perturbations use the whole image.\n  legacy_band        paper replication: an 8-px vertical band set to 0 in normalised input\n                     space (= ImageNet mean grey), random position\n  dead_traces        6 random single columns set to zero amplitude\n  shadow_zone        16-px vertical band, amplitude about the median scaled by 0.2\n  footprint          whole image, column amplitude modulated by 1 + 0.5 cos(2 pi x / 8)\n  coherent_noise     whole image, dipping sinusoid (amplitude 0.15, wavelength 10 px, dip 20-60 deg)\n  random_noise       whole image, Gaussian noise with sigma 0.1\nUncertainty scores (bits): deterministic total entropy (for two classes, max-probability\nand entropy give the same ranking); MC dropout (T passes) and deep ensemble total,\naleatoric and mutual information. Scores are computed from raw probabilities and from\ntemperature-calibrated ones (per-regime T from the calibration results; for MC and the\nensemble T is applied to each member's logit). Non-learned baseline: column-amplitude\ndetector, score = -(standard deviation of the raw column), which flags dead traces.\nDetection AUROC is image-level: mean score inside the ROI on the perturbed image vs the\nsame ROI on the clean image.\n",
+  "provenance": {
+    "script": "eval\\e07_ood.py",
+    "timestamp_utc": "2026-10-29T16:38:16+00:00",
+    "git": {
+      "commit": "677c38c170db6723f5e76eb3850b84a5280938e8",
+      "dirty": true
+    },
+    "seed": 0,
+    "python": "3.13.0",
+    "torch": "2.6.0+cu124",
+    "cuda": "12.4",
+    "gpu": "NVIDIA GeForce RTX 4050 Laptop GPU",
+    "mc_passes": 30
+  }
+}

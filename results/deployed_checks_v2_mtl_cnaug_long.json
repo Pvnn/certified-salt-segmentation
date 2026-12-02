@@ -1,0 +1,378 @@
+{
+  "set": "v2_mtl_cnaug_long",
+  "alpha": 0.1,
+  "selection": {
+    "n_val_salt": 216,
+    "n_test_salt": 265,
+    "val_missed_at_val_rcps": 0.06012759195312579,
+    "test_missed_at_val_rcps": 0.07689623517460108,
+    "val_threshold": {
+      "rcps": 0.21499999999999997,
+      "crc": 0.31199999999999994
+    },
+    "rcps_val": {
+      "mean": 0.07695949680465551,
+      "share_above_alpha": 0.056
+    },
+    "rcps_test": {
+      "mean": 0.05135496497586939,
+      "share_above_alpha": 0.028
+    },
+    "crc_val": {
+      "mean": 0.13336242170703325,
+      "share_above_alpha": 0.95
+    },
+    "crc_test": {
+      "mean": 0.09661093545370915,
+      "share_above_alpha": 0.418
+    },
+    "thr_rcps_test": {
+      "mean": 0.131154,
+      "min": 0.05899999999999994,
+      "max": 0.241
+    },
+    "thr_crc_test": {
+      "mean": 0.247044,
+      "min": 0.16899999999999993,
+      "max": 0.372
+    }
+  },
+  "f3_cost": {
+    "P_80": [
+      {
+        "rcps": {
+          "threshold": 0.08799999999999997,
+          "missed_salt": 0.037681257544985164,
+          "salt_precision": 0.47805597813032585,
+          "empty_images_with_predicted_salt": 0.7058823529411765,
+          "kaggle_map": 0.16714285714285712,
+          "predicted_area_over_gt_area": 1.9091685987753404
+        },
+        "crc": {
+          "threshold": 0.16899999999999993,
+          "missed_salt": 0.09446530965229032,
+          "salt_precision": 0.5975567834916139,
+          "empty_images_with_predicted_salt": 0.23529411764705882,
+          "kaggle_map": 0.34857142857142853,
+          "predicted_area_over_gt_area": 1.4422225194697105
+        },
+        "monitor_power_tgs": {
+          "10": 0.35,
+          "25": 0.702,
+          "50": 0.958
+        },
+        "monitor_false_alarm_f3": {
+          "10": 0.006,
+          "25": 0.006,
+          "50": 0.0
+        }
+      },
+      {
+        "rcps": {
+          "threshold": 0.0040000000000000036,
+          "missed_salt": 1.777124848944388e-05,
+          "salt_precision": 0.20021665639935976,
+          "empty_images_with_predicted_salt": 1.0,
+          "kaggle_map": 0.004054054054054054,
+          "predicted_area_over_gt_area": 4.37800727858651
+        },
+        "crc": {
+          "threshold": 0.14,
+          "missed_salt": 0.030175104453818387,
+          "salt_precision": 0.5224899139834056,
+          "empty_images_with_predicted_salt": 0.6111111111111112,
+          "kaggle_map": 0.25810810810810814,
+          "predicted_area_over_gt_area": 1.678144793865985
+        },
+        "monitor_power_tgs": {
+          "10": 0.776,
+          "25": 0.996,
+          "50": 1.0
+        },
+        "monitor_false_alarm_f3": {
+          "10": 0.378,
+          "25": 0.902,
+          "50": 1.0
+        }
+      },
+      {
+        "rcps": {
+          "threshold": 0.06699999999999995,
+          "missed_salt": 0.028719602386001467,
+          "salt_precision": 0.4261527897600225,
+          "empty_images_with_predicted_salt": 0.9545454545454546,
+          "kaggle_map": 0.10422535211267606,
+          "predicted_area_over_gt_area": 2.0376955342500316
+        },
+        "crc": {
+          "threshold": 0.17799999999999994,
+          "missed_salt": 0.0873143593569501,
+          "salt_precision": 0.587005514763156,
+          "empty_images_with_predicted_salt": 0.22727272727272727,
+          "kaggle_map": 0.428169014084507,
+          "predicted_area_over_gt_area": 1.438501324586855
+        },
+        "monitor_power_tgs": {
+          "10": 0.274,
+          "25": 0.698,
+          "50": 0.954
+        },
+        "monitor_false_alarm_f3": {
+          "10": 0.002,
+          "25": 0.002,
+          "50": 0.0
+        }
+      }
+    ],
+    "P_100": [
+      {
+        "rcps": {
+          "threshold": 0.05499999999999994,
+          "missed_salt": 0.0006003856893491951,
+          "salt_precision": 0.37606009819856995,
+          "empty_images_with_predicted_salt": 1.0,
+          "kaggle_map": 0.04363636363636364,
+          "predicted_area_over_gt_area": 2.5939879042625735
+        },
+        "crc": {
+          "threshold": 0.135,
+          "missed_salt": 0.002168144825769273,
+          "salt_precision": 0.4838276763253264,
+          "empty_images_with_predicted_salt": 0.2857142857142857,
+          "kaggle_map": 0.37454545454545457,
+          "predicted_area_over_gt_area": 2.0522285445988397
+        },
+        "monitor_power_tgs": {
+          "10": 0.124,
+          "25": 0.446,
+          "50": 0.766
+        },
+        "monitor_false_alarm_f3": {
+          "10": 0.006,
+          "25": 0.0,
+          "50": 0.0
+        }
+      },
+      {
+        "rcps": {
+          "threshold": 0.04899999999999993,
+          "missed_salt": 0.009243934964132929,
+          "salt_precision": 0.46767282956396117,
+          "empty_images_with_predicted_salt": 1.0,
+          "kaggle_map": 0.09607843137254903,
+          "predicted_area_over_gt_area": 1.9611427486712225
+        },
+        "crc": {
+          "threshold": 0.13,
+          "missed_salt": 0.041182569913992974,
+          "salt_precision": 0.6096472842685191,
+          "empty_images_with_predicted_salt": 0.3333333333333333,
+          "kaggle_map": 0.40784313725490196,
+          "predicted_area_over_gt_area": 1.4808086560364464
+        },
+        "monitor_power_tgs": {
+          "10": 0.09,
+          "25": 0.302,
+          "50": 0.588
+        },
+        "monitor_false_alarm_f3": {
+          "10": 0.004,
+          "25": 0.014,
+          "50": 0.0
+        }
+      },
+      {
+        "rcps": {
+          "threshold": 0.10399999999999998,
+          "missed_salt": 0.009418068851420474,
+          "salt_precision": 0.5516069532830005,
+          "empty_images_with_predicted_salt": 0.3333333333333333,
+          "kaggle_map": 0.33399999999999996,
+          "predicted_area_over_gt_area": 1.7679257396044918
+        },
+        "crc": {
+          "threshold": 0.22199999999999998,
+          "missed_salt": 0.04438826377131183,
+          "salt_precision": 0.6735672980756939,
+          "empty_images_with_predicted_salt": 0.0,
+          "kaggle_map": 0.528,
+          "predicted_area_over_gt_area": 1.3995706031552249
+        },
+        "monitor_power_tgs": {
+          "10": 0.074,
+          "25": 0.236,
+          "50": 0.446
+        },
+        "monitor_false_alarm_f3": {
+          "10": 0.006,
+          "25": 0.002,
+          "50": 0.0
+        }
+      }
+    ],
+    "T_100": [
+      {
+        "rcps": {
+          "threshold": 0.017000000000000015,
+          "missed_salt": 0.0011981358621221368,
+          "salt_precision": 0.2214505027276489,
+          "empty_images_with_predicted_salt": 1.0,
+          "kaggle_map": 0.013548387096774195,
+          "predicted_area_over_gt_area": 3.690881511997636
+        },
+        "crc": {
+          "threshold": 0.131,
+          "missed_salt": 0.02584480245025382,
+          "salt_precision": 0.3402721837240137,
+          "empty_images_with_predicted_salt": 0.6382978723404256,
+          "kaggle_map": 0.1832258064516129,
+          "predicted_area_over_gt_area": 2.3898635199948726
+        }
+      },
+      {
+        "rcps": {
+          "threshold": 0.06399999999999995,
+          "missed_salt": 0.03345654793021785,
+          "salt_precision": 0.3399532349672799,
+          "empty_images_with_predicted_salt": 1.0,
+          "kaggle_map": 0.023870967741935485,
+          "predicted_area_over_gt_area": 2.527742863552041
+        },
+        "crc": {
+          "threshold": 0.253,
+          "missed_salt": 0.2519162229860435,
+          "salt_precision": 0.5231995558375635,
+          "empty_images_with_predicted_salt": 0.1702127659574468,
+          "kaggle_map": 0.3709677419354839,
+          "predicted_area_over_gt_area": 1.243039804591112
+        }
+      },
+      {
+        "rcps": {
+          "threshold": 0.10899999999999999,
+          "missed_salt": 0.02374228225902606,
+          "salt_precision": 0.3315130599784899,
+          "empty_images_with_predicted_salt": 0.6808510638297872,
+          "kaggle_map": 0.14516129032258066,
+          "predicted_area_over_gt_area": 2.5588238435874335
+        },
+        "crc": {
+          "threshold": 0.18799999999999994,
+          "missed_salt": 0.07306963466772091,
+          "salt_precision": 0.38240547569374983,
+          "empty_images_with_predicted_salt": 0.40425531914893614,
+          "kaggle_map": 0.2625806451612903,
+          "predicted_area_over_gt_area": 2.1716130134913314
+        }
+      }
+    ],
+    "T_164": [
+      {
+        "rcps": {
+          "threshold": 0.18999999999999995,
+          "missed_salt": 0.04648013817468506,
+          "salt_precision": 0.43977368209095474,
+          "empty_images_with_predicted_salt": 0.2765957446808511,
+          "kaggle_map": 0.3032258064516129,
+          "predicted_area_over_gt_area": 2.021221519190164
+        },
+        "crc": {
+          "threshold": 0.28900000000000003,
+          "missed_salt": 0.15363720429437178,
+          "salt_precision": 0.5200509473827699,
+          "empty_images_with_predicted_salt": 0.1702127659574468,
+          "kaggle_map": 0.37870967741935485,
+          "predicted_area_over_gt_area": 1.5888295050329895
+        }
+      },
+      {
+        "rcps": {
+          "threshold": 0.17699999999999994,
+          "missed_salt": 0.04194734368237855,
+          "salt_precision": 0.39395164308705743,
+          "empty_images_with_predicted_salt": 0.3829787234042553,
+          "kaggle_map": 0.25548387096774194,
+          "predicted_area_over_gt_area": 2.159805872948616
+        },
+        "crc": {
+          "threshold": 0.31699999999999995,
+          "missed_salt": 0.149214464695549,
+          "salt_precision": 0.4853394950396478,
+          "empty_images_with_predicted_salt": 0.1702127659574468,
+          "kaggle_map": 0.36516129032258066,
+          "predicted_area_over_gt_area": 1.60509102821109
+        }
+      },
+      {
+        "rcps": {
+          "threshold": 0.16500000000000004,
+          "missed_salt": 0.05433218765129621,
+          "salt_precision": 0.42671211201384673,
+          "empty_images_with_predicted_salt": 0.40425531914893614,
+          "kaggle_map": 0.2509677419354839,
+          "predicted_area_over_gt_area": 2.0283250310667373
+        },
+        "crc": {
+          "threshold": 0.359,
+          "missed_salt": 0.2624213975860929,
+          "salt_precision": 0.5639243198985366,
+          "empty_images_with_predicted_salt": 0.1276595744680851,
+          "kaggle_map": 0.40064516129032257,
+          "predicted_area_over_gt_area": 1.265468386701656
+        }
+      }
+    ]
+  },
+  "clean_false_alarm_pooled_n50": {
+    "alarms": 22,
+    "batches": 1000,
+    "rate": 0.022,
+    "wilson95": [
+      0.014572598673771597,
+      0.03308591637481774
+    ],
+    "note": "e27 draw 16/500, e35 draw 6/500"
+  },
+  "mmd7": {
+    "clean TGS test": 0.01,
+    "legacy_band": 1.0,
+    "dead_traces": 1.0,
+    "shadow_zone": 1.0,
+    "footprint": 1.0,
+    "coherent_noise": 1.0,
+    "random_noise": 1.0,
+    "coherent A=0.025 L=5": 0.99,
+    "coherent A=0.05 L=5": 1.0,
+    "coherent A=0.1 L=5": 1.0,
+    "coherent A=0.15 L=5": 1.0,
+    "coherent A=0.2 L=5": 1.0,
+    "coherent A=0.3 L=5": 1.0,
+    "coherent A=0.025 L=10": 0.59,
+    "coherent A=0.05 L=10": 0.955,
+    "coherent A=0.1 L=10": 1.0,
+    "coherent A=0.15 L=10": 1.0,
+    "coherent A=0.2 L=10": 1.0,
+    "coherent A=0.3 L=10": 1.0,
+    "coherent A=0.025 L=20": 0.015,
+    "coherent A=0.05 L=20": 0.025,
+    "coherent A=0.1 L=20": 0.08,
+    "coherent A=0.15 L=20": 0.53,
+    "coherent A=0.2 L=20": 0.99,
+    "coherent A=0.3 L=20": 1.0,
+    "F3 (all tiles)": 1.0
+  },
+  "definitions": "Additional checks (CPU, from cached outputs). Deployed model by default.\n\nselection   is calibrating on the validation split (which also selected the checkpoint)\n            biased? R = 500 random halves of the salt test images: RCPS / CRC (alpha 0.10)\n            calibrated on one half, scored on the other half, against the published\n            validation-calibrated threshold scored on the same half\nmmd7        MMD monitor on the same seven per-tile statistics as the KS monitor\n            (standardized by the reference), Gaussian kernel, median bandwidth, 200\n            permutations, alarm if p < 0.01; n = 50, 200 batches per condition\nf3_cost     RCPS versus CRC at alpha 0.10 on F3 after adaptation (from e34): threshold,\n            missed salt, precision, salt-free tiles with salt, mAP\nmonitor_after_power   power of the post-adaptation monitor against TGS tiles (from e34)\n",
+  "provenance": {
+    "script": "eval\\e37_round3_checks.py",
+    "timestamp_utc": "2026-11-09T06:36:10+00:00",
+    "git": {
+      "commit": "677c38c170db6723f5e76eb3850b84a5280938e8",
+      "dirty": true
+    },
+    "seed": 0,
+    "python": "3.13.0",
+    "torch": "2.6.0+cu124",
+    "cuda": "12.4",
+    "gpu": "NVIDIA GeForce RTX 4050 Laptop GPU"
+  }
+}

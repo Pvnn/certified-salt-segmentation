@@ -1,0 +1,131 @@
+{
+  "original": {
+    "threshold": 0.215,
+    "n_bodies": 286,
+    "n_images": 265,
+    "all": {
+      "n": 286,
+      "found": [
+        0.9265734265734266,
+        0.8888792102206736,
+        0.9581917828106853
+      ],
+      "covered_half": [
+        0.916083916083916,
+        0.8779575085931018,
+        0.9505343900860996
+      ]
+    },
+    "<100 px": {
+      "n": 24,
+      "found": [
+        0.6666666666666666,
+        0.47368421052631576,
+        0.8620689655172413
+      ],
+      "covered_half": [
+        0.6666666666666666,
+        0.4642857142857143,
+        0.8571428571428571
+      ]
+    },
+    "100-999 px": {
+      "n": 33,
+      "found": [
+        0.9393939393939394,
+        0.84,
+        1.0
+      ],
+      "covered_half": [
+        0.9090909090909091,
+        0.8,
+        1.0
+      ]
+    },
+    ">=1000 px": {
+      "n": 229,
+      "found": [
+        0.9519650655021834,
+        0.9173822859312702,
+        0.9822222222222222
+      ],
+      "covered_half": [
+        0.9432314410480349,
+        0.9055793991416309,
+        0.9774774774774775
+      ]
+    }
+  },
+  "clean": {
+    "threshold": 0.107,
+    "n_bodies": 264,
+    "n_images": 244,
+    "all": {
+      "n": 264,
+      "found": [
+        0.9810606060606061,
+        0.9630927721916623,
+        0.9961393673893674
+      ],
+      "covered_half": [
+        0.9583333333333334,
+        0.928030303030303,
+        0.9811320754716981
+      ]
+    },
+    "<100 px": {
+      "n": 22,
+      "found": [
+        0.9090909090909091,
+        0.7619047619047619,
+        1.0
+      ],
+      "covered_half": [
+        0.9090909090909091,
+        0.7646358543417366,
+        1.0
+      ]
+    },
+    "100-999 px": {
+      "n": 41,
+      "found": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "covered_half": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    ">=1000 px": {
+      "n": 201,
+      "found": [
+        0.9850746268656716,
+        0.9661794709441396,
+        1.0
+      ],
+      "covered_half": [
+        0.9552238805970149,
+        0.9206349206349206,
+        0.9847715736040609
+      ]
+    }
+  },
+  "definitions": "Further CPU analyses (test-image overlap, per-image and per-body missed salt, F3 distance, ensemble size, native resolution, trace statistics). Cached outputs only.\n\nParts (python e55_cpu_checks3.py <part>; each writes results/cpu_checks3_<part>.json):\n  overlap  replays the original split (train_test_split on train.csv order, seed 42: test 0.1,\n           then validation 0.1 of the rest) and the clean split (CLEAN_SPLIT seed, coverage-\n           stratified). Counts clean-test images that were in the original test or validation part\n           (both informed design choices). Then, with the clean RCPS threshold refitted on the\n           unchanged calibration part, missed salt, precision and mAP on the clean test part with\n           and without those images, and the fixed MMD monitor's clean false-alarm rate on 1000\n           batches of 50 drawn only from the non-overlapping clean-test tiles.\n  tails    distribution of per-image missed salt over test images with salt, at the original\n           (0.215, original test) and clean (0.107, clean test) RCPS thresholds: mean, median,\n           75/90/95th percentiles, max, share above alpha.\n  bodies   salt bodies = 8-connected components of the true mask (128 x 128 cache). A body is\n           found if at least one of its pixels is predicted at the threshold, and covered if at\n           least half are. Recall overall and by body size (pixels: < 100, 100-999, >= 1000),\n           original (0.215) and clean (0.107) protocols, 95% percentile intervals from 2000\n           resamples of images.\n  f3dist   F3 held-out tiles of the six K = 80 / 100 draws (e34 re-run per-tile outputs).\n           Distance of each held-out tile's inline section to the nearest labelled (fine-tune or\n           calibration) section of the same volume, in inlines. Missed salt of held-out salt tiles\n           at each draw's renewed RCPS threshold (alpha 0.10, delta 0.1), by distance bin.\n           Three draws per K: descriptive only.\n",
+  "runtime_min": 0.01,
+  "provenance": {
+    "script": "eval\\e55_review3_cpu.py",
+    "timestamp_utc": "2026-12-02T07:59:53+00:00",
+    "git": {
+      "commit": "677c38c170db6723f5e76eb3850b84a5280938e8",
+      "dirty": true
+    },
+    "seed": 55,
+    "python": "3.13.0",
+    "torch": "2.6.0+cu124",
+    "cuda": "12.4",
+    "gpu": "NVIDIA GeForce RTX 4050 Laptop GPU"
+  }
+}

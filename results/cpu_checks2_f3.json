@@ -1,0 +1,168 @@
+{
+  "draw0": {
+    "thresholds": {
+      "model": 0.05699999999999994,
+      "prior": 0.010000000000000009
+    },
+    "precision": {
+      "model": 0.37502621534331615,
+      "prior": 0.17048768014167073,
+      "difference": 0.20453853520164542,
+      "difference_ci95": [
+        0.136881786104624,
+        0.29590222348873785
+      ]
+    },
+    "area_ratio": {
+      "model": 2.6033559522877936,
+      "prior": 4.8107497792136655,
+      "difference": -2.207393826925872,
+      "difference_ci95": [
+        -3.4509917198372277,
+        -1.4329160578802282
+      ]
+    },
+    "sections": {
+      "heldout": 13,
+      "opened_with_model": 13,
+      "with_salt": 12,
+      "opened_without_salt": 1,
+      "salt_sections_not_opened": 0
+    },
+    "monitor": {
+      "calibration_half": {
+        "n_reference": 49,
+        "false_alarm_heldout": {
+          "10": 0.006,
+          "25": 0.0
+        },
+        "alarm_tgs": {
+          "25": 0.474,
+          "50": 0.71
+        }
+      },
+      "all_labelled": {
+        "n_reference": 100,
+        "false_alarm_heldout": {
+          "10": 0.008,
+          "25": 0.0
+        },
+        "alarm_tgs": {
+          "25": 0.724,
+          "50": 0.96
+        }
+      }
+    }
+  },
+  "draw1": {
+    "thresholds": {
+      "model": 0.050999999999999934,
+      "prior": 0.010000000000000009
+    },
+    "precision": {
+      "model": 0.46630133563003984,
+      "prior": 0.18409126068856885,
+      "difference": 0.282210074941471,
+      "difference_ci95": [
+        0.21079940001574451,
+        0.3405804756604007
+      ]
+    },
+    "area_ratio": {
+      "model": 1.9852695520121488,
+      "prior": 4.837661351556568,
+      "difference": -2.852391799544419,
+      "difference_ci95": [
+        -3.904320836560118,
+        -2.1236162938496648
+      ]
+    },
+    "sections": {
+      "heldout": 19,
+      "opened_with_model": 19,
+      "with_salt": 16,
+      "opened_without_salt": 3,
+      "salt_sections_not_opened": 0
+    },
+    "monitor": {
+      "calibration_half": {
+        "n_reference": 49,
+        "false_alarm_heldout": {
+          "10": 0.006,
+          "25": 0.02
+        },
+        "alarm_tgs": {
+          "25": 0.462,
+          "50": 0.726
+        }
+      },
+      "all_labelled": {
+        "n_reference": 104,
+        "false_alarm_heldout": {
+          "10": 0.002,
+          "25": 0.0
+        },
+        "alarm_tgs": {
+          "25": 0.428,
+          "50": 0.826
+        }
+      }
+    }
+  },
+  "draw2": {
+    "thresholds": {
+      "model": 0.09399999999999997,
+      "prior": 0.0
+    },
+    "precision": {
+      "model": 0.5310720320420552,
+      "prior": 0.115987548828125,
+      "difference": 0.4150844832139302,
+      "difference_ci95": [
+        0.33785110747223146,
+        0.4949929368161769
+      ]
+    },
+    "area_ratio": {
+      "model": 1.831219676478946,
+      "prior": 6.03513055558479,
+      "difference": -4.203910879105845,
+      "difference_ci95": [
+        -5.406833904213662,
+        -3.4838581443910184
+      ]
+    },
+    "sections": {
+      "heldout": 17,
+      "opened_with_model": 16,
+      "with_salt": 14,
+      "opened_without_salt": 2,
+      "salt_sections_not_opened": 0
+    },
+    "monitor": {
+      "calibration_half": {
+        "n_reference": 56,
+        "false_alarm_heldout": {
+          "10": 0.01,
+          "25": 0.004
+        },
+        "alarm_tgs": {
+          "25": 0.234,
+          "50": 0.482
+        }
+      },
+      "all_labelled": {
+        "n_reference": 105,
+        "false_alarm_heldout": {
+          "10": 0.004,
+          "25": 0.0
+        },
+        "alarm_tgs": {
+          "25": 0.436,
+          "50": 0.848
+        }
+      }
+    }
+  },
+  "definitions": "Further CPU analyses (monitor partitions, F3 after adaptation, boundary misses, AUROC intervals, near-duplicates, interpreter effort). Cached outputs only.\n\nParts (python e54_cpu_checks2.py <part>; each writes results/cpu_checks2_<part>.json):\n  partitions clean-protocol monitor over 100 random partitions of the 700 clean calibration + test tiles\n         into a 300-tile reference and a 400-tile pool (statistics from e48's cache, unshifted):\n         per partition the false-alarm rate on 500 batches of 50 and the two-in-a-row alarm rate on\n         200 surveys of 20 batches; spread over partitions (2.5 / 50 / 97.5 percentiles)\n  f3     from the e34 re-run per-tile outputs (K = 100, three draws):\n           model vs image-blind depth prior (e38 construction) at each one's RCPS alpha 0.10\n               threshold on held-out tiles: precision and predicted-over-true area, difference with a\n               95% percentile interval from 2000 bootstrap resamples of held-out sections\n           held-out sections with at least one tile carrying predicted salt at the renewed threshold\n               (sections an interpreter opens) vs all held-out sections (no model), and the share of\n               salt-bearing sections among them\n           monitor after adaptation (four statistics, KS, Bonferroni, 0.01, as e34) with the\n               calibration half as reference vs all labelled tiles (fine-tune + calibration) as\n               reference: false alarms on 500 random held-out batches (n = 10, 25) and alarm rate on\n               500 batches of TGS test tiles (n = 25, 50)\n  boundary missed salt at the certified threshold split into boundary band (salt pixels within 5 px of\n         the true boundary) and interior, original (0.215) and clean (0.107) protocols\n  auroc_ci error-detection AUROC with a 95% percentile interval over 1000 image-bootstrap resamples, same\n         seeded pixel subsample as e05 (analysis model v2_mtl_long), for every row of Table 3\n  duplicates nearest-neighbour similarity of each TGS test image to the training images (Pearson correlation\n         of the 101 x 101 grey images): share of test images with r >= 0.95 / 0.99 to some training image\n  effort interpreter effort model and monitor break-even (pure arithmetic from stated counts)\n"
+}

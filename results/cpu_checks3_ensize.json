@@ -1,0 +1,514 @@
+{
+  "same_seed0_as_v2_mtl_long_cache": true,
+  "by_N": {
+    "1": {
+      "subsets": [
+        {
+          "seeds": [
+            0
+          ],
+          "pixel_error_rate": 0.0490966796875,
+          "ause_total_entropy": 0.004312713522433148,
+          "auroc_total_entropy": 0.920145808620254
+        },
+        {
+          "seeds": [
+            1
+          ],
+          "pixel_error_rate": 0.043154296875,
+          "ause_total_entropy": 0.004038481960160129,
+          "auroc_total_entropy": 0.9150507204621758
+        },
+        {
+          "seeds": [
+            2
+          ],
+          "pixel_error_rate": 0.04865234375,
+          "ause_total_entropy": 0.005354274892220593,
+          "auroc_total_entropy": 0.9071400699362436
+        },
+        {
+          "seeds": [
+            3
+          ],
+          "pixel_error_rate": 0.0549267578125,
+          "ause_total_entropy": 0.003771710454117976,
+          "auroc_total_entropy": 0.9358748235213192
+        },
+        {
+          "seeds": [
+            4
+          ],
+          "pixel_error_rate": 0.04732177734375,
+          "ause_total_entropy": 0.003898647202136481,
+          "auroc_total_entropy": 0.9236961375769515
+        }
+      ],
+      "summary": {
+        "pixel_error_rate": {
+          "mean": 0.04863037109375,
+          "min": 0.043154296875,
+          "max": 0.0549267578125
+        },
+        "ause_total_entropy": {
+          "mean": 0.004275165606213665,
+          "min": 0.003771710454117976,
+          "max": 0.005354274892220593
+        },
+        "auroc_total_entropy": {
+          "mean": 0.9203815120233887,
+          "min": 0.9071400699362436,
+          "max": 0.9358748235213192
+        }
+      }
+    },
+    "2": {
+      "subsets": [
+        {
+          "seeds": [
+            0,
+            1
+          ],
+          "pixel_error_rate": 0.04399658203125,
+          "ause_total_entropy": 0.0033668091884144708,
+          "auroc_total_entropy": 0.9292803901492024,
+          "ause_mi": 0.008550770367963647,
+          "auroc_mi": 0.8499995819330668
+        },
+        {
+          "seeds": [
+            0,
+            2
+          ],
+          "pixel_error_rate": 0.0453662109375,
+          "ause_total_entropy": 0.0036120734339530765,
+          "auroc_total_entropy": 0.9266221165879436,
+          "ause_mi": 0.007861027452550342,
+          "auroc_mi": 0.8651978379081987
+        },
+        {
+          "seeds": [
+            0,
+            3
+          ],
+          "pixel_error_rate": 0.04971923828125,
+          "ause_total_entropy": 0.0033963947860733263,
+          "auroc_total_entropy": 0.9359985836729333,
+          "ause_mi": 0.012975030829241955,
+          "auroc_mi": 0.818462761842637
+        },
+        {
+          "seeds": [
+            0,
+            4
+          ],
+          "pixel_error_rate": 0.0432470703125,
+          "ause_total_entropy": 0.0033755660406862968,
+          "auroc_total_entropy": 0.9265911196869436,
+          "ause_mi": 0.009963975135825944,
+          "auroc_mi": 0.8280831403503759
+        },
+        {
+          "seeds": [
+            1,
+            2
+          ],
+          "pixel_error_rate": 0.04415771484375,
+          "ause_total_entropy": 0.003591514291385688,
+          "auroc_total_entropy": 0.9275774602948504,
+          "ause_mi": 0.008265142719286231,
+          "auroc_mi": 0.8574279345039253
+        },
+        {
+          "seeds": [
+            1,
+            3
+          ],
+          "pixel_error_rate": 0.04717529296875,
+          "ause_total_entropy": 0.003173421058121765,
+          "auroc_total_entropy": 0.9368827624955172,
+          "ause_mi": 0.010272130606540175,
+          "auroc_mi": 0.8481596587464109
+        },
+        {
+          "seeds": [
+            1,
+            4
+          ],
+          "pixel_error_rate": 0.04305908203125,
+          "ause_total_entropy": 0.0032602787039638067,
+          "auroc_total_entropy": 0.9300984920590851,
+          "ause_mi": 0.0077091713999455505,
+          "auroc_mi": 0.8599821602426612
+        },
+        {
+          "seeds": [
+            2,
+            3
+          ],
+          "pixel_error_rate": 0.04646728515625,
+          "ause_total_entropy": 0.0036462023422773994,
+          "auroc_total_entropy": 0.9266129067734221,
+          "ause_mi": 0.012095210572404267,
+          "auroc_mi": 0.822196897991179
+        },
+        {
+          "seeds": [
+            2,
+            4
+          ],
+          "pixel_error_rate": 0.04594970703125,
+          "ause_total_entropy": 0.003451568183879935,
+          "auroc_total_entropy": 0.9301526561917659,
+          "ause_mi": 0.009006829208186023,
+          "auroc_mi": 0.8491022973615394
+        },
+        {
+          "seeds": [
+            3,
+            4
+          ],
+          "pixel_error_rate": 0.04836181640625,
+          "ause_total_entropy": 0.0031982704047155285,
+          "auroc_total_entropy": 0.9375749422632992,
+          "ause_mi": 0.014594343856230185,
+          "auroc_mi": 0.8023996164533456
+        }
+      ],
+      "summary": {
+        "pixel_error_rate": {
+          "mean": 0.04575,
+          "min": 0.04305908203125,
+          "max": 0.04971923828125
+        },
+        "ause_total_entropy": {
+          "mean": 0.0034072098433471287,
+          "min": 0.003173421058121765,
+          "max": 0.0036462023422773994
+        },
+        "auroc_total_entropy": {
+          "mean": 0.9307391430174963,
+          "min": 0.9265911196869436,
+          "max": 0.9375749422632992
+        },
+        "ause_mi": {
+          "mean": 0.01012936321481743,
+          "min": 0.0077091713999455505,
+          "max": 0.014594343856230185
+        },
+        "auroc_mi": {
+          "mean": 0.840101188733334,
+          "min": 0.8023996164533456,
+          "max": 0.8651978379081987
+        }
+      }
+    },
+    "3": {
+      "subsets": [
+        {
+          "seeds": [
+            0,
+            1,
+            2
+          ],
+          "pixel_error_rate": 0.04546630859375,
+          "ause_total_entropy": 0.0031140989706603586,
+          "auroc_total_entropy": 0.9369672889245386,
+          "ause_mi": 0.005244695871711248,
+          "auroc_mi": 0.8989225744431733
+        },
+        {
+          "seeds": [
+            0,
+            1,
+            3
+          ],
+          "pixel_error_rate": 0.04651611328125,
+          "ause_total_entropy": 0.003103210493029014,
+          "auroc_total_entropy": 0.9374857559128917,
+          "ause_mi": 0.006437572949604968,
+          "auroc_mi": 0.8792447138018455
+        },
+        {
+          "seeds": [
+            0,
+            1,
+            4
+          ],
+          "pixel_error_rate": 0.0450439453125,
+          "ause_total_entropy": 0.002960320333804104,
+          "auroc_total_entropy": 0.9387010758007363,
+          "ause_mi": 0.005665965385287707,
+          "auroc_mi": 0.8910443565928692
+        },
+        {
+          "seeds": [
+            0,
+            2,
+            3
+          ],
+          "pixel_error_rate": 0.0473681640625,
+          "ause_total_entropy": 0.003287760169208987,
+          "auroc_total_entropy": 0.9348898684540725,
+          "ause_mi": 0.006648017589034862,
+          "auroc_mi": 0.8794558502326708
+        },
+        {
+          "seeds": [
+            0,
+            2,
+            4
+          ],
+          "pixel_error_rate": 0.043759765625,
+          "ause_total_entropy": 0.003292909032302317,
+          "auroc_total_entropy": 0.9297518770062715,
+          "ause_mi": 0.005606040109828713,
+          "auroc_mi": 0.886875044810833
+        },
+        {
+          "seeds": [
+            0,
+            3,
+            4
+          ],
+          "pixel_error_rate": 0.0460986328125,
+          "ause_total_entropy": 0.00315667851185643,
+          "auroc_total_entropy": 0.9353242302750244,
+          "ause_mi": 0.007541865872496948,
+          "auroc_mi": 0.8617551608559302
+        },
+        {
+          "seeds": [
+            1,
+            2,
+            3
+          ],
+          "pixel_error_rate": 0.046044921875,
+          "ause_total_entropy": 0.003092617165894016,
+          "auroc_total_entropy": 0.9370617640368161,
+          "ause_mi": 0.005887994706821492,
+          "auroc_mi": 0.8901946697814751
+        },
+        {
+          "seeds": [
+            1,
+            2,
+            4
+          ],
+          "pixel_error_rate": 0.04353271484375,
+          "ause_total_entropy": 0.0030156365235161258,
+          "auroc_total_entropy": 0.9355196926341153,
+          "ause_mi": 0.00538333597580353,
+          "auroc_mi": 0.8920551860096068
+        },
+        {
+          "seeds": [
+            1,
+            3,
+            4
+          ],
+          "pixel_error_rate": 0.04623291015625,
+          "ause_total_entropy": 0.0028847414340422506,
+          "auroc_total_entropy": 0.941203618766727,
+          "ause_mi": 0.00705918946815249,
+          "auroc_mi": 0.8751612154982417
+        },
+        {
+          "seeds": [
+            2,
+            3,
+            4
+          ],
+          "pixel_error_rate": 0.0443798828125,
+          "ause_total_entropy": 0.0033505885335396624,
+          "auroc_total_entropy": 0.9289933562928923,
+          "ause_mi": 0.007313399341981361,
+          "auroc_mi": 0.8644591488702309
+        }
+      ],
+      "summary": {
+        "pixel_error_rate": {
+          "mean": 0.0454443359375,
+          "min": 0.04353271484375,
+          "max": 0.0473681640625
+        },
+        "ause_total_entropy": {
+          "mean": 0.003125856116785327,
+          "min": 0.0028847414340422506,
+          "max": 0.0033505885335396624
+        },
+        "auroc_total_entropy": {
+          "mean": 0.9355898528104086,
+          "min": 0.9289933562928923,
+          "max": 0.941203618766727
+        },
+        "ause_mi": {
+          "mean": 0.006278807727072332,
+          "min": 0.005244695871711248,
+          "max": 0.007541865872496948
+        },
+        "auroc_mi": {
+          "mean": 0.8819167920896878,
+          "min": 0.8617551608559302,
+          "max": 0.8989225744431733
+        }
+      }
+    },
+    "4": {
+      "subsets": [
+        {
+          "seeds": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "pixel_error_rate": 0.04643798828125,
+          "ause_total_entropy": 0.003004051264894187,
+          "auroc_total_entropy": 0.9395043178412023,
+          "ause_mi": 0.00501520940590269,
+          "auroc_mi": 0.9022922022773561
+        },
+        {
+          "seeds": [
+            0,
+            1,
+            2,
+            4
+          ],
+          "pixel_error_rate": 0.04277099609375,
+          "ause_total_entropy": 0.003045428745384324,
+          "auroc_total_entropy": 0.9337156755379145,
+          "ause_mi": 0.004929756265571717,
+          "auroc_mi": 0.896354834799125
+        },
+        {
+          "seeds": [
+            0,
+            1,
+            3,
+            4
+          ],
+          "pixel_error_rate": 0.04603271484375,
+          "ause_total_entropy": 0.002909429344905543,
+          "auroc_total_entropy": 0.9405907289157727,
+          "ause_mi": 0.005834100102568365,
+          "auroc_mi": 0.8891928541986269
+        },
+        {
+          "seeds": [
+            0,
+            2,
+            3,
+            4
+          ],
+          "pixel_error_rate": 0.04423095703125,
+          "ause_total_entropy": 0.0032020941812453017,
+          "auroc_total_entropy": 0.9318479084764815,
+          "ause_mi": 0.005471168425606764,
+          "auroc_mi": 0.8884825317494568
+        },
+        {
+          "seeds": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "pixel_error_rate": 0.04404296875,
+          "ause_total_entropy": 0.00297606988605792,
+          "auroc_total_entropy": 0.9363752944897877,
+          "ause_mi": 0.005385300002953759,
+          "auroc_mi": 0.891875318952741
+        }
+      ],
+      "summary": {
+        "pixel_error_rate": {
+          "mean": 0.044703124999999996,
+          "min": 0.04277099609375,
+          "max": 0.04643798828125
+        },
+        "ause_total_entropy": {
+          "mean": 0.0030274146844974552,
+          "min": 0.002909429344905543,
+          "max": 0.0032020941812453017
+        },
+        "auroc_total_entropy": {
+          "mean": 0.9364067850522317,
+          "min": 0.9318479084764815,
+          "max": 0.9405907289157727
+        },
+        "ause_mi": {
+          "mean": 0.005327106840520659,
+          "min": 0.004929756265571717,
+          "max": 0.005834100102568365
+        },
+        "auroc_mi": {
+          "mean": 0.8936395483954612,
+          "min": 0.8884825317494568,
+          "max": 0.9022922022773561
+        }
+      }
+    },
+    "5": {
+      "subsets": [
+        {
+          "seeds": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "pixel_error_rate": 0.044208984375,
+          "ause_total_entropy": 0.0029734814025291077,
+          "auroc_total_entropy": 0.9368542791016479,
+          "ause_mi": 0.0049197852374691965,
+          "auroc_mi": 0.8988703331242767
+        }
+      ],
+      "summary": {
+        "pixel_error_rate": {
+          "mean": 0.044208984375,
+          "min": 0.044208984375,
+          "max": 0.044208984375
+        },
+        "ause_total_entropy": {
+          "mean": 0.0029734814025291077,
+          "min": 0.0029734814025291077,
+          "max": 0.0029734814025291077
+        },
+        "auroc_total_entropy": {
+          "mean": 0.9368542791016479,
+          "min": 0.9368542791016479,
+          "max": 0.9368542791016479
+        },
+        "ause_mi": {
+          "mean": 0.0049197852374691965,
+          "min": 0.0049197852374691965,
+          "max": 0.0049197852374691965
+        },
+        "auroc_mi": {
+          "mean": 0.8988703331242767,
+          "min": 0.8988703331242767,
+          "max": 0.8988703331242767
+        }
+      }
+    }
+  },
+  "definitions": "Further CPU analyses (test-image overlap, per-image and per-body missed salt, F3 distance, ensemble size, native resolution, trace statistics). Cached outputs only.\n\nParts (python e55_cpu_checks3.py <part>; each writes results/cpu_checks3_<part>.json):\n  overlap  replays the original split (train_test_split on train.csv order, seed 42: test 0.1,\n           then validation 0.1 of the rest) and the clean split (CLEAN_SPLIT seed, coverage-\n           stratified). Counts clean-test images that were in the original test or validation part\n           (both informed design choices). Then, with the clean RCPS threshold refitted on the\n           unchanged calibration part, missed salt, precision and mAP on the clean test part with\n           and without those images, and the fixed MMD monitor's clean false-alarm rate on 1000\n           batches of 50 drawn only from the non-overlapping clean-test tiles.\n  tails    distribution of per-image missed salt over test images with salt, at the original\n           (0.215, original test) and clean (0.107, clean test) RCPS thresholds: mean, median,\n           75/90/95th percentiles, max, share above alpha.\n  bodies   salt bodies = 8-connected components of the true mask (128 x 128 cache). A body is\n           found if at least one of its pixels is predicted at the threshold, and covered if at\n           least half are. Recall overall and by body size (pixels: < 100, 100-999, >= 1000),\n           original (0.215) and clean (0.107) protocols, 95% percentile intervals from 2000\n           resamples of images.\n  f3dist   F3 held-out tiles of the six K = 80 / 100 draws (e34 re-run per-tile outputs).\n           Distance of each held-out tile's inline section to the nearest labelled (fine-tune or\n           calibration) section of the same volume, in inlines. Missed salt of held-out salt tiles\n           at each draw's renewed RCPS threshold (alpha 0.10, delta 0.1), by distance bin.\n           Three draws per K: descriptive only.\n",
+  "runtime_min": 0.37,
+  "provenance": {
+    "script": "eval\\e55_review3_cpu.py",
+    "timestamp_utc": "2026-12-02T08:01:42+00:00",
+    "git": {
+      "commit": "677c38c170db6723f5e76eb3850b84a5280938e8",
+      "dirty": true
+    },
+    "seed": 55,
+    "python": "3.13.0",
+    "torch": "2.6.0+cu124",
+    "cuda": "12.4",
+    "gpu": "NVIDIA GeForce RTX 4050 Laptop GPU"
+  }
+}

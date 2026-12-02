@@ -1,0 +1,47 @@
+{
+  "variant": "mtl_ce_long",
+  "base_variant": "mtl_ce",
+  "recipe": "long",
+  "max_epochs": 80,
+  "lr_scheduler_hparams": {
+    "lr_scheduler_patience": 5,
+    "lr_scheduler_gamma": 0.3,
+    "lr_scheduler_monitor": "val_mAP",
+    "lr_scheduler_mode": "max"
+  },
+  "seed": 2,
+  "loss_hparams": {
+    "alpha": 0.97,
+    "gamma": 2,
+    "delta": 0.1,
+    "mu": 0.03,
+    "epsilon": 0.07,
+    "use_tversky": false,
+    "mask_loss": "ce",
+    "lovasz_weight": 0.5,
+    "aux_tasks": true
+  },
+  "model_hparams": {
+    "encoder_name": "mit_b0",
+    "activation": null,
+    "classes": 2,
+    "decoder_attention_type": "scse",
+    "head_dropout": 0.5,
+    "inplace_ds_dropout": false
+  },
+  "data_hparams": {
+    "dtm_mode": "signed",
+    "shuffle_train": true
+  },
+  "best_checkpoint": "checkpoints/v2/mtl_ce_long_seed2-epoch=52-val_mAP=0.8164.ckpt",
+  "best_val_mAP": 0.8163888454437256,
+  "epochs_run": 63,
+  "stopped_early": true,
+  "wall_clock_min": 65.63006790479024,
+  "git": {
+    "commit": "677c38c170db6723f5e76eb3850b84a5280938e8",
+    "dirty": true
+  },
+  "config_file": "src/config/saltformer_mtl_v2.yaml",
+  "smoke": false
+}

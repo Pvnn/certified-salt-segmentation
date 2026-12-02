@@ -1,0 +1,1293 @@
+{
+  "set": "v2_mtl_long",
+  "members": [
+    "mtl_long_seed0",
+    "mtl_long_seed1",
+    "mtl_long_seed2"
+  ],
+  "R": 200,
+  "steps": 400,
+  "n_eval_salt": 198,
+  "by_K": {
+    "100": [
+      {
+        "draw": 0,
+        "n_calibration_salt": 32,
+        "n_heldout_salt": 166,
+        "finetuned": {
+          "train_volume": {
+            "0.05": {
+              "rcps": {
+                "mean_missed": 0.0,
+                "std_missed": 0.0,
+                "share_splits_above_alpha": 0.0,
+                "mean_threshold": 0.0,
+                "min_threshold": 0.0
+              },
+              "crc": {
+                "mean_missed": 0.12668081329061306,
+                "std_missed": 0.0075494195212112815,
+                "share_splits_above_alpha": 1.0,
+                "mean_threshold": 0.14400000000000004,
+                "min_threshold": 0.14400000000000002
+              }
+            },
+            "0.1": {
+              "rcps": {
+                "mean_missed": 0.09224344994507253,
+                "std_missed": 0.006478479601003332,
+                "share_splits_above_alpha": 0.1,
+                "mean_threshold": 0.10299999999999997,
+                "min_threshold": 0.10299999999999998
+              },
+              "crc": {
+                "mean_missed": 0.23534403263732018,
+                "std_missed": 0.01006582595588637,
+                "share_splits_above_alpha": 1.0,
+                "mean_threshold": 0.24000000000000007,
+                "min_threshold": 0.24
+              }
+            },
+            "0.2": {
+              "rcps": {
+                "mean_missed": 0.2243779954992824,
+                "std_missed": 0.010101554076593128,
+                "share_splits_above_alpha": 0.975,
+                "mean_threshold": 0.23,
+                "min_threshold": 0.22999999999999998
+              },
+              "crc": {
+                "mean_missed": 0.45782314794319867,
+                "std_missed": 0.012283380283310484,
+                "share_splits_above_alpha": 1.0,
+                "mean_threshold": 0.41699999999999987,
+                "min_threshold": 0.41700000000000004
+              }
+            }
+          },
+          "eval_volumes": {
+            "0.05": {
+              "rcps": {
+                "mean_missed": 0.0,
+                "std_missed": 0.0,
+                "share_splits_above_alpha": 0.0,
+                "mean_threshold": 0.0,
+                "min_threshold": 0.0
+              },
+              "crc": {
+                "mean_missed": 0.025866454556136634,
+                "std_missed": 0.021629899316484118,
+                "share_splits_above_alpha": 0.15,
+                "mean_threshold": 0.018725000000000002,
+                "min_threshold": 0.0010000000000000009
+              }
+            },
+            "0.1": {
+              "rcps": {
+                "mean_missed": 0.015826947908574404,
+                "std_missed": 0.015997033386894163,
+                "share_splits_above_alpha": 0.0,
+                "mean_threshold": 0.009300000000000004,
+                "min_threshold": 0.0010000000000000009
+              },
+              "crc": {
+                "mean_missed": 0.07476628307167299,
+                "std_missed": 0.0350271282761889,
+                "share_splits_above_alpha": 0.26,
+                "mean_threshold": 0.07858499999999997,
+                "min_threshold": 0.006000000000000005
+              }
+            },
+            "0.2": {
+              "rcps": {
+                "mean_missed": 0.0687971616029078,
+                "std_missed": 0.033683638918558585,
+                "share_splits_above_alpha": 0.0,
+                "mean_threshold": 0.07085999999999998,
+                "min_threshold": 0.006000000000000005
+              },
+              "crc": {
+                "mean_missed": 0.17905759334810908,
+                "std_missed": 0.05331708920381399,
+                "share_splits_above_alpha": 0.35,
+                "mean_threshold": 0.18741999999999998,
+                "min_threshold": 0.08699999999999997
+              }
+            }
+          }
+        },
+        "zero_shot": {
+          "train_volume": {
+            "0.05": {
+              "rcps": {
+                "mean_missed": 0.0,
+                "std_missed": 0.0,
+                "share_splits_above_alpha": 0.0,
+                "mean_threshold": 0.0,
+                "min_threshold": 0.0
+              },
+              "crc": {
+                "mean_missed": 0.0,
+                "std_missed": 0.0,
+                "share_splits_above_alpha": 0.0,
+                "mean_threshold": 0.0,
+                "min_threshold": 0.0
+              }
+            },
+            "0.1": {
+              "rcps": {
+                "mean_missed": 0.0,
+                "std_missed": 0.0,
+                "share_splits_above_alpha": 0.0,
+                "mean_threshold": 0.0,
+                "min_threshold": 0.0
+              },
+              "crc": {
+                "mean_missed": 0.13164474078021038,
+                "std_missed": 0.006832640141107858,
+                "share_splits_above_alpha": 1.0,
+                "mean_threshold": 0.0020000000000000018,
+                "min_threshold": 0.0020000000000000018
+              }
+            },
+            "0.2": {
+              "rcps": {
+                "mean_missed": 0.13164474078021038,
+                "std_missed": 0.006832640141107858,
+                "share_splits_above_alpha": 0.0,
+                "mean_threshold": 0.0020000000000000018,
+                "min_threshold": 0.0020000000000000018
+              },
+              "crc": {
+                "mean_missed": 0.24367678498603382,
+                "std_missed": 0.009383009423139105,
+                "share_splits_above_alpha": 1.0,
+                "mean_threshold": 0.008000000000000007,
+                "min_threshold": 0.008000000000000007
+              }
+            }
+          },
+          "eval_volumes": {
+            "0.05": {
+              "rcps": {
+                "mean_missed": 0.0,
+                "std_missed": 0.0,
+                "share_splits_above_alpha": 0.0,
+                "mean_threshold": 0.0,
+                "min_threshold": 0.0
+              },
+              "crc": {
+                "mean_missed": 0.0,
+                "std_missed": 0.0,
+                "share_splits_above_alpha": 0.0,
+                "mean_threshold": 0.0,
+                "min_threshold": 0.0
+              }
+            },
+            "0.1": {
+              "rcps": {
+                "mean_missed": 0.0,
+                "std_missed": 0.0,
+                "share_splits_above_alpha": 0.0,
+                "mean_threshold": 0.0,
+                "min_threshold": 0.0
+              },
+              "crc": {
+                "mean_missed": 0.02295894051972084,
+                "std_missed": 0.0436696876308561,
+                "share_splits_above_alpha": 0.04,
+                "mean_threshold": 0.00026500000000000026,
+                "min_threshold": 0.0
+              }
+            },
+            "0.2": {
+              "rcps": {
+                "mean_missed": 0.016064349019396428,
+                "std_missed": 0.036506282710028086,
+                "share_splits_above_alpha": 0.0,
+                "mean_threshold": 0.00017500000000000016,
+                "min_threshold": 0.0
+              },
+              "crc": {
+                "mean_missed": 0.16137766788977498,
+                "std_missed": 0.05302869149685206,
+                "share_splits_above_alpha": 0.19,
+                "mean_threshold": 0.003360000000000003,
+                "min_threshold": 0.0
+              }
+            }
+          }
+        },
+        "minutes": 7.6585806727409365
+      },
+      {
+        "draw": 1,
+        "n_calibration_salt": 32,
+        "n_heldout_salt": 166,
+        "finetuned": {
+          "train_volume": {
+            "0.05": {
+              "rcps": {
+                "mean_missed": 0.0,
+                "std_missed": 0.0,
+                "share_splits_above_alpha": 0.0,
+                "mean_threshold": 0.0,
+                "min_threshold": 0.0
+              },
+              "crc": {
+                "mean_missed": 0.1388006100138518,
+                "std_missed": 0.009614560357826492,
+                "share_splits_above_alpha": 1.0,
+                "mean_threshold": 0.17699999999999996,
+                "min_threshold": 0.17699999999999994
+              }
+            },
+            "0.1": {
+              "rcps": {
+                "mean_missed": 0.09340196319028696,
+                "std_missed": 0.00784000289341897,
+                "share_splits_above_alpha": 0.235,
+                "mean_threshold": 0.11200000000000003,
+                "min_threshold": 0.11199999999999999
+              },
+              "crc": {
+                "mean_missed": 0.29638067199827167,
+                "std_missed": 0.011384182941238457,
+                "share_splits_above_alpha": 1.0,
+                "mean_threshold": 0.3410000000000001,
+                "min_threshold": 0.34099999999999997
+              }
+            },
+            "0.2": {
+              "rcps": {
+                "mean_missed": 0.29209424768040465,
+                "std_missed": 0.011361604732120795,
+                "share_splits_above_alpha": 1.0,
+                "mean_threshold": 0.3369999999999999,
+                "min_threshold": 0.33699999999999997
+              },
+              "crc": {
+                "mean_missed": 0.40323669414034796,
+                "std_missed": 0.012067340578481326,
+                "share_splits_above_alpha": 1.0,
+                "mean_threshold": 0.43099999999999994,
+                "min_threshold": 0.43099999999999994
+              }
+            }
+          },
+          "eval_volumes": {
+            "0.05": {
+              "rcps": {
+                "mean_missed": 0.0,
+                "std_missed": 0.0,
+                "share_splits_above_alpha": 0.0,
+                "mean_threshold": 0.0,
+                "min_threshold": 0.0
+              },
+              "crc": {
+                "mean_missed": 0.03306008239070139,
+                "std_missed": 0.027814383787400507,
+                "share_splits_above_alpha": 0.225,
+                "mean_threshold": 0.03583499999999999,
+                "min_threshold": 0.0020000000000000018
+              }
+            },
+            "0.1": {
+              "rcps": {
+                "mean_missed": 0.0233254208220755,
+                "std_missed": 0.020742363514397226,
+                "share_splits_above_alpha": 0.005,
+                "mean_threshold": 0.023695,
+                "min_threshold": 0.0010000000000000009
+              },
+              "crc": {
+                "mean_missed": 0.08701613124930052,
+                "std_missed": 0.04668534559114384,
+                "share_splits_above_alpha": 0.35,
+                "mean_threshold": 0.10397499999999997,
+                "min_threshold": 0.013000000000000012
+              }
+            },
+            "0.2": {
+              "rcps": {
+                "mean_missed": 0.08083246050396826,
+                "std_missed": 0.044938544514963145,
+                "share_splits_above_alpha": 0.015,
+                "mean_threshold": 0.09600499999999997,
+                "min_threshold": 0.010000000000000009
+              },
+              "crc": {
+                "mean_missed": 0.18246092979670409,
+                "std_missed": 0.060295868481877894,
+                "share_splits_above_alpha": 0.385,
+                "mean_threshold": 0.22401,
+                "min_threshold": 0.08299999999999996
+              }
+            }
+          }
+        },
+        "zero_shot": {
+          "train_volume": {
+            "0.05": {
+              "rcps": {
+                "mean_missed": 0.0,
+                "std_missed": 0.0,
+                "share_splits_above_alpha": 0.0,
+                "mean_threshold": 0.0,
+                "min_threshold": 0.0
+              },
+              "crc": {
+                "mean_missed": 0.1329183462431164,
+                "std_missed": 0.007284486408917305,
+                "share_splits_above_alpha": 1.0,
+                "mean_threshold": 0.0020000000000000018,
+                "min_threshold": 0.0020000000000000018
+              }
+            },
+            "0.1": {
+              "rcps": {
+                "mean_missed": 0.0879625107827314,
+                "std_missed": 0.005707129491113685,
+                "share_splits_above_alpha": 0.01,
+                "mean_threshold": 0.0010000000000000009,
+                "min_threshold": 0.0010000000000000009
+              },
+              "crc": {
+                "mean_missed": 0.23383814225790756,
+                "std_missed": 0.010025405631994189,
+                "share_splits_above_alpha": 1.0,
+                "mean_threshold": 0.007000000000000006,
+                "min_threshold": 0.007000000000000006
+              }
+            },
+            "0.2": {
+              "rcps": {
+                "mean_missed": 0.221115737638057,
+                "std_missed": 0.009755897944584018,
+                "share_splits_above_alpha": 0.98,
+                "mean_threshold": 0.006000000000000005,
+                "min_threshold": 0.006000000000000005
+              },
+              "crc": {
+                "mean_missed": 0.40664079112203355,
+                "std_missed": 0.01200772438242679,
+                "share_splits_above_alpha": 1.0,
+                "mean_threshold": 0.030000000000000027,
+                "min_threshold": 0.030000000000000027
+              }
+            }
+          },
+          "eval_volumes": {
+            "0.05": {
+              "rcps": {
+                "mean_missed": 0.0,
+                "std_missed": 0.0,
+                "share_splits_above_alpha": 0.0,
+                "mean_threshold": 0.0,
+                "min_threshold": 0.0
+              },
+              "crc": {
+                "mean_missed": 0.0,
+                "std_missed": 0.0,
+                "share_splits_above_alpha": 0.0,
+                "mean_threshold": 0.0,
+                "min_threshold": 0.0
+              }
+            },
+            "0.1": {
+              "rcps": {
+                "mean_missed": 0.0,
+                "std_missed": 0.0,
+                "share_splits_above_alpha": 0.0,
+                "mean_threshold": 0.0,
+                "min_threshold": 0.0
+              },
+              "crc": {
+                "mean_missed": 0.032938792688619115,
+                "std_missed": 0.05036315694260508,
+                "share_splits_above_alpha": 0.06,
+                "mean_threshold": 0.00038500000000000036,
+                "min_threshold": 0.0
+              }
+            },
+            "0.2": {
+              "rcps": {
+                "mean_missed": 0.02703062759298501,
+                "std_missed": 0.04620262980453065,
+                "share_splits_above_alpha": 0.0,
+                "mean_threshold": 0.00030500000000000026,
+                "min_threshold": 0.0
+              },
+              "crc": {
+                "mean_missed": 0.1726597057471977,
+                "std_missed": 0.05778157851203822,
+                "share_splits_above_alpha": 0.275,
+                "mean_threshold": 0.0038900000000000033,
+                "min_threshold": 0.0010000000000000009
+              }
+            }
+          }
+        },
+        "minutes": 6.952029581864675
+      },
+      {
+        "draw": 2,
+        "n_calibration_salt": 32,
+        "n_heldout_salt": 166,
+        "finetuned": {
+          "train_volume": {
+            "0.05": {
+              "rcps": {
+                "mean_missed": 0.0,
+                "std_missed": 0.0,
+                "share_splits_above_alpha": 0.0,
+                "mean_threshold": 0.0,
+                "min_threshold": 0.0
+              },
+              "crc": {
+                "mean_missed": 0.13053998168227504,
+                "std_missed": 0.008894248405349315,
+                "share_splits_above_alpha": 1.0,
+                "mean_threshold": 0.12199999999999996,
+                "min_threshold": 0.122
+              }
+            },
+            "0.1": {
+              "rcps": {
+                "mean_missed": 0.09629599779701448,
+                "std_missed": 0.007970912885459173,
+                "share_splits_above_alpha": 0.33,
+                "mean_threshold": 0.08899999999999997,
+                "min_threshold": 0.08899999999999997
+              },
+              "crc": {
+                "mean_missed": 0.30660197164615355,
+                "std_missed": 0.011177030149140475,
+                "share_splits_above_alpha": 1.0,
+                "mean_threshold": 0.3049999999999999,
+                "min_threshold": 0.30499999999999994
+              }
+            },
+            "0.2": {
+              "rcps": {
+                "mean_missed": 0.28811153368115305,
+                "std_missed": 0.011133425899177745,
+                "share_splits_above_alpha": 1.0,
+                "mean_threshold": 0.287,
+                "min_threshold": 0.28700000000000003
+              },
+              "crc": {
+                "mean_missed": 0.49731117088011445,
+                "std_missed": 0.011489085300253787,
+                "share_splits_above_alpha": 1.0,
+                "mean_threshold": 0.4539999999999998,
+                "min_threshold": 0.45399999999999996
+              }
+            }
+          },
+          "eval_volumes": {
+            "0.05": {
+              "rcps": {
+                "mean_missed": 0.0,
+                "std_missed": 0.0,
+                "share_splits_above_alpha": 0.0,
+                "mean_threshold": 0.0,
+                "min_threshold": 0.0
+              },
+              "crc": {
+                "mean_missed": 0.02916637595130503,
+                "std_missed": 0.02409888179565429,
+                "share_splits_above_alpha": 0.16,
+                "mean_threshold": 0.023450000000000006,
+                "min_threshold": 0.0020000000000000018
+              }
+            },
+            "0.1": {
+              "rcps": {
+                "mean_missed": 0.01830455166904503,
+                "std_missed": 0.017955784819906426,
+                "share_splits_above_alpha": 0.0,
+                "mean_threshold": 0.013405000000000005,
+                "min_threshold": 0.0010000000000000009
+              },
+              "crc": {
+                "mean_missed": 0.08167493639521307,
+                "std_missed": 0.04122123585018456,
+                "share_splits_above_alpha": 0.27,
+                "mean_threshold": 0.07439999999999997,
+                "min_threshold": 0.015000000000000013
+              }
+            },
+            "0.2": {
+              "rcps": {
+                "mean_missed": 0.07572344641539036,
+                "std_missed": 0.039596299583409704,
+                "share_splits_above_alpha": 0.005,
+                "mean_threshold": 0.06852499999999996,
+                "min_threshold": 0.013000000000000012
+              },
+              "crc": {
+                "mean_missed": 0.17938912444094085,
+                "std_missed": 0.059483578314421436,
+                "share_splits_above_alpha": 0.335,
+                "mean_threshold": 0.17549,
+                "min_threshold": 0.04999999999999993
+              }
+            }
+          }
+        },
+        "zero_shot": {
+          "train_volume": {
+            "0.05": {
+              "rcps": {
+                "mean_missed": 0.0,
+                "std_missed": 0.0,
+                "share_splits_above_alpha": 0.0,
+                "mean_threshold": 0.0,
+                "min_threshold": 0.0
+              },
+              "crc": {
+                "mean_missed": 0.08773773682984082,
+                "std_missed": 0.005544563094787702,
+                "share_splits_above_alpha": 1.0,
+                "mean_threshold": 0.0010000000000000009,
+                "min_threshold": 0.0010000000000000009
+              }
+            },
+            "0.1": {
+              "rcps": {
+                "mean_missed": 0.0,
+                "std_missed": 0.0,
+                "share_splits_above_alpha": 0.0,
+                "mean_threshold": 0.0,
+                "min_threshold": 0.0
+              },
+              "crc": {
+                "mean_missed": 0.1631598367049969,
+                "std_missed": 0.007760223613791633,
+                "share_splits_above_alpha": 1.0,
+                "mean_threshold": 0.0030000000000000027,
+                "min_threshold": 0.0030000000000000027
+              }
+            },
+            "0.2": {
+              "rcps": {
+                "mean_missed": 0.1631598367049969,
+                "std_missed": 0.007760223613791633,
+                "share_splits_above_alpha": 0.0,
+                "mean_threshold": 0.0030000000000000027,
+                "min_threshold": 0.0030000000000000027
+              },
+              "crc": {
+                "mean_missed": 0.3370890274762667,
+                "std_missed": 0.010750660003303852,
+                "share_splits_above_alpha": 1.0,
+                "mean_threshold": 0.019000000000000017,
+                "min_threshold": 0.019000000000000017
+              }
+            }
+          },
+          "eval_volumes": {
+            "0.05": {
+              "rcps": {
+                "mean_missed": 0.0,
+                "std_missed": 0.0,
+                "share_splits_above_alpha": 0.0,
+                "mean_threshold": 0.0,
+                "min_threshold": 0.0
+              },
+              "crc": {
+                "mean_missed": 0.0,
+                "std_missed": 0.0,
+                "share_splits_above_alpha": 0.0,
+                "mean_threshold": 0.0,
+                "min_threshold": 0.0
+              }
+            },
+            "0.1": {
+              "rcps": {
+                "mean_missed": 0.0,
+                "std_missed": 0.0,
+                "share_splits_above_alpha": 0.0,
+                "mean_threshold": 0.0,
+                "min_threshold": 0.0
+              },
+              "crc": {
+                "mean_missed": 0.02971047912462748,
+                "std_missed": 0.04892446515895803,
+                "share_splits_above_alpha": 0.05,
+                "mean_threshold": 0.0003500000000000003,
+                "min_threshold": 0.0
+              }
+            },
+            "0.2": {
+              "rcps": {
+                "mean_missed": 0.022694648358278877,
+                "std_missed": 0.04313920783194562,
+                "share_splits_above_alpha": 0.0,
+                "mean_threshold": 0.00025500000000000024,
+                "min_threshold": 0.0
+              },
+              "crc": {
+                "mean_missed": 0.16906143958108621,
+                "std_missed": 0.054814512423632035,
+                "share_splits_above_alpha": 0.235,
+                "mean_threshold": 0.0036850000000000034,
+                "min_threshold": 0.0
+              }
+            }
+          }
+        },
+        "minutes": 6.74030917485555
+      }
+    ],
+    "304": [
+      {
+        "draw": 0,
+        "n_calibration_salt": 97,
+        "n_heldout_salt": 101,
+        "finetuned": {
+          "train_volume": {
+            "0.05": {
+              "rcps": {
+                "mean_missed": 0.07898927724635105,
+                "std_missed": 0.01578892679523745,
+                "share_splits_above_alpha": 0.965,
+                "mean_threshold": 0.11399999999999995,
+                "min_threshold": 0.11399999999999999
+              },
+              "crc": {
+                "mean_missed": 0.18185971766111136,
+                "std_missed": 0.021322787791078563,
+                "share_splits_above_alpha": 1.0,
+                "mean_threshold": 0.24600000000000002,
+                "min_threshold": 0.246
+              }
+            },
+            "0.1": {
+              "rcps": {
+                "mean_missed": 0.18801554060366743,
+                "std_missed": 0.02143342949053401,
+                "share_splits_above_alpha": 1.0,
+                "mean_threshold": 0.25199999999999995,
+                "min_threshold": 0.252
+              },
+              "crc": {
+                "mean_missed": 0.35819839876509996,
+                "std_missed": 0.026948345454353505,
+                "share_splits_above_alpha": 1.0,
+                "mean_threshold": 0.38499999999999995,
+                "min_threshold": 0.385
+              }
+            },
+            "0.2": {
+              "rcps": {
+                "mean_missed": 0.43029844698827446,
+                "std_missed": 0.02847293248291523,
+                "share_splits_above_alpha": 1.0,
+                "mean_threshold": 0.4489999999999999,
+                "min_threshold": 0.44899999999999995
+              },
+              "crc": {
+                "mean_missed": 0.5431073318809311,
+                "std_missed": 0.029540446703010037,
+                "share_splits_above_alpha": 1.0,
+                "mean_threshold": 0.5289999999999999,
+                "min_threshold": 0.5289999999999999
+              }
+            }
+          },
+          "eval_volumes": {
+            "0.05": {
+              "rcps": {
+                "mean_missed": 0.01167618644254385,
+                "std_missed": 0.011410389370591623,
+                "share_splits_above_alpha": 0.005,
+                "mean_threshold": 0.015370000000000012,
+                "min_threshold": 0.0050000000000000044
+              },
+              "crc": {
+                "mean_missed": 0.04226914981532801,
+                "std_missed": 0.023097007760953206,
+                "share_splits_above_alpha": 0.3,
+                "mean_threshold": 0.06105499999999994,
+                "min_threshold": 0.03700000000000003
+              }
+            },
+            "0.1": {
+              "rcps": {
+                "mean_missed": 0.0437157937685497,
+                "std_missed": 0.023498463854381008,
+                "share_splits_above_alpha": 0.03,
+                "mean_threshold": 0.06276499999999995,
+                "min_threshold": 0.039000000000000035
+              },
+              "crc": {
+                "mean_missed": 0.09314541223753377,
+                "std_missed": 0.03437986608103825,
+                "share_splits_above_alpha": 0.37,
+                "mean_threshold": 0.13152,
+                "min_threshold": 0.08099999999999996
+              }
+            },
+            "0.2": {
+              "rcps": {
+                "mean_missed": 0.12541622629539995,
+                "std_missed": 0.0386252113229477,
+                "share_splits_above_alpha": 0.035,
+                "mean_threshold": 0.17331,
+                "min_threshold": 0.122
+              },
+              "crc": {
+                "mean_missed": 0.19350788355639614,
+                "std_missed": 0.044739561201030224,
+                "share_splits_above_alpha": 0.405,
+                "mean_threshold": 0.252975,
+                "min_threshold": 0.19199999999999995
+              }
+            }
+          }
+        },
+        "zero_shot": {
+          "train_volume": {
+            "0.05": {
+              "rcps": {
+                "mean_missed": 0.0,
+                "std_missed": 0.0,
+                "share_splits_above_alpha": 0.0,
+                "mean_threshold": 0.0,
+                "min_threshold": 0.0
+              },
+              "crc": {
+                "mean_missed": 0.13135937337701992,
+                "std_missed": 0.015414927001923697,
+                "share_splits_above_alpha": 1.0,
+                "mean_threshold": 0.0020000000000000018,
+                "min_threshold": 0.0020000000000000018
+              }
+            },
+            "0.1": {
+              "rcps": {
+                "mean_missed": 0.13135937337701992,
+                "std_missed": 0.015414927001923697,
+                "share_splits_above_alpha": 0.98,
+                "mean_threshold": 0.0020000000000000018,
+                "min_threshold": 0.0020000000000000018
+              },
+              "crc": {
+                "mean_missed": 0.2185043122696887,
+                "std_missed": 0.02004869768449324,
+                "share_splits_above_alpha": 1.0,
+                "mean_threshold": 0.006000000000000005,
+                "min_threshold": 0.006000000000000005
+              }
+            },
+            "0.2": {
+              "rcps": {
+                "mean_missed": 0.2529500323254682,
+                "std_missed": 0.021662719026734476,
+                "share_splits_above_alpha": 0.995,
+                "mean_threshold": 0.009000000000000008,
+                "min_threshold": 0.009000000000000008
+              },
+              "crc": {
+                "mean_missed": 0.3421367512897526,
+                "std_missed": 0.02481574859350081,
+                "share_splits_above_alpha": 1.0,
+                "mean_threshold": 0.020000000000000018,
+                "min_threshold": 0.020000000000000018
+              }
+            }
+          },
+          "eval_volumes": {
+            "0.05": {
+              "rcps": {
+                "mean_missed": 0.0,
+                "std_missed": 0.0,
+                "share_splits_above_alpha": 0.0,
+                "mean_threshold": 0.0,
+                "min_threshold": 0.0
+              },
+              "crc": {
+                "mean_missed": 0.0,
+                "std_missed": 0.0,
+                "share_splits_above_alpha": 0.0,
+                "mean_threshold": 0.0,
+                "min_threshold": 0.0
+              }
+            },
+            "0.1": {
+              "rcps": {
+                "mean_missed": 0.0,
+                "std_missed": 0.0,
+                "share_splits_above_alpha": 0.0,
+                "mean_threshold": 0.0,
+                "min_threshold": 0.0
+              },
+              "crc": {
+                "mean_missed": 0.056315338354859835,
+                "std_missed": 0.04836919957051705,
+                "share_splits_above_alpha": 0.145,
+                "mean_threshold": 0.0005950000000000005,
+                "min_threshold": 0.0
+              }
+            },
+            "0.2": {
+              "rcps": {
+                "mean_missed": 0.09969099563886431,
+                "std_missed": 0.03312810201849895,
+                "share_splits_above_alpha": 0.015,
+                "mean_threshold": 0.0012650000000000011,
+                "min_threshold": 0.0
+              },
+              "crc": {
+                "mean_missed": 0.17932870375402132,
+                "std_missed": 0.040394336215137036,
+                "share_splits_above_alpha": 0.21,
+                "mean_threshold": 0.0038100000000000035,
+                "min_threshold": 0.0020000000000000018
+              }
+            }
+          }
+        },
+        "minutes": 6.87840439081192
+      },
+      {
+        "draw": 1,
+        "n_calibration_salt": 97,
+        "n_heldout_salt": 101,
+        "finetuned": {
+          "train_volume": {
+            "0.05": {
+              "rcps": {
+                "mean_missed": 0.10529779659994197,
+                "std_missed": 0.018663643608633988,
+                "share_splits_above_alpha": 1.0,
+                "mean_threshold": 0.10899999999999999,
+                "min_threshold": 0.10899999999999999
+              },
+              "crc": {
+                "mean_missed": 0.25126902232798437,
+                "std_missed": 0.026232008310166234,
+                "share_splits_above_alpha": 1.0,
+                "mean_threshold": 0.27899999999999997,
+                "min_threshold": 0.279
+              }
+            },
+            "0.1": {
+              "rcps": {
+                "mean_missed": 0.25342267196586155,
+                "std_missed": 0.026243685091831694,
+                "share_splits_above_alpha": 1.0,
+                "mean_threshold": 0.2810000000000001,
+                "min_threshold": 0.281
+              },
+              "crc": {
+                "mean_missed": 0.3826554740189411,
+                "std_missed": 0.02819080438936555,
+                "share_splits_above_alpha": 1.0,
+                "mean_threshold": 0.363,
+                "min_threshold": 0.363
+              }
+            },
+            "0.2": {
+              "rcps": {
+                "mean_missed": 0.4969829169343839,
+                "std_missed": 0.02910348228605112,
+                "share_splits_above_alpha": 1.0,
+                "mean_threshold": 0.4439999999999999,
+                "min_threshold": 0.44399999999999995
+              },
+              "crc": {
+                "mean_missed": 0.6091057387424352,
+                "std_missed": 0.029588067173733457,
+                "share_splits_above_alpha": 1.0,
+                "mean_threshold": 0.527,
+                "min_threshold": 0.5269999999999999
+              }
+            }
+          },
+          "eval_volumes": {
+            "0.05": {
+              "rcps": {
+                "mean_missed": 0.01210311256322188,
+                "std_missed": 0.010218930306043806,
+                "share_splits_above_alpha": 0.0,
+                "mean_threshold": 0.00997000000000001,
+                "min_threshold": 0.0040000000000000036
+              },
+              "crc": {
+                "mean_missed": 0.04328708619381258,
+                "std_missed": 0.02069029730283959,
+                "share_splits_above_alpha": 0.355,
+                "mean_threshold": 0.043824999999999975,
+                "min_threshold": 0.02200000000000002
+              }
+            },
+            "0.1": {
+              "rcps": {
+                "mean_missed": 0.044806672393870796,
+                "std_missed": 0.021303977311916224,
+                "share_splits_above_alpha": 0.02,
+                "mean_threshold": 0.045384999999999974,
+                "min_threshold": 0.02300000000000002
+              },
+              "crc": {
+                "mean_missed": 0.09612266092173234,
+                "std_missed": 0.03578964643813179,
+                "share_splits_above_alpha": 0.425,
+                "mean_threshold": 0.09781999999999996,
+                "min_threshold": 0.06099999999999994
+              }
+            },
+            "0.2": {
+              "rcps": {
+                "mean_missed": 0.12827055362761827,
+                "std_missed": 0.04241583939132331,
+                "share_splits_above_alpha": 0.06,
+                "mean_threshold": 0.13687000000000002,
+                "min_threshold": 0.08499999999999996
+              },
+              "crc": {
+                "mean_missed": 0.1949774190383825,
+                "std_missed": 0.04944409631446374,
+                "share_splits_above_alpha": 0.44,
+                "mean_threshold": 0.22052499999999997,
+                "min_threshold": 0.15000000000000002
+              }
+            }
+          }
+        },
+        "zero_shot": {
+          "train_volume": {
+            "0.05": {
+              "rcps": {
+                "mean_missed": 0.0,
+                "std_missed": 0.0,
+                "share_splits_above_alpha": 0.0,
+                "mean_threshold": 0.0,
+                "min_threshold": 0.0
+              },
+              "crc": {
+                "mean_missed": 0.08867100645516017,
+                "std_missed": 0.013139765953934774,
+                "share_splits_above_alpha": 1.0,
+                "mean_threshold": 0.0010000000000000009,
+                "min_threshold": 0.0010000000000000009
+              }
+            },
+            "0.1": {
+              "rcps": {
+                "mean_missed": 0.08867100645516017,
+                "std_missed": 0.013139765953934774,
+                "share_splits_above_alpha": 0.17,
+                "mean_threshold": 0.0010000000000000009,
+                "min_threshold": 0.0010000000000000009
+              },
+              "crc": {
+                "mean_missed": 0.20729553180943688,
+                "std_missed": 0.02110676834537919,
+                "share_splits_above_alpha": 1.0,
+                "mean_threshold": 0.0050000000000000044,
+                "min_threshold": 0.0050000000000000044
+              }
+            },
+            "0.2": {
+              "rcps": {
+                "mean_missed": 0.23523349832114396,
+                "std_missed": 0.022355128431131584,
+                "share_splits_above_alpha": 0.945,
+                "mean_threshold": 0.007000000000000006,
+                "min_threshold": 0.007000000000000006
+              },
+              "crc": {
+                "mean_missed": 0.3232682078709693,
+                "std_missed": 0.025325784256846926,
+                "share_splits_above_alpha": 1.0,
+                "mean_threshold": 0.017000000000000015,
+                "min_threshold": 0.017000000000000015
+              }
+            }
+          },
+          "eval_volumes": {
+            "0.05": {
+              "rcps": {
+                "mean_missed": 0.0,
+                "std_missed": 0.0,
+                "share_splits_above_alpha": 0.0,
+                "mean_threshold": 0.0,
+                "min_threshold": 0.0
+              },
+              "crc": {
+                "mean_missed": 0.0,
+                "std_missed": 0.0,
+                "share_splits_above_alpha": 0.0,
+                "mean_threshold": 0.0,
+                "min_threshold": 0.0
+              }
+            },
+            "0.1": {
+              "rcps": {
+                "mean_missed": 0.0,
+                "std_missed": 0.0,
+                "share_splits_above_alpha": 0.0,
+                "mean_threshold": 0.0,
+                "min_threshold": 0.0
+              },
+              "crc": {
+                "mean_missed": 0.061043089491741274,
+                "std_missed": 0.04845100267995037,
+                "share_splits_above_alpha": 0.17,
+                "mean_threshold": 0.0006350000000000006,
+                "min_threshold": 0.0
+              }
+            },
+            "0.2": {
+              "rcps": {
+                "mean_missed": 0.10684477906187727,
+                "std_missed": 0.03742011555995244,
+                "share_splits_above_alpha": 0.035,
+                "mean_threshold": 0.0013800000000000012,
+                "min_threshold": 0.0010000000000000009
+              },
+              "crc": {
+                "mean_missed": 0.1869349360069667,
+                "std_missed": 0.044572117655820975,
+                "share_splits_above_alpha": 0.305,
+                "mean_threshold": 0.004035000000000004,
+                "min_threshold": 0.0020000000000000018
+              }
+            }
+          }
+        },
+        "minutes": 6.621725944677989
+      },
+      {
+        "draw": 2,
+        "n_calibration_salt": 97,
+        "n_heldout_salt": 101,
+        "finetuned": {
+          "train_volume": {
+            "0.05": {
+              "rcps": {
+                "mean_missed": 0.15271754937764703,
+                "std_missed": 0.019023641025859035,
+                "share_splits_above_alpha": 1.0,
+                "mean_threshold": 0.11399999999999995,
+                "min_threshold": 0.11399999999999999
+              },
+              "crc": {
+                "mean_missed": 0.32411866407663514,
+                "std_missed": 0.02746955217050012,
+                "share_splits_above_alpha": 1.0,
+                "mean_threshold": 0.23499999999999993,
+                "min_threshold": 0.235
+              }
+            },
+            "0.1": {
+              "rcps": {
+                "mean_missed": 0.3340713550417317,
+                "std_missed": 0.02806153166384218,
+                "share_splits_above_alpha": 1.0,
+                "mean_threshold": 0.24100000000000008,
+                "min_threshold": 0.241
+              },
+              "crc": {
+                "mean_missed": 0.5310401834016034,
+                "std_missed": 0.031143453314184437,
+                "share_splits_above_alpha": 1.0,
+                "mean_threshold": 0.38600000000000007,
+                "min_threshold": 0.386
+              }
+            },
+            "0.2": {
+              "rcps": {
+                "mean_missed": 0.5963516808414309,
+                "std_missed": 0.029702663153425478,
+                "share_splits_above_alpha": 1.0,
+                "mean_threshold": 0.43700000000000006,
+                "min_threshold": 0.43699999999999994
+              },
+              "crc": {
+                "mean_missed": 0.6947447948832748,
+                "std_missed": 0.028017393944517095,
+                "share_splits_above_alpha": 1.0,
+                "mean_threshold": 0.5199999999999999,
+                "min_threshold": 0.52
+              }
+            }
+          },
+          "eval_volumes": {
+            "0.05": {
+              "rcps": {
+                "mean_missed": 0.011664686363927089,
+                "std_missed": 0.011686967607661733,
+                "share_splits_above_alpha": 0.01,
+                "mean_threshold": 0.004250000000000004,
+                "min_threshold": 0.0020000000000000018
+              },
+              "crc": {
+                "mean_missed": 0.04169741376118405,
+                "std_missed": 0.01887736652557838,
+                "share_splits_above_alpha": 0.29,
+                "mean_threshold": 0.023030000000000016,
+                "min_threshold": 0.01100000000000001
+              }
+            },
+            "0.1": {
+              "rcps": {
+                "mean_missed": 0.04307725581139026,
+                "std_missed": 0.019164902123162977,
+                "share_splits_above_alpha": 0.005,
+                "mean_threshold": 0.02416000000000001,
+                "min_threshold": 0.01100000000000001
+              },
+              "crc": {
+                "mean_missed": 0.0921894903224075,
+                "std_missed": 0.02969387635275341,
+                "share_splits_above_alpha": 0.365,
+                "mean_threshold": 0.06321499999999995,
+                "min_threshold": 0.03700000000000003
+              }
+            },
+            "0.2": {
+              "rcps": {
+                "mean_missed": 0.12432039642368962,
+                "std_missed": 0.03506830491096748,
+                "share_splits_above_alpha": 0.025,
+                "mean_threshold": 0.08984499999999997,
+                "min_threshold": 0.05699999999999994
+              },
+              "crc": {
+                "mean_missed": 0.1916231835693465,
+                "std_missed": 0.04226705902207617,
+                "share_splits_above_alpha": 0.415,
+                "mean_threshold": 0.14964,
+                "min_threshold": 0.10599999999999998
+              }
+            }
+          }
+        },
+        "zero_shot": {
+          "train_volume": {
+            "0.05": {
+              "rcps": {
+                "mean_missed": 0.0,
+                "std_missed": 0.0,
+                "share_splits_above_alpha": 0.0,
+                "mean_threshold": 0.0,
+                "min_threshold": 0.0
+              },
+              "crc": {
+                "mean_missed": 0.08852669800807078,
+                "std_missed": 0.012321932930068906,
+                "share_splits_above_alpha": 1.0,
+                "mean_threshold": 0.0010000000000000009,
+                "min_threshold": 0.0010000000000000009
+              }
+            },
+            "0.1": {
+              "rcps": {
+                "mean_missed": 0.08852669800807078,
+                "std_missed": 0.012321932930068906,
+                "share_splits_above_alpha": 0.195,
+                "mean_threshold": 0.0010000000000000009,
+                "min_threshold": 0.0010000000000000009
+              },
+              "crc": {
+                "mean_missed": 0.1644085012204458,
+                "std_missed": 0.017841349085721353,
+                "share_splits_above_alpha": 1.0,
+                "mean_threshold": 0.0030000000000000027,
+                "min_threshold": 0.0030000000000000027
+              }
+            },
+            "0.2": {
+              "rcps": {
+                "mean_missed": 0.20702937710790914,
+                "std_missed": 0.02030442375178929,
+                "share_splits_above_alpha": 0.64,
+                "mean_threshold": 0.0050000000000000044,
+                "min_threshold": 0.0050000000000000044
+              },
+              "crc": {
+                "mean_missed": 0.29148021571937943,
+                "std_missed": 0.023933172796870766,
+                "share_splits_above_alpha": 1.0,
+                "mean_threshold": 0.013000000000000012,
+                "min_threshold": 0.013000000000000012
+              }
+            }
+          },
+          "eval_volumes": {
+            "0.05": {
+              "rcps": {
+                "mean_missed": 0.0,
+                "std_missed": 0.0,
+                "share_splits_above_alpha": 0.0,
+                "mean_threshold": 0.0,
+                "min_threshold": 0.0
+              },
+              "crc": {
+                "mean_missed": 0.0,
+                "std_missed": 0.0,
+                "share_splits_above_alpha": 0.0,
+                "mean_threshold": 0.0,
+                "min_threshold": 0.0
+              }
+            },
+            "0.1": {
+              "rcps": {
+                "mean_missed": 0.0,
+                "std_missed": 0.0,
+                "share_splits_above_alpha": 0.0,
+                "mean_threshold": 0.0,
+                "min_threshold": 0.0
+              },
+              "crc": {
+                "mean_missed": 0.05952004744242463,
+                "std_missed": 0.04783466092371054,
+                "share_splits_above_alpha": 0.195,
+                "mean_threshold": 0.0006200000000000005,
+                "min_threshold": 0.0
+              }
+            },
+            "0.2": {
+              "rcps": {
+                "mean_missed": 0.10614828457540094,
+                "std_missed": 0.03623516188428438,
+                "share_splits_above_alpha": 0.01,
+                "mean_threshold": 0.0013600000000000012,
+                "min_threshold": 0.0
+              },
+              "crc": {
+                "mean_missed": 0.18659160490932755,
+                "std_missed": 0.04274850195444558,
+                "share_splits_above_alpha": 0.3,
+                "mean_threshold": 0.004010000000000003,
+                "min_threshold": 0.0020000000000000018
+              }
+            }
+          }
+        },
+        "minutes": 6.890700733661651
+      }
+    ]
+  },
+  "definitions": "Exchangeable re-certification on F3 (framework item F10b). GPU, about 1 h.\n\nDesign fixed before any result. Tests why F10's recalibrated\nRCPS threshold fails at K = 304: the calibration half comes from the F3 training volume,\nthe evaluation from the test1 + test2 volumes.\n  fine-tune     exactly as e28 (same draw function, seeds and fine-tuning half), K = 100, 304,\n                draws 0, 1, 2\n  calibration   same number of salt tiles as e28's calibration half (32 / 97), from\n                (a) 'train_volume': e28's calibration half (fixed)\n                (b) 'eval_volumes': a random subset of the salt tiles of test1 + test2\n  splits        R = 200 per draw; the remaining evaluation-volume salt tiles of each split are\n                the held-out set for both (a) and (b) (paired)\n  models        fine-tuned ensemble, and the zero-shot ensemble (recalibration only)\n  reported      per K, draw, model and source: mean over splits of held-out missed salt at the\n                RCPS and CRC thresholds (alpha 0.05, 0.10, 0.20), mean threshold, share of\n                splits with held-out missed salt > alpha\nScores at 128 x 128 as in every other table.\n",
+  "provenance": {
+    "script": "eval\\e31_f3_exchangeable.py",
+    "timestamp_utc": "2026-10-31T13:55:58+00:00",
+    "git": {
+      "commit": "677c38c170db6723f5e76eb3850b84a5280938e8",
+      "dirty": true
+    },
+    "seed": 0,
+    "python": "3.13.0",
+    "torch": "2.6.0+cu124",
+    "cuda": "12.4",
+    "gpu": "NVIDIA GeForce RTX 4050 Laptop GPU",
+    "tiles": "data_external/f3_facies/tiles/f3_tiles.npz",
+    "R": 200
+  }
+}

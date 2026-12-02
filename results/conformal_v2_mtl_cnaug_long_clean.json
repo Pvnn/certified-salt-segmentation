@@ -1,0 +1,49 @@
+{
+  "set": "v2_mtl_cnaug_long_clean",
+  "derived_from": "results/clean_protocol_v2_mtl_cnaug_long_clean.json (e39)",
+  "regimes": {
+    "ensemble": {
+      "rcps": {
+        "0.05": {
+          "probability_threshold": 0.05599999999999994,
+          "test_missed_salt": 0.015534179434492928
+        },
+        "0.1": {
+          "probability_threshold": 0.10699999999999998,
+          "test_missed_salt": 0.03246716396140222
+        },
+        "0.2": {
+          "probability_threshold": 0.28300000000000003,
+          "test_missed_salt": 0.11581425936526042
+        }
+      },
+      "crc": {
+        "0.05": {
+          "probability_threshold": 0.09399999999999997,
+          "test_missed_salt": 0.027746349097920696
+        },
+        "0.1": {
+          "probability_threshold": 0.17699999999999994,
+          "test_missed_salt": 0.07231235544201525
+        },
+        "0.2": {
+          "probability_threshold": 0.41100000000000003,
+          "test_missed_salt": 0.17833437091034118
+        }
+      }
+    }
+  },
+  "provenance": {
+    "script": "eval\\e45_clean_conformal_file.py",
+    "timestamp_utc": "2026-11-13T05:36:01+00:00",
+    "git": {
+      "commit": "677c38c170db6723f5e76eb3850b84a5280938e8",
+      "dirty": true
+    },
+    "seed": 0,
+    "python": "3.13.0",
+    "torch": "2.6.0+cu124",
+    "cuda": "12.4",
+    "gpu": "NVIDIA GeForce RTX 4050 Laptop GPU"
+  }
+}

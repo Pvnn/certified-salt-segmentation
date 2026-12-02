@@ -1,0 +1,60 @@
+{
+  "set": "v2_mtl_long",
+  "model": "mtl_long_seed0",
+  "pixels_all": {
+    "share_flagged": 0.003143463134765625,
+    "error_rate_flagged": 0.3555167224891996,
+    "error_rate_unflagged": 0.048444060683309455,
+    "error_recall": 0.022618271882498632,
+    "share_of_errors": 0.04940933227539063
+  },
+  "pixels_boundary_band": {
+    "share_flagged": 0.029178015467504325,
+    "error_rate_flagged": 0.43386423643641936,
+    "error_rate_unflagged": 0.22708760504900793,
+    "error_recall": 0.05430356267189732,
+    "share_of_errors": 0.23312093679794826
+  },
+  "pixel_error_auroc": {
+    "entropy": 0.921768454376015,
+    "disagreement": 0.5100724981425638,
+    "disagreement_then_entropy": 0.9217243761198828
+  },
+  "missed_salt_images": {
+    "n_empty_predictions": 165,
+    "n_missed_salt": 36,
+    "n_correct_empty": 129,
+    "auroc_sdm_positive_area": 0.5,
+    "auroc_sdm_max": 0.8084625322997415,
+    "auroc_mask_mean_entropy": 0.7299741602067183,
+    "missed_with_any_sdm_positive": 0.0,
+    "correct_empty_with_any_sdm_positive": 0.0,
+    "auroc_sdm_max_ci95": [
+      0.7194202196382428,
+      0.8822297588285959
+    ],
+    "auroc_mask_mean_entropy_ci95": [
+      0.6386574074074074,
+      0.8096522394487512
+    ],
+    "delta_sdm_minus_entropy_ci95": [
+      -0.01702734711455647,
+      0.17173503445305774
+    ]
+  },
+  "definitions": "Head self-consistency as an error signal (framework item F3, signed-distance part). CPU, cache only.\n\nThe multi-task model predicts the salt mask and, from the same decoder features, a signed\ndistance map (positive inside salt). Where the two heads disagree about salt membership,\nat least one of them is wrong; no sampling or second model is needed.\n  disagreement D   (p_mask >= 0.5) != (sdm > 0), single model (seed 0), test split\nPixel level: share of pixels flagged; error rate of the mask among flagged and unflagged\npixels; share of all mask errors that are flagged (recall); the same within the 5-px\nground-truth boundary band; pixel-error AUROC of mask entropy alone and of entropy with\nflagged pixels ranked first (D + entropy / 2, entropy in bits is in [0, 1]).\nImage level, for the silent failure \"salt present but none predicted\": among images where\nthe mask head predicts no salt, AUROC of the distance head's positive area (share of\npixels with sdm > 0) and of its maximum for separating missed-salt images from correctly\nempty ones, against the same AUROC of the mask's mean entropy; stratified bootstrap\n(B resamples within each group) 95% CIs of both AUROCs and of their difference.\n",
+  "provenance": {
+    "script": "eval\\e16_head_consistency.py",
+    "timestamp_utc": "2026-10-30T13:35:07+00:00",
+    "git": {
+      "commit": "677c38c170db6723f5e76eb3850b84a5280938e8",
+      "dirty": true
+    },
+    "seed": 0,
+    "python": "3.13.0",
+    "torch": "2.6.0+cu124",
+    "cuda": "12.4",
+    "gpu": "NVIDIA GeForce RTX 4050 Laptop GPU",
+    "n_subsample": 400000
+  }
+}

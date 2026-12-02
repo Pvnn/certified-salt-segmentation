@@ -1,0 +1,259 @@
+{
+  "set": "v2_mtl_cnaug_long",
+  "members": [
+    "mtl_cnaug_long_seed0",
+    "mtl_cnaug_long_seed1",
+    "mtl_cnaug_long_seed2"
+  ],
+  "tgs_threshold_rcps_0.1": 0.21499999999999997,
+  "n_tiles": 588,
+  "n_test_volume_tiles": 284,
+  "baseline_max_abs_grey_difference_to_e20": 0,
+  "amplitude_sd_f3": 0.21172192043020951,
+  "variants": {
+    "baseline": {
+      "grey_mean": 122.63528869051787,
+      "grey_std": 44.35209759921121,
+      "all": {
+        "n_tiles": 588,
+        "n_salt_tiles": 392,
+        "map_at_0.5": 0.3244897959183673,
+        "iou_salt_tiles_at_0.5": 0.009830024629578103,
+        "missed_salt_at_tgs_threshold": 0.7726862985695983,
+        "salt_precision_at_tgs_threshold": 0.3406508075171497,
+        "area_ratio_at_tgs_threshold": 0.3820845960796471,
+        "predicted_salt_share_at_0.5": 0.005617725605867347,
+        "true_salt_share": 0.1299146794948448,
+        "mean_ensemble_mi_bits": 0.01791623793542385
+      },
+      "test_volumes": {
+        "n_tiles": 284,
+        "n_salt_tiles": 198,
+        "map_at_0.5": 0.2915492957746479,
+        "iou_salt_tiles_at_0.5": 0.016109842844339993,
+        "missed_salt_at_tgs_threshold": 0.83580190089565,
+        "salt_precision_at_tgs_threshold": 0.2907424801264576,
+        "area_ratio_at_tgs_threshold": 0.334639668694939,
+        "predicted_salt_share_at_0.5": 0.009239734058648768,
+        "true_salt_share": 0.1276092529296875,
+        "mean_ensemble_mi_bits": 0.015307829715311527
+      }
+    },
+    "per_tile_standardised": {
+      "grey_mean": 121.83615551896673,
+      "grey_std": 40.370510232243525,
+      "all": {
+        "n_tiles": 588,
+        "n_salt_tiles": 392,
+        "map_at_0.5": 0.32857142857142857,
+        "iou_salt_tiles_at_0.5": 0.009481241047514043,
+        "missed_salt_at_tgs_threshold": 0.7511953038365652,
+        "salt_precision_at_tgs_threshold": 0.36748652152899275,
+        "area_ratio_at_tgs_threshold": 0.43011942590552193,
+        "predicted_salt_share_at_0.5": 0.005401715129411139,
+        "true_salt_share": 0.1299146794948448,
+        "mean_ensemble_mi_bits": 0.018101930618286133
+      },
+      "test_volumes": {
+        "n_tiles": 284,
+        "n_salt_tiles": 198,
+        "map_at_0.5": 0.3,
+        "iou_salt_tiles_at_0.5": 0.013544534497072788,
+        "missed_salt_at_tgs_threshold": 0.8314365269839422,
+        "salt_precision_at_tgs_threshold": 0.2995668438669029,
+        "area_ratio_at_tgs_threshold": 0.350127068761968,
+        "predicted_salt_share_at_0.5": 0.0076173594300176055,
+        "true_salt_share": 0.1276092529296875,
+        "mean_ensemble_mi_bits": 0.015384403988718987
+      }
+    },
+    "histogram_matched": {
+      "grey_mean": 118.63969868900408,
+      "grey_std": 45.2649853769798,
+      "all": {
+        "n_tiles": 588,
+        "n_salt_tiles": 392,
+        "map_at_0.5": 0.33282312925170066,
+        "iou_salt_tiles_at_0.5": 0.0072674234277705025,
+        "missed_salt_at_tgs_threshold": 0.8237240799905797,
+        "salt_precision_at_tgs_threshold": 0.324464151808032,
+        "area_ratio_at_tgs_threshold": 0.29285194367718653,
+        "predicted_salt_share_at_0.5": 0.004350415703390731,
+        "true_salt_share": 0.1299146794948448,
+        "mean_ensemble_mi_bits": 0.013086671009659767
+      },
+      "test_volumes": {
+        "n_tiles": 284,
+        "n_salt_tiles": 198,
+        "map_at_0.5": 0.3017605633802817,
+        "iou_salt_tiles_at_0.5": 0.011919983466493833,
+        "missed_salt_at_tgs_threshold": 0.8582231674645413,
+        "salt_precision_at_tgs_threshold": 0.3060062546991969,
+        "area_ratio_at_tgs_threshold": 0.2861615465843007,
+        "predicted_salt_share_at_0.5": 0.007250718667473592,
+        "true_salt_share": 0.1276092529296875,
+        "mean_ensemble_mi_bits": 0.011562882922589779
+      }
+    },
+    "polarity_reversed": {
+      "grey_mean": 120.86722490192038,
+      "grey_std": 44.61506230606017,
+      "all": {
+        "n_tiles": 588,
+        "n_salt_tiles": 392,
+        "map_at_0.5": 0.32482993197278914,
+        "iou_salt_tiles_at_0.5": 0.048935780558165866,
+        "missed_salt_at_tgs_threshold": 0.6765429192957951,
+        "salt_precision_at_tgs_threshold": 0.48344984560337223,
+        "area_ratio_at_tgs_threshold": 0.4825750996148041,
+        "predicted_salt_share_at_0.5": 0.00909994735198767,
+        "true_salt_share": 0.1299146794948448,
+        "mean_ensemble_mi_bits": 0.020714346319437027
+      },
+      "test_volumes": {
+        "n_tiles": 284,
+        "n_salt_tiles": 198,
+        "map_at_0.5": 0.2820422535211268,
+        "iou_salt_tiles_at_0.5": 0.028841411058580235,
+        "missed_salt_at_tgs_threshold": 0.7845372731120945,
+        "salt_precision_at_tgs_threshold": 0.33715980910615245,
+        "area_ratio_at_tgs_threshold": 0.36575256874260026,
+        "predicted_salt_share_at_0.5": 0.008309377750880281,
+        "true_salt_share": 0.1276092529296875,
+        "mean_ensemble_mi_bits": 0.016165951266884804
+      }
+    },
+    "vertical_x0.5": {
+      "grey_mean": 123.06547460666455,
+      "grey_std": 44.69475381688022,
+      "all": {
+        "n_tiles": 588,
+        "n_salt_tiles": 277,
+        "map_at_0.5": 0.3151360544217687,
+        "iou_salt_tiles_at_0.5": 0.0938157926201311,
+        "missed_salt_at_tgs_threshold": 0.4797931896482662,
+        "salt_precision_at_tgs_threshold": 0.15850273714583796,
+        "area_ratio_at_tgs_threshold": 1.7967051365046767,
+        "predicted_salt_share_at_0.5": 0.1632220209861288,
+        "true_salt_share": 0.11159966916454081,
+        "mean_ensemble_mi_bits": 0.049288060516119
+      },
+      "test_volumes": {
+        "n_tiles": 284,
+        "n_salt_tiles": 141,
+        "map_at_0.5": 0.3390845070422535,
+        "iou_salt_tiles_at_0.5": 0.04925438794663488,
+        "missed_salt_at_tgs_threshold": 0.6063527980613855,
+        "salt_precision_at_tgs_threshold": 0.1294426662862096,
+        "area_ratio_at_tgs_threshold": 1.6169541058892791,
+        "predicted_salt_share_at_0.5": 0.08494073572293134,
+        "true_salt_share": 0.09162816867022447,
+        "mean_ensemble_mi_bits": 0.039010707288980484
+      }
+    },
+    "vertical_x0.75": {
+      "grey_mean": 122.64277711868985,
+      "grey_std": 44.110355271337454,
+      "all": {
+        "n_tiles": 588,
+        "n_salt_tiles": 334,
+        "map_at_0.5": 0.3814625850340136,
+        "iou_salt_tiles_at_0.5": 0.02277595700062156,
+        "missed_salt_at_tgs_threshold": 0.633800860212724,
+        "salt_precision_at_tgs_threshold": 0.25524263434472394,
+        "area_ratio_at_tgs_threshold": 1.0636013710288181,
+        "predicted_salt_share_at_0.5": 0.01917676860783376,
+        "true_salt_share": 0.11965288434709821,
+        "mean_ensemble_mi_bits": 0.032199885696172714
+      },
+      "test_volumes": {
+        "n_tiles": 284,
+        "n_salt_tiles": 175,
+        "map_at_0.5": 0.3609154929577465,
+        "iou_salt_tiles_at_0.5": 0.01779942934969218,
+        "missed_salt_at_tgs_threshold": 0.7255555673415607,
+        "salt_precision_at_tgs_threshold": 0.23673563993425767,
+        "area_ratio_at_tgs_threshold": 0.8451640066581807,
+        "predicted_salt_share_at_0.5": 0.013034874284771127,
+        "true_salt_share": 0.10974507936289613,
+        "mean_ensemble_mi_bits": 0.024786347523331642
+      }
+    },
+    "vertical_x1.33": {
+      "grey_mean": 122.39223028687996,
+      "grey_std": 41.92969498686589,
+      "all": {
+        "n_tiles": 588,
+        "n_salt_tiles": 394,
+        "map_at_0.5": 0.32482993197278914,
+        "iou_salt_tiles_at_0.5": 0.003367169261090512,
+        "missed_salt_at_tgs_threshold": 0.9087840597970025,
+        "salt_precision_at_tgs_threshold": 0.3447985606888132,
+        "area_ratio_at_tgs_threshold": 0.15101965827668565,
+        "predicted_salt_share_at_0.5": 0.0018642710990646259,
+        "true_salt_share": 0.10282825288318452,
+        "mean_ensemble_mi_bits": 0.00965783279389143
+      },
+      "test_volumes": {
+        "n_tiles": 284,
+        "n_salt_tiles": 199,
+        "map_at_0.5": 0.29225352112676056,
+        "iou_salt_tiles_at_0.5": 0.0029135133759784593,
+        "missed_salt_at_tgs_threshold": 0.917930728312936,
+        "salt_precision_at_tgs_threshold": 0.3477120609172008,
+        "area_ratio_at_tgs_threshold": 0.2057062880096022,
+        "predicted_salt_share_at_0.5": 0.0030397227112676055,
+        "true_salt_share": 0.09919523857009242,
+        "mean_ensemble_mi_bits": 0.008559946902096272
+      }
+    },
+    "vertical_x2.0": {
+      "grey_mean": 122.25058934464874,
+      "grey_std": 41.63130152727674,
+      "all": {
+        "n_tiles": 588,
+        "n_salt_tiles": 407,
+        "map_at_0.5": 0.3078231292517007,
+        "iou_salt_tiles_at_0.5": 0.0009824330252962284,
+        "missed_salt_at_tgs_threshold": 0.9730678855527166,
+        "salt_precision_at_tgs_threshold": 0.25996787933803506,
+        "area_ratio_at_tgs_threshold": 0.033349025342155926,
+        "predicted_salt_share_at_0.5": 0.00015653233949829932,
+        "true_salt_share": 0.07893797167304421,
+        "mean_ensemble_mi_bits": 0.0028931759297847748
+      },
+      "test_volumes": {
+        "n_tiles": 284,
+        "n_salt_tiles": 207,
+        "map_at_0.5": 0.2711267605633803,
+        "iou_salt_tiles_at_0.5": 2.363409711250093e-05,
+        "missed_salt_at_tgs_threshold": 0.968481247723461,
+        "salt_precision_at_tgs_threshold": 0.2380908032596042,
+        "area_ratio_at_tgs_threshold": 0.058064251401707546,
+        "predicted_salt_share_at_0.5": 0.00029765384297975354,
+        "true_salt_share": 0.07332621829610475,
+        "mean_ensemble_mi_bits": 0.0031888014636933804
+      }
+    }
+  },
+  "definitions": "Zero-shot F3 under alternative vertical sampling and amplitude mappings. GPU inference only.\n\nQuestion: is the zero-shot failure on F3 (missed salt 0.84 at the TGS threshold) caused by the\nappearance of the Zechstein salt itself, or by the way F3 is put into TGS form (sample interval /\nfrequency content and grey-level mapping)? The TGS acquisition and processing are not published,\nso the right mapping is unknown; this script varies it. No training, no recalibration.\n  tiles       the 588 tiles of e20 (same volume, orientation, section, lateral and depth offset),\n              re-cut from the raw benchmark volumes; variant 'baseline' must reproduce the e20\n              images exactly (checked)\n  vertical    resampling factor s = input samples per output sample, s in {0.5, 0.75, 1.33, 2}:\n              the 101-row tile covers 101 s input samples centred on the e20 tile centre (shifted\n              inside the volume when needed), amplitudes by linear interpolation along depth, the\n              Zechstein label by nearest sample; s < 1 stretches events (lower apparent frequency),\n              s > 1 compresses them. Grey levels by the e20 survey-level linear map.\n  amplitude   at s = 1: (a) per-tile standardisation, grey = 121.57 + 41.75 (amp - tile mean) /\n              tile sd; (b) survey-level histogram match, F3 amplitude quantiles (every 10th inline\n              of the three volumes) mapped to the grey-level quantiles of every 8th TGS training\n              image (1001 quantiles, monotone); (c) reversed polarity, grey = 121.57 - 41.75 amp / sd\n  model       deployed ensemble (set v2_mtl_cnaug_long), its TGS RCPS alpha = 0.10 threshold\n  scored      all 588 tiles and the 284 test-volume tiles: mAP at 0.5, IoU on salt tiles, missed\n              salt at the TGS threshold (mean over salt tiles), salt precision and predicted area\n              over true area at that threshold, predicted and true salt share, mean ensemble MI\nOutput: results/f3_zero_shot_variants_<set>.json\n",
+  "provenance": {
+    "script": "eval\\e49_f3_zero_shot_variants.py",
+    "timestamp_utc": "2026-11-15T11:59:28+00:00",
+    "git": {
+      "commit": "677c38c170db6723f5e76eb3850b84a5280938e8",
+      "dirty": true
+    },
+    "seed": 0,
+    "python": "3.13.0",
+    "torch": "2.6.0+cu124",
+    "cuda": "12.4",
+    "gpu": "NVIDIA GeForce RTX 4050 Laptop GPU",
+    "factors": [
+      0.5,
+      0.75,
+      1.33,
+      2.0
+    ]
+  }
+}

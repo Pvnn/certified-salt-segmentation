@@ -1,0 +1,115 @@
+{
+  "set": "v2_mtl_cnaug",
+  "members": [
+    "mtl_cnaug_seed0",
+    "mtl_cnaug_seed1",
+    "mtl_cnaug_seed2"
+  ],
+  "primary": "mtl_cnaug_seed0",
+  "splits": {
+    "val": {
+      "mask": [
+        360,
+        128,
+        128
+      ],
+      "sdm_det": [
+        360,
+        128,
+        128
+      ],
+      "sdm_mc_mean": [
+        360,
+        128,
+        128
+      ],
+      "z_mc": [
+        360,
+        30,
+        128,
+        128
+      ],
+      "z_det_mtl_cnaug_seed0": [
+        360,
+        128,
+        128
+      ],
+      "z_det_mtl_cnaug_seed1": [
+        360,
+        128,
+        128
+      ],
+      "z_det_mtl_cnaug_seed2": [
+        360,
+        128,
+        128
+      ]
+    },
+    "test": {
+      "mask": [
+        400,
+        128,
+        128
+      ],
+      "sdm_det": [
+        400,
+        128,
+        128
+      ],
+      "sdm_mc_mean": [
+        400,
+        128,
+        128
+      ],
+      "z_mc": [
+        400,
+        30,
+        128,
+        128
+      ],
+      "z_det_mtl_cnaug_seed0": [
+        400,
+        128,
+        128
+      ],
+      "z_det_mtl_cnaug_seed1": [
+        400,
+        128,
+        128
+      ],
+      "z_det_mtl_cnaug_seed2": [
+        400,
+        128,
+        128
+      ]
+    }
+  },
+  "provenance": {
+    "script": "eval\\e01_cache_predictions.py",
+    "timestamp_utc": "2026-10-29T20:32:51+00:00",
+    "git": {
+      "commit": "677c38c170db6723f5e76eb3850b84a5280938e8",
+      "dirty": true
+    },
+    "seed": 0,
+    "python": "3.13.0",
+    "torch": "2.6.0+cu124",
+    "cuda": "12.4",
+    "gpu": "NVIDIA GeForce RTX 4050 Laptop GPU",
+    "mc_passes": 30,
+    "checkpoints": {
+      "mtl_cnaug_seed0": {
+        "path": "mtl_cnaug_seed0-epoch=47-val_mAP=0.8158.ckpt",
+        "sha256": "904a68708ee23bd9470d5fe0acfe4b3a907963bc63fbd203bdac31167c659135"
+      },
+      "mtl_cnaug_seed1": {
+        "path": "mtl_cnaug_seed1-epoch=49-val_mAP=0.8128.ckpt",
+        "sha256": "1900409a2694ef81dfa3161cf409bd81cae21e9364562e1bc59880860d632263"
+      },
+      "mtl_cnaug_seed2": {
+        "path": "mtl_cnaug_seed2-epoch=46-val_mAP=0.8283.ckpt",
+        "sha256": "8908c1bf97e63404c87c9fe1897c83754ada51b2f3104e09873593f4a2b3edae"
+      }
+    }
+  }
+}

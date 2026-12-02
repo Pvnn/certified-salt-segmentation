@@ -1,0 +1,1947 @@
+{
+  "set": "v2_mtl_long",
+  "members": [
+    "mtl_long_seed0",
+    "mtl_long_seed1",
+    "mtl_long_seed2"
+  ],
+  "n_pool": 304,
+  "n_pool_salt": 194,
+  "n_eval": 284,
+  "n_eval_salt": 198,
+  "steps": 400,
+  "lr": 0.0001,
+  "zero_shot": {
+    "f3_map": 0.30739436619718313,
+    "f3_iou_salt_tiles": 0.02399226436073784,
+    "f3_predicted_salt_share": 0.012230456714898768,
+    "f3_true_salt_share": 0.1276092529296875,
+    "f3_ece_pct": 10.201792626259177,
+    "f3_referral_aurc_ens_mi": 0.3940452326351586,
+    "missed_salt": {
+      "0.05": {
+        "rcps_tgs_calibrated": 0.4452375373446986,
+        "crc_tgs_calibrated": 0.7269168063499013
+      },
+      "0.1": {
+        "rcps_tgs_calibrated": 0.7929412023796937,
+        "crc_tgs_calibrated": 0.9012764776304206
+      },
+      "0.2": {
+        "rcps_tgs_calibrated": 0.9598228082890815,
+        "crc_tgs_calibrated": 0.9765914994064028
+      }
+    },
+    "tgs_map": 0.8055000000000001,
+    "tgs_missed_salt_rcps_0.1": 0.056124939962832715
+  },
+  "by_K": {
+    "25": {
+      "finetune_recalibrate": {
+        "draws": [
+          {
+            "f3_map": 0.3595070422535211,
+            "f3_iou_salt_tiles": 0.18782493530343658,
+            "f3_predicted_salt_share": 0.06849004181338028,
+            "f3_true_salt_share": 0.1276092529296875,
+            "f3_ece_pct": 3.7167614950816907,
+            "f3_referral_aurc_ens_mi": 0.3687371089199598,
+            "missed_salt": {
+              "0.05": {
+                "rcps_tgs_calibrated": 0.07268625170764605,
+                "crc_tgs_calibrated": 0.21306105965984273,
+                "rcps_recalibrated": 0.0,
+                "rcps_recalibrated_threshold": 0.0,
+                "crc_recalibrated": 0.0,
+                "crc_recalibrated_threshold": 0.0
+              },
+              "0.1": {
+                "rcps_tgs_calibrated": 0.2837814058648118,
+                "crc_tgs_calibrated": 0.4947596843401573,
+                "rcps_recalibrated": 0.0,
+                "rcps_recalibrated_threshold": 0.0,
+                "crc_recalibrated": 0.0,
+                "crc_recalibrated_threshold": 0.0
+              },
+              "0.2": {
+                "rcps_tgs_calibrated": 0.705405605387267,
+                "crc_tgs_calibrated": 0.8055207290427998,
+                "rcps_recalibrated": 0.0,
+                "rcps_recalibrated_threshold": 0.0,
+                "crc_recalibrated": 0.3901403224949792,
+                "crc_recalibrated_threshold": 0.22099999999999997
+              }
+            },
+            "tgs_map": 0.7917500000000001,
+            "tgs_missed_salt_rcps_0.1": 0.07378874327926874,
+            "draw": 0,
+            "n_finetune": 12,
+            "n_calibration": 13,
+            "n_calibration_salt": 8,
+            "minutes": 8.168587521711986
+          },
+          {
+            "f3_map": 0.3757042253521126,
+            "f3_iou_salt_tiles": 0.27631669032158246,
+            "f3_predicted_salt_share": 0.1212435440278389,
+            "f3_true_salt_share": 0.1276092529296875,
+            "f3_ece_pct": 3.1743422197944957,
+            "f3_referral_aurc_ens_mi": 0.37973674796692475,
+            "missed_salt": {
+              "0.05": {
+                "rcps_tgs_calibrated": 0.03450058419084304,
+                "crc_tgs_calibrated": 0.11768595509762453,
+                "rcps_recalibrated": 0.0,
+                "rcps_recalibrated_threshold": 0.0,
+                "crc_recalibrated": 0.0,
+                "crc_recalibrated_threshold": 0.0
+              },
+              "0.1": {
+                "rcps_tgs_calibrated": 0.153763655741773,
+                "crc_tgs_calibrated": 0.2718218705683357,
+                "rcps_recalibrated": 0.0,
+                "rcps_recalibrated_threshold": 0.0,
+                "crc_recalibrated": 0.0,
+                "crc_recalibrated_threshold": 0.0
+              },
+              "0.2": {
+                "rcps_tgs_calibrated": 0.46875240338685753,
+                "crc_tgs_calibrated": 0.6312306942034117,
+                "rcps_recalibrated": 0.0,
+                "rcps_recalibrated_threshold": 0.0,
+                "crc_recalibrated": 0.64509651994208,
+                "crc_recalibrated_threshold": 0.612
+              }
+            },
+            "tgs_map": 0.7995,
+            "tgs_missed_salt_rcps_0.1": 0.0810553198430833,
+            "draw": 1,
+            "n_finetune": 12,
+            "n_calibration": 13,
+            "n_calibration_salt": 8,
+            "minutes": 8.556685856978099
+          },
+          {
+            "f3_map": 0.34401408450704224,
+            "f3_iou_salt_tiles": 0.21150415017379143,
+            "f3_predicted_salt_share": 0.060327234402508804,
+            "f3_true_salt_share": 0.1276092529296875,
+            "f3_ece_pct": 5.735296893527294,
+            "f3_referral_aurc_ens_mi": 0.37352699200244355,
+            "missed_salt": {
+              "0.05": {
+                "rcps_tgs_calibrated": 0.10049432123775329,
+                "crc_tgs_calibrated": 0.26100153867126236,
+                "rcps_recalibrated": 0.0,
+                "rcps_recalibrated_threshold": 0.0,
+                "crc_recalibrated": 0.0,
+                "crc_recalibrated_threshold": 0.0
+              },
+              "0.1": {
+                "rcps_tgs_calibrated": 0.30901958547827285,
+                "crc_tgs_calibrated": 0.4660112825494559,
+                "rcps_recalibrated": 0.0,
+                "rcps_recalibrated_threshold": 0.0,
+                "crc_recalibrated": 0.0,
+                "crc_recalibrated_threshold": 0.0
+              },
+              "0.2": {
+                "rcps_tgs_calibrated": 0.6520671293372325,
+                "crc_tgs_calibrated": 0.7571056612563246,
+                "rcps_recalibrated": 0.0,
+                "rcps_recalibrated_threshold": 0.0,
+                "crc_recalibrated": 0.8016071910733815,
+                "crc_recalibrated_threshold": 0.6519999999999999
+              }
+            },
+            "tgs_map": 0.8025,
+            "tgs_missed_salt_rcps_0.1": 0.060838956785431504,
+            "draw": 2,
+            "n_finetune": 12,
+            "n_calibration": 13,
+            "n_calibration_salt": 8,
+            "minutes": 8.558815773328146
+          }
+        ],
+        "mean_std": {
+          "f3_map": [
+            0.3597417840375587,
+            0.012938510591099201
+          ],
+          "f3_iou_salt_tiles": [
+            0.22521525859960348,
+            0.03740493325080858
+          ],
+          "f3_predicted_salt_share": [
+            0.08335360674790933,
+            0.026998683505120424
+          ],
+          "f3_true_salt_share": [
+            0.1276092529296875,
+            0.0
+          ],
+          "f3_ece_pct": [
+            4.20880020280116,
+            1.101876816360507
+          ],
+          "f3_referral_aurc_ens_mi": [
+            0.37400028296310933,
+            0.004503037348350919
+          ],
+          "tgs_map": [
+            0.7979166666666666,
+            0.00452922608056703
+          ],
+          "tgs_missed_salt_rcps_0.1": [
+            0.07189433996926119,
+            0.00836129602176691
+          ],
+          "draw": [
+            1.0,
+            0.816496580927726
+          ],
+          "n_finetune": [
+            12.0,
+            0.0
+          ],
+          "n_calibration": [
+            13.0,
+            0.0
+          ],
+          "n_calibration_salt": [
+            8.0,
+            0.0
+          ],
+          "minutes": [
+            8.42802971733941,
+            0.1834553965589429
+          ],
+          "missed_salt.0.05.rcps_tgs_calibrated": [
+            0.06922705237874745,
+            0.027052638532460784
+          ],
+          "missed_salt.0.05.crc_tgs_calibrated": [
+            0.19724951780957656,
+            0.059567008573119466
+          ],
+          "missed_salt.0.05.rcps_recalibrated": [
+            0.0,
+            0.0
+          ],
+          "missed_salt.0.05.rcps_recalibrated_threshold": [
+            0.0,
+            0.0
+          ],
+          "missed_salt.0.05.crc_recalibrated": [
+            0.0,
+            0.0
+          ],
+          "missed_salt.0.05.crc_recalibrated_threshold": [
+            0.0,
+            0.0
+          ],
+          "missed_salt.0.1.rcps_tgs_calibrated": [
+            0.24885488236161923,
+            0.06802449295462404
+          ],
+          "missed_salt.0.1.crc_tgs_calibrated": [
+            0.4108642791526496,
+            0.09901586132223254
+          ],
+          "missed_salt.0.1.rcps_recalibrated": [
+            0.0,
+            0.0
+          ],
+          "missed_salt.0.1.rcps_recalibrated_threshold": [
+            0.0,
+            0.0
+          ],
+          "missed_salt.0.1.crc_recalibrated": [
+            0.0,
+            0.0
+          ],
+          "missed_salt.0.1.crc_recalibrated_threshold": [
+            0.0,
+            0.0
+          ],
+          "missed_salt.0.2.rcps_tgs_calibrated": [
+            0.6087417127037856,
+            0.10135417537562023
+          ],
+          "missed_salt.0.2.crc_tgs_calibrated": [
+            0.7312856948341787,
+            0.07345863716228036
+          ],
+          "missed_salt.0.2.rcps_recalibrated": [
+            0.0,
+            0.0
+          ],
+          "missed_salt.0.2.rcps_recalibrated_threshold": [
+            0.0,
+            0.0
+          ],
+          "missed_salt.0.2.crc_recalibrated": [
+            0.6122813445034802,
+            0.169575691632043
+          ],
+          "missed_salt.0.2.crc_recalibrated_threshold": [
+            0.49499999999999994,
+            0.19443422195350968
+          ]
+        }
+      },
+      "recalibrate_only": {
+        "draws": [
+          {
+            "f3_map": 0.30739436619718313,
+            "f3_iou_salt_tiles": 0.02399226436073784,
+            "f3_predicted_salt_share": 0.012230456714898768,
+            "f3_true_salt_share": 0.1276092529296875,
+            "f3_ece_pct": 10.201792626259177,
+            "f3_referral_aurc_ens_mi": 0.3940452326351586,
+            "missed_salt": {
+              "0.05": {
+                "rcps_tgs_calibrated": 0.4452375373446986,
+                "crc_tgs_calibrated": 0.7269168063499013,
+                "rcps_recalibrated": 0.0,
+                "rcps_recalibrated_threshold": 0.0,
+                "crc_recalibrated": 0.0,
+                "crc_recalibrated_threshold": 0.0
+              },
+              "0.1": {
+                "rcps_tgs_calibrated": 0.7929412023796937,
+                "crc_tgs_calibrated": 0.9012764776304206,
+                "rcps_recalibrated": 0.0,
+                "rcps_recalibrated_threshold": 0.0,
+                "crc_recalibrated": 0.0,
+                "crc_recalibrated_threshold": 0.0
+              },
+              "0.2": {
+                "rcps_tgs_calibrated": 0.9598228082890815,
+                "crc_tgs_calibrated": 0.9765914994064028,
+                "rcps_recalibrated": 0.0,
+                "rcps_recalibrated_threshold": 0.0,
+                "crc_recalibrated": 0.20577244623700355,
+                "crc_recalibrated_threshold": 0.0050000000000000044
+              }
+            },
+            "tgs_map": 0.8055000000000001,
+            "tgs_missed_salt_rcps_0.1": 0.056124939962832715
+          },
+          {
+            "f3_map": 0.30739436619718313,
+            "f3_iou_salt_tiles": 0.02399226436073784,
+            "f3_predicted_salt_share": 0.012230456714898768,
+            "f3_true_salt_share": 0.1276092529296875,
+            "f3_ece_pct": 10.201792626259177,
+            "f3_referral_aurc_ens_mi": 0.3940452326351586,
+            "missed_salt": {
+              "0.05": {
+                "rcps_tgs_calibrated": 0.4452375373446986,
+                "crc_tgs_calibrated": 0.7269168063499013,
+                "rcps_recalibrated": 0.0,
+                "rcps_recalibrated_threshold": 0.0,
+                "crc_recalibrated": 0.0,
+                "crc_recalibrated_threshold": 0.0
+              },
+              "0.1": {
+                "rcps_tgs_calibrated": 0.7929412023796937,
+                "crc_tgs_calibrated": 0.9012764776304206,
+                "rcps_recalibrated": 0.0,
+                "rcps_recalibrated_threshold": 0.0,
+                "crc_recalibrated": 0.0,
+                "crc_recalibrated_threshold": 0.0
+              },
+              "0.2": {
+                "rcps_tgs_calibrated": 0.9598228082890815,
+                "crc_tgs_calibrated": 0.9765914994064028,
+                "rcps_recalibrated": 0.0,
+                "rcps_recalibrated_threshold": 0.0,
+                "crc_recalibrated": 0.29086932126377824,
+                "crc_recalibrated_threshold": 0.013000000000000012
+              }
+            },
+            "tgs_map": 0.8055000000000001,
+            "tgs_missed_salt_rcps_0.1": 0.056124939962832715
+          },
+          {
+            "f3_map": 0.30739436619718313,
+            "f3_iou_salt_tiles": 0.02399226436073784,
+            "f3_predicted_salt_share": 0.012230456714898768,
+            "f3_true_salt_share": 0.1276092529296875,
+            "f3_ece_pct": 10.201792626259177,
+            "f3_referral_aurc_ens_mi": 0.3940452326351586,
+            "missed_salt": {
+              "0.05": {
+                "rcps_tgs_calibrated": 0.4452375373446986,
+                "crc_tgs_calibrated": 0.7269168063499013,
+                "rcps_recalibrated": 0.0,
+                "rcps_recalibrated_threshold": 0.0,
+                "crc_recalibrated": 0.0,
+                "crc_recalibrated_threshold": 0.0
+              },
+              "0.1": {
+                "rcps_tgs_calibrated": 0.7929412023796937,
+                "crc_tgs_calibrated": 0.9012764776304206,
+                "rcps_recalibrated": 0.0,
+                "rcps_recalibrated_threshold": 0.0,
+                "crc_recalibrated": 0.0,
+                "crc_recalibrated_threshold": 0.0
+              },
+              "0.2": {
+                "rcps_tgs_calibrated": 0.9598228082890815,
+                "crc_tgs_calibrated": 0.9765914994064028,
+                "rcps_recalibrated": 0.0,
+                "rcps_recalibrated_threshold": 0.0,
+                "crc_recalibrated": 0.24484977317401785,
+                "crc_recalibrated_threshold": 0.008000000000000007
+              }
+            },
+            "tgs_map": 0.8055000000000001,
+            "tgs_missed_salt_rcps_0.1": 0.056124939962832715
+          }
+        ],
+        "mean_std": {
+          "f3_map": [
+            0.30739436619718313,
+            0.0
+          ],
+          "f3_iou_salt_tiles": [
+            0.02399226436073784,
+            0.0
+          ],
+          "f3_predicted_salt_share": [
+            0.012230456714898768,
+            0.0
+          ],
+          "f3_true_salt_share": [
+            0.1276092529296875,
+            0.0
+          ],
+          "f3_ece_pct": [
+            10.201792626259177,
+            0.0
+          ],
+          "f3_referral_aurc_ens_mi": [
+            0.3940452326351586,
+            0.0
+          ],
+          "tgs_map": [
+            0.8055,
+            1.1102230246251565e-16
+          ],
+          "tgs_missed_salt_rcps_0.1": [
+            0.056124939962832715,
+            0.0
+          ],
+          "missed_salt.0.05.rcps_tgs_calibrated": [
+            0.4452375373446986,
+            0.0
+          ],
+          "missed_salt.0.05.crc_tgs_calibrated": [
+            0.7269168063499013,
+            0.0
+          ],
+          "missed_salt.0.05.rcps_recalibrated": [
+            0.0,
+            0.0
+          ],
+          "missed_salt.0.05.rcps_recalibrated_threshold": [
+            0.0,
+            0.0
+          ],
+          "missed_salt.0.05.crc_recalibrated": [
+            0.0,
+            0.0
+          ],
+          "missed_salt.0.05.crc_recalibrated_threshold": [
+            0.0,
+            0.0
+          ],
+          "missed_salt.0.1.rcps_tgs_calibrated": [
+            0.7929412023796937,
+            0.0
+          ],
+          "missed_salt.0.1.crc_tgs_calibrated": [
+            0.9012764776304206,
+            0.0
+          ],
+          "missed_salt.0.1.rcps_recalibrated": [
+            0.0,
+            0.0
+          ],
+          "missed_salt.0.1.rcps_recalibrated_threshold": [
+            0.0,
+            0.0
+          ],
+          "missed_salt.0.1.crc_recalibrated": [
+            0.0,
+            0.0
+          ],
+          "missed_salt.0.1.crc_recalibrated_threshold": [
+            0.0,
+            0.0
+          ],
+          "missed_salt.0.2.rcps_tgs_calibrated": [
+            0.9598228082890815,
+            0.0
+          ],
+          "missed_salt.0.2.crc_tgs_calibrated": [
+            0.9765914994064028,
+            0.0
+          ],
+          "missed_salt.0.2.rcps_recalibrated": [
+            0.0,
+            0.0
+          ],
+          "missed_salt.0.2.rcps_recalibrated_threshold": [
+            0.0,
+            0.0
+          ],
+          "missed_salt.0.2.crc_recalibrated": [
+            0.2471638468915999,
+            0.034779167497305336
+          ],
+          "missed_salt.0.2.crc_recalibrated_threshold": [
+            0.008666666666666675,
+            0.003299831645537225
+          ]
+        }
+      }
+    },
+    "50": {
+      "finetune_recalibrate": {
+        "draws": [
+          {
+            "f3_map": 0.3612676056338028,
+            "f3_iou_salt_tiles": 0.197759533316474,
+            "f3_predicted_salt_share": 0.0677887822540713,
+            "f3_true_salt_share": 0.1276092529296875,
+            "f3_ece_pct": 4.226564546035993,
+            "f3_referral_aurc_ens_mi": 0.37150406042429357,
+            "missed_salt": {
+              "0.05": {
+                "rcps_tgs_calibrated": 0.07115981646688561,
+                "crc_tgs_calibrated": 0.20990723368152944,
+                "rcps_recalibrated": 0.0,
+                "rcps_recalibrated_threshold": 0.0,
+                "crc_recalibrated": 0.0,
+                "crc_recalibrated_threshold": 0.0
+              },
+              "0.1": {
+                "rcps_tgs_calibrated": 0.26397238528549094,
+                "crc_tgs_calibrated": 0.44633405940364146,
+                "rcps_recalibrated": 0.0,
+                "rcps_recalibrated_threshold": 0.0,
+                "crc_recalibrated": 0.2777850519215459,
+                "crc_recalibrated_threshold": 0.17099999999999993
+              },
+              "0.2": {
+                "rcps_tgs_calibrated": 0.6887370635173338,
+                "crc_tgs_calibrated": 0.7852829031003138,
+                "rcps_recalibrated": 0.1643675030996734,
+                "rcps_recalibrated_threshold": 0.09699999999999998,
+                "crc_recalibrated": 0.6111333167807977,
+                "crc_recalibrated_threshold": 0.41400000000000003
+              }
+            },
+            "tgs_map": 0.7955000000000001,
+            "tgs_missed_salt_rcps_0.1": 0.06830154677163001,
+            "draw": 0,
+            "n_finetune": 25,
+            "n_calibration": 25,
+            "n_calibration_salt": 16,
+            "minutes": 8.996031800905863
+          },
+          {
+            "f3_map": 0.40950704225352114,
+            "f3_iou_salt_tiles": 0.288678478199629,
+            "f3_predicted_salt_share": 0.06815413354148328,
+            "f3_true_salt_share": 0.1276092529296875,
+            "f3_ece_pct": 3.5896497681226944,
+            "f3_referral_aurc_ens_mi": 0.3200647030057877,
+            "missed_salt": {
+              "0.05": {
+                "rcps_tgs_calibrated": 0.050816153893328074,
+                "crc_tgs_calibrated": 0.14736533656299491,
+                "rcps_recalibrated": 0.0,
+                "rcps_recalibrated_threshold": 0.0,
+                "crc_recalibrated": 0.0,
+                "crc_recalibrated_threshold": 0.0
+              },
+              "0.1": {
+                "rcps_tgs_calibrated": 0.18322009069312528,
+                "crc_tgs_calibrated": 0.35504858665221145,
+                "rcps_recalibrated": 0.0,
+                "rcps_recalibrated_threshold": 0.0,
+                "crc_recalibrated": 0.18847412566883034,
+                "crc_recalibrated_threshold": 0.16500000000000004
+              },
+              "0.2": {
+                "rcps_tgs_calibrated": 0.570894019363279,
+                "crc_tgs_calibrated": 0.7395293993091495,
+                "rcps_recalibrated": 0.1585646886596124,
+                "rcps_recalibrated_threshold": 0.133,
+                "crc_recalibrated": 0.4808055221445023,
+                "crc_recalibrated_threshold": 0.396
+              }
+            },
+            "tgs_map": 0.8005,
+            "tgs_missed_salt_rcps_0.1": 0.08189092123794811,
+            "draw": 1,
+            "n_finetune": 25,
+            "n_calibration": 25,
+            "n_calibration_salt": 16,
+            "minutes": 8.664293920993805
+          },
+          {
+            "f3_map": 0.40563380281690137,
+            "f3_iou_salt_tiles": 0.3265776391719772,
+            "f3_predicted_salt_share": 0.08084944604148328,
+            "f3_true_salt_share": 0.1276092529296875,
+            "f3_ece_pct": 2.981365283930995,
+            "f3_referral_aurc_ens_mi": 0.3267224989674235,
+            "missed_salt": {
+              "0.05": {
+                "rcps_tgs_calibrated": 0.04040266771638608,
+                "crc_tgs_calibrated": 0.12808437589597746,
+                "rcps_recalibrated": 0.0,
+                "rcps_recalibrated_threshold": 0.0,
+                "crc_recalibrated": 0.0,
+                "crc_recalibrated_threshold": 0.0
+              },
+              "0.1": {
+                "rcps_tgs_calibrated": 0.16436644938956096,
+                "crc_tgs_calibrated": 0.31157797185173336,
+                "rcps_recalibrated": 0.0,
+                "rcps_recalibrated_threshold": 0.0,
+                "crc_recalibrated": 0.1754329877387327,
+                "crc_recalibrated_threshold": 0.17299999999999993
+              },
+              "0.2": {
+                "rcps_tgs_calibrated": 0.5112137795241893,
+                "crc_tgs_calibrated": 0.6587924163226272,
+                "rcps_recalibrated": 0.1554016347145206,
+                "rcps_recalibrated_threshold": 0.15500000000000003,
+                "crc_recalibrated": 0.5695580721956116,
+                "crc_recalibrated_threshold": 0.524
+              }
+            },
+            "tgs_map": 0.7977500000000001,
+            "tgs_missed_salt_rcps_0.1": 0.0681657804799101,
+            "draw": 2,
+            "n_finetune": 25,
+            "n_calibration": 25,
+            "n_calibration_salt": 16,
+            "minutes": 8.460188500086467
+          }
+        ],
+        "mean_std": {
+          "f3_map": [
+            0.39213615023474174,
+            0.021884557420983195
+          ],
+          "f3_iou_salt_tiles": [
+            0.2710052168960267,
+            0.05405419640125986
+          ],
+          "f3_predicted_salt_share": [
+            0.07226412061234595,
+            0.0060725738603411225
+          ],
+          "f3_true_salt_share": [
+            0.1276092529296875,
+            0.0
+          ],
+          "f3_ece_pct": [
+            3.5991931993632273,
+            0.5083952585646919
+          ],
+          "f3_referral_aurc_ens_mi": [
+            0.3394304207991683,
+            0.02284177942380292
+          ],
+          "tgs_map": [
+            0.7979166666666667,
+            0.002044640691064172
+          ],
+          "tgs_missed_salt_rcps_0.1": [
+            0.07278608282982942,
+            0.006438331561823396
+          ],
+          "draw": [
+            1.0,
+            0.816496580927726
+          ],
+          "n_finetune": [
+            25.0,
+            0.0
+          ],
+          "n_calibration": [
+            25.0,
+            0.0
+          ],
+          "n_calibration_salt": [
+            16.0,
+            0.0
+          ],
+          "minutes": [
+            8.706838073995378,
+            0.2208159331120566
+          ],
+          "missed_salt.0.05.rcps_tgs_calibrated": [
+            0.054126212692199915,
+            0.012772833586798728
+          ],
+          "missed_salt.0.05.crc_tgs_calibrated": [
+            0.16178564871350062,
+            0.03492567408976938
+          ],
+          "missed_salt.0.05.rcps_recalibrated": [
+            0.0,
+            0.0
+          ],
+          "missed_salt.0.05.rcps_recalibrated_threshold": [
+            0.0,
+            0.0
+          ],
+          "missed_salt.0.05.crc_recalibrated": [
+            0.0,
+            0.0
+          ],
+          "missed_salt.0.05.crc_recalibrated_threshold": [
+            0.0,
+            0.0
+          ],
+          "missed_salt.0.1.rcps_tgs_calibrated": [
+            0.20385297512272574,
+            0.043202025850184116
+          ],
+          "missed_salt.0.1.crc_tgs_calibrated": [
+            0.37098687263586205,
+            0.05615646298896715
+          ],
+          "missed_salt.0.1.rcps_recalibrated": [
+            0.0,
+            0.0
+          ],
+          "missed_salt.0.1.rcps_recalibrated_threshold": [
+            0.0,
+            0.0
+          ],
+          "missed_salt.0.1.crc_recalibrated": [
+            0.21389738844303632,
+            0.045488042224929276
+          ],
+          "missed_salt.0.1.crc_recalibrated_threshold": [
+            0.16966666666666663,
+            0.003399346342395142
+          ],
+          "missed_salt.0.2.rcps_tgs_calibrated": [
+            0.5902816208016007,
+            0.07375878888682154
+          ],
+          "missed_salt.0.2.crc_tgs_calibrated": [
+            0.7278682395773636,
+            0.052293707690516
+          ],
+          "missed_salt.0.2.rcps_recalibrated": [
+            0.15944460882460212,
+            0.003712806090415294
+          ],
+          "missed_salt.0.2.rcps_recalibrated_threshold": [
+            0.12833333333333333,
+            0.023907228102721497
+          ],
+          "missed_salt.0.2.crc_recalibrated": [
+            0.5538323037069706,
+            0.05435567041630433
+          ],
+          "missed_salt.0.2.crc_recalibrated_threshold": [
+            0.4446666666666667,
+            0.05657639869140566
+          ]
+        }
+      },
+      "recalibrate_only": {
+        "draws": [
+          {
+            "f3_map": 0.30739436619718313,
+            "f3_iou_salt_tiles": 0.02399226436073784,
+            "f3_predicted_salt_share": 0.012230456714898768,
+            "f3_true_salt_share": 0.1276092529296875,
+            "f3_ece_pct": 10.201792626259177,
+            "f3_referral_aurc_ens_mi": 0.3940452326351586,
+            "missed_salt": {
+              "0.05": {
+                "rcps_tgs_calibrated": 0.4452375373446986,
+                "crc_tgs_calibrated": 0.7269168063499013,
+                "rcps_recalibrated": 0.0,
+                "rcps_recalibrated_threshold": 0.0,
+                "crc_recalibrated": 0.0,
+                "crc_recalibrated_threshold": 0.0
+              },
+              "0.1": {
+                "rcps_tgs_calibrated": 0.7929412023796937,
+                "crc_tgs_calibrated": 0.9012764776304206,
+                "rcps_recalibrated": 0.0,
+                "rcps_recalibrated_threshold": 0.0,
+                "crc_recalibrated": 0.13257553375697437,
+                "crc_recalibrated_threshold": 0.0020000000000000018
+              },
+              "0.2": {
+                "rcps_tgs_calibrated": 0.9598228082890815,
+                "crc_tgs_calibrated": 0.9765914994064028,
+                "rcps_recalibrated": 0.0,
+                "rcps_recalibrated_threshold": 0.0,
+                "crc_recalibrated": 0.3142469612920241,
+                "crc_recalibrated_threshold": 0.016000000000000014
+              }
+            },
+            "tgs_map": 0.8055000000000001,
+            "tgs_missed_salt_rcps_0.1": 0.056124939962832715
+          },
+          {
+            "f3_map": 0.30739436619718313,
+            "f3_iou_salt_tiles": 0.02399226436073784,
+            "f3_predicted_salt_share": 0.012230456714898768,
+            "f3_true_salt_share": 0.1276092529296875,
+            "f3_ece_pct": 10.201792626259177,
+            "f3_referral_aurc_ens_mi": 0.3940452326351586,
+            "missed_salt": {
+              "0.05": {
+                "rcps_tgs_calibrated": 0.4452375373446986,
+                "crc_tgs_calibrated": 0.7269168063499013,
+                "rcps_recalibrated": 0.0,
+                "rcps_recalibrated_threshold": 0.0,
+                "crc_recalibrated": 0.0,
+                "crc_recalibrated_threshold": 0.0
+              },
+              "0.1": {
+                "rcps_tgs_calibrated": 0.7929412023796937,
+                "crc_tgs_calibrated": 0.9012764776304206,
+                "rcps_recalibrated": 0.0,
+                "rcps_recalibrated_threshold": 0.0,
+                "crc_recalibrated": 0.08765715275923645,
+                "crc_recalibrated_threshold": 0.0010000000000000009
+              },
+              "0.2": {
+                "rcps_tgs_calibrated": 0.9598228082890815,
+                "crc_tgs_calibrated": 0.9765914994064028,
+                "rcps_recalibrated": 0.08765715275923645,
+                "rcps_recalibrated_threshold": 0.0010000000000000009,
+                "crc_recalibrated": 0.3142469612920241,
+                "crc_recalibrated_threshold": 0.016000000000000014
+              }
+            },
+            "tgs_map": 0.8055000000000001,
+            "tgs_missed_salt_rcps_0.1": 0.056124939962832715
+          },
+          {
+            "f3_map": 0.30739436619718313,
+            "f3_iou_salt_tiles": 0.02399226436073784,
+            "f3_predicted_salt_share": 0.012230456714898768,
+            "f3_true_salt_share": 0.1276092529296875,
+            "f3_ece_pct": 10.201792626259177,
+            "f3_referral_aurc_ens_mi": 0.3940452326351586,
+            "missed_salt": {
+              "0.05": {
+                "rcps_tgs_calibrated": 0.4452375373446986,
+                "crc_tgs_calibrated": 0.7269168063499013,
+                "rcps_recalibrated": 0.0,
+                "rcps_recalibrated_threshold": 0.0,
+                "crc_recalibrated": 0.0,
+                "crc_recalibrated_threshold": 0.0
+              },
+              "0.1": {
+                "rcps_tgs_calibrated": 0.7929412023796937,
+                "crc_tgs_calibrated": 0.9012764776304206,
+                "rcps_recalibrated": 0.0,
+                "rcps_recalibrated_threshold": 0.0,
+                "crc_recalibrated": 0.13257553375697437,
+                "crc_recalibrated_threshold": 0.0020000000000000018
+              },
+              "0.2": {
+                "rcps_tgs_calibrated": 0.9598228082890815,
+                "crc_tgs_calibrated": 0.9765914994064028,
+                "rcps_recalibrated": 0.08765715275923645,
+                "rcps_recalibrated_threshold": 0.0010000000000000009,
+                "crc_recalibrated": 0.27429661884315043,
+                "crc_recalibrated_threshold": 0.01100000000000001
+              }
+            },
+            "tgs_map": 0.8055000000000001,
+            "tgs_missed_salt_rcps_0.1": 0.056124939962832715
+          }
+        ],
+        "mean_std": {
+          "f3_map": [
+            0.30739436619718313,
+            0.0
+          ],
+          "f3_iou_salt_tiles": [
+            0.02399226436073784,
+            0.0
+          ],
+          "f3_predicted_salt_share": [
+            0.012230456714898768,
+            0.0
+          ],
+          "f3_true_salt_share": [
+            0.1276092529296875,
+            0.0
+          ],
+          "f3_ece_pct": [
+            10.201792626259177,
+            0.0
+          ],
+          "f3_referral_aurc_ens_mi": [
+            0.3940452326351586,
+            0.0
+          ],
+          "tgs_map": [
+            0.8055,
+            1.1102230246251565e-16
+          ],
+          "tgs_missed_salt_rcps_0.1": [
+            0.056124939962832715,
+            0.0
+          ],
+          "missed_salt.0.05.rcps_tgs_calibrated": [
+            0.4452375373446986,
+            0.0
+          ],
+          "missed_salt.0.05.crc_tgs_calibrated": [
+            0.7269168063499013,
+            0.0
+          ],
+          "missed_salt.0.05.rcps_recalibrated": [
+            0.0,
+            0.0
+          ],
+          "missed_salt.0.05.rcps_recalibrated_threshold": [
+            0.0,
+            0.0
+          ],
+          "missed_salt.0.05.crc_recalibrated": [
+            0.0,
+            0.0
+          ],
+          "missed_salt.0.05.crc_recalibrated_threshold": [
+            0.0,
+            0.0
+          ],
+          "missed_salt.0.1.rcps_tgs_calibrated": [
+            0.7929412023796937,
+            0.0
+          ],
+          "missed_salt.0.1.crc_tgs_calibrated": [
+            0.9012764776304206,
+            0.0
+          ],
+          "missed_salt.0.1.rcps_recalibrated": [
+            0.0,
+            0.0
+          ],
+          "missed_salt.0.1.rcps_recalibrated_threshold": [
+            0.0,
+            0.0
+          ],
+          "missed_salt.0.1.crc_recalibrated": [
+            0.11760274009106171,
+            0.021174727868947626
+          ],
+          "missed_salt.0.1.crc_recalibrated_threshold": [
+            0.001666666666666668,
+            0.00047140452079103207
+          ],
+          "missed_salt.0.2.rcps_tgs_calibrated": [
+            0.9598228082890815,
+            0.0
+          ],
+          "missed_salt.0.2.crc_tgs_calibrated": [
+            0.9765914994064028,
+            0.0
+          ],
+          "missed_salt.0.2.rcps_recalibrated": [
+            0.05843810183949097,
+            0.04132197809037413
+          ],
+          "missed_salt.0.2.rcps_recalibrated_threshold": [
+            0.0006666666666666673,
+            0.00047140452079103207
+          ],
+          "missed_salt.0.2.crc_recalibrated": [
+            0.3009301804757329,
+            0.018832772037548913
+          ],
+          "missed_salt.0.2.crc_recalibrated_threshold": [
+            0.014333333333333345,
+            0.0023570226039551605
+          ]
+        }
+      }
+    },
+    "100": {
+      "finetune_recalibrate": {
+        "draws": [
+          {
+            "f3_map": 0.39929577464788735,
+            "f3_iou_salt_tiles": 0.3279576949928805,
+            "f3_predicted_salt_share": 0.10152338592099472,
+            "f3_true_salt_share": 0.1276092529296875,
+            "f3_ece_pct": 1.8034664781584382,
+            "f3_referral_aurc_ens_mi": 0.3336076600799152,
+            "missed_salt": {
+              "0.05": {
+                "rcps_tgs_calibrated": 0.03355612856997662,
+                "crc_tgs_calibrated": 0.10018849227416939,
+                "rcps_recalibrated": 0.0,
+                "rcps_recalibrated_threshold": 0.0,
+                "crc_recalibrated": 0.1188368775167292,
+                "crc_recalibrated_threshold": 0.14800000000000002
+              },
+              "0.1": {
+                "rcps_tgs_calibrated": 0.13037114189073823,
+                "crc_tgs_calibrated": 0.26861947858406676,
+                "rcps_recalibrated": 0.09394237359970777,
+                "rcps_recalibrated_threshold": 0.11699999999999999,
+                "crc_recalibrated": 0.2615290571256931,
+                "crc_recalibrated_threshold": 0.28700000000000003
+              },
+              "0.2": {
+                "rcps_tgs_calibrated": 0.4861665464681355,
+                "crc_tgs_calibrated": 0.6511318883830955,
+                "rcps_recalibrated": 0.22760752107222268,
+                "rcps_recalibrated_threshold": 0.256,
+                "crc_recalibrated": 0.4806924600777348,
+                "crc_recalibrated_threshold": 0.46499999999999997
+              }
+            },
+            "tgs_map": 0.8067500000000001,
+            "tgs_missed_salt_rcps_0.1": 0.061120790111776666,
+            "draw": 0,
+            "n_finetune": 50,
+            "n_calibration": 50,
+            "n_calibration_salt": 32,
+            "minutes": 8.123633567492167
+          },
+          {
+            "f3_map": 0.40598591549295776,
+            "f3_iou_salt_tiles": 0.3635632371595279,
+            "f3_predicted_salt_share": 0.12283131774042694,
+            "f3_true_salt_share": 0.1276092529296875,
+            "f3_ece_pct": 2.0812977342871806,
+            "f3_referral_aurc_ens_mi": 0.3134017217741297,
+            "missed_salt": {
+              "0.05": {
+                "rcps_tgs_calibrated": 0.019455379212522658,
+                "crc_tgs_calibrated": 0.06903207962501447,
+                "rcps_recalibrated": 0.0,
+                "rcps_recalibrated_threshold": 0.0,
+                "crc_recalibrated": 0.1384261189527636,
+                "crc_recalibrated_threshold": 0.21599999999999997
+              },
+              "0.1": {
+                "rcps_tgs_calibrated": 0.09967283025628353,
+                "crc_tgs_calibrated": 0.20680686344941912,
+                "rcps_recalibrated": 0.08424322831161392,
+                "rcps_recalibrated_threshold": 0.14200000000000002,
+                "crc_recalibrated": 0.28310439753658173,
+                "crc_recalibrated_threshold": 0.365
+              },
+              "0.2": {
+                "rcps_tgs_calibrated": 0.3958199575988489,
+                "crc_tgs_calibrated": 0.5643825534029198,
+                "rcps_recalibrated": 0.2764359769195951,
+                "rcps_recalibrated_threshold": 0.36,
+                "crc_recalibrated": 0.3701174013373325,
+                "crc_recalibrated_threshold": 0.44499999999999995
+              }
+            },
+            "tgs_map": 0.80025,
+            "tgs_missed_salt_rcps_0.1": 0.05121326563264671,
+            "draw": 1,
+            "n_finetune": 50,
+            "n_calibration": 50,
+            "n_calibration_salt": 32,
+            "minutes": 8.406345736980438
+          },
+          {
+            "f3_map": 0.3996478873239437,
+            "f3_iou_salt_tiles": 0.3073160347205026,
+            "f3_predicted_salt_share": 0.09831925513039172,
+            "f3_true_salt_share": 0.1276092529296875,
+            "f3_ece_pct": 2.627783798114558,
+            "f3_referral_aurc_ens_mi": 0.3384917937695853,
+            "missed_salt": {
+              "0.05": {
+                "rcps_tgs_calibrated": 0.040539423490043344,
+                "crc_tgs_calibrated": 0.11310210373921865,
+                "rcps_recalibrated": 0.0,
+                "rcps_recalibrated_threshold": 0.0,
+                "crc_recalibrated": 0.11103407881450718,
+                "crc_recalibrated_threshold": 0.123
+              },
+              "0.1": {
+                "rcps_tgs_calibrated": 0.14582372081583073,
+                "crc_tgs_calibrated": 0.2951442943329122,
+                "rcps_recalibrated": 0.08318681555947109,
+                "rcps_recalibrated_threshold": 0.08799999999999997,
+                "crc_recalibrated": 0.2526538993619593,
+                "crc_recalibrated_threshold": 0.261
+              },
+              "0.2": {
+                "rcps_tgs_calibrated": 0.49969268609070433,
+                "crc_tgs_calibrated": 0.6607133750162962,
+                "rcps_recalibrated": 0.23074530122454814,
+                "rcps_recalibrated_threshold": 0.244,
+                "crc_recalibrated": 0.43171044205435594,
+                "crc_recalibrated_threshold": 0.41800000000000004
+              }
+            },
+            "tgs_map": 0.80375,
+            "tgs_missed_salt_rcps_0.1": 0.05470296905678694,
+            "draw": 2,
+            "n_finetune": 50,
+            "n_calibration": 50,
+            "n_calibration_salt": 32,
+            "minutes": 8.032424596945445
+          }
+        ],
+        "mean_std": {
+          "f3_map": [
+            0.4016431924882629,
+            0.0030741316558001823
+          ],
+          "f3_iou_salt_tiles": [
+            0.33294565562430367,
+            0.02323211511391996
+          ],
+          "f3_predicted_salt_share": [
+            0.1075579862639378,
+            0.010878805213927313
+          ],
+          "f3_true_salt_share": [
+            0.1276092529296875,
+            0.0
+          ],
+          "f3_ece_pct": [
+            2.1708493368533923,
+            0.3424318697556664
+          ],
+          "f3_referral_aurc_ens_mi": [
+            0.32850039187454344,
+            0.010860972012224551
+          ],
+          "tgs_map": [
+            0.8035833333333334,
+            0.0026562295750848946
+          ],
+          "tgs_missed_salt_rcps_0.1": [
+            0.0556790082670701,
+            0.004103189794224933
+          ],
+          "draw": [
+            1.0,
+            0.816496580927726
+          ],
+          "n_finetune": [
+            50.0,
+            0.0
+          ],
+          "n_calibration": [
+            50.0,
+            0.0
+          ],
+          "n_calibration_salt": [
+            32.0,
+            0.0
+          ],
+          "minutes": [
+            8.18746796713935,
+            0.15918621731587262
+          ],
+          "missed_salt.0.05.rcps_tgs_calibrated": [
+            0.031183643757514205,
+            0.008769482839679005
+          ],
+          "missed_salt.0.05.crc_tgs_calibrated": [
+            0.09410755854613417,
+            0.018498199418866004
+          ],
+          "missed_salt.0.05.rcps_recalibrated": [
+            0.0,
+            0.0
+          ],
+          "missed_salt.0.05.rcps_recalibrated_threshold": [
+            0.0,
+            0.0
+          ],
+          "missed_salt.0.05.crc_recalibrated": [
+            0.12276569176133333,
+            0.011522663226888018
+          ],
+          "missed_salt.0.05.crc_recalibrated_threshold": [
+            0.16233333333333333,
+            0.03929659301036441
+          ],
+          "missed_salt.0.1.rcps_tgs_calibrated": [
+            0.1252892309876175,
+            0.019180641954503135
+          ],
+          "missed_salt.0.1.crc_tgs_calibrated": [
+            0.25685687878879937,
+            0.03701030927756661
+          ],
+          "missed_salt.0.1.rcps_recalibrated": [
+            0.08712413915693092,
+            0.004840471234857463
+          ],
+          "missed_salt.0.1.rcps_recalibrated_threshold": [
+            0.11566666666666665,
+            0.02206555888458051
+          ],
+          "missed_salt.0.1.crc_recalibrated": [
+            0.2657624513414114,
+            0.012786696985798136
+          ],
+          "missed_salt.0.1.crc_recalibrated_threshold": [
+            0.30433333333333334,
+            0.044191502451137454
+          ],
+          "missed_salt.0.2.rcps_tgs_calibrated": [
+            0.46055973005256295,
+            0.046109779991460285
+          ],
+          "missed_salt.0.2.crc_tgs_calibrated": [
+            0.6254092722674373,
+            0.043329332120802304
+          ],
+          "missed_salt.0.2.rcps_recalibrated": [
+            0.24492959973878867,
+            0.022315170749447756
+          ],
+          "missed_salt.0.2.rcps_recalibrated_threshold": [
+            0.2866666666666667,
+            0.052085399958998954
+          ],
+          "missed_salt.0.2.crc_recalibrated": [
+            0.42750676782314107,
+            0.045239835408207
+          ],
+          "missed_salt.0.2.crc_recalibrated_threshold": [
+            0.4426666666666666,
+            0.019258475767539023
+          ]
+        }
+      },
+      "recalibrate_only": {
+        "draws": [
+          {
+            "f3_map": 0.30739436619718313,
+            "f3_iou_salt_tiles": 0.02399226436073784,
+            "f3_predicted_salt_share": 0.012230456714898768,
+            "f3_true_salt_share": 0.1276092529296875,
+            "f3_ece_pct": 10.201792626259177,
+            "f3_referral_aurc_ens_mi": 0.3940452326351586,
+            "missed_salt": {
+              "0.05": {
+                "rcps_tgs_calibrated": 0.4452375373446986,
+                "crc_tgs_calibrated": 0.7269168063499013,
+                "rcps_recalibrated": 0.0,
+                "rcps_recalibrated_threshold": 0.0,
+                "crc_recalibrated": 0.0,
+                "crc_recalibrated_threshold": 0.0
+              },
+              "0.1": {
+                "rcps_tgs_calibrated": 0.7929412023796937,
+                "crc_tgs_calibrated": 0.9012764776304206,
+                "rcps_recalibrated": 0.0,
+                "rcps_recalibrated_threshold": 0.0,
+                "crc_recalibrated": 0.13257553375697437,
+                "crc_recalibrated_threshold": 0.0020000000000000018
+              },
+              "0.2": {
+                "rcps_tgs_calibrated": 0.9598228082890815,
+                "crc_tgs_calibrated": 0.9765914994064028,
+                "rcps_recalibrated": 0.13257553375697437,
+                "rcps_recalibrated_threshold": 0.0020000000000000018,
+                "crc_recalibrated": 0.24484977317401785,
+                "crc_recalibrated_threshold": 0.008000000000000007
+              }
+            },
+            "tgs_map": 0.8055000000000001,
+            "tgs_missed_salt_rcps_0.1": 0.056124939962832715
+          },
+          {
+            "f3_map": 0.30739436619718313,
+            "f3_iou_salt_tiles": 0.02399226436073784,
+            "f3_predicted_salt_share": 0.012230456714898768,
+            "f3_true_salt_share": 0.1276092529296875,
+            "f3_ece_pct": 10.201792626259177,
+            "f3_referral_aurc_ens_mi": 0.3940452326351586,
+            "missed_salt": {
+              "0.05": {
+                "rcps_tgs_calibrated": 0.4452375373446986,
+                "crc_tgs_calibrated": 0.7269168063499013,
+                "rcps_recalibrated": 0.0,
+                "rcps_recalibrated_threshold": 0.0,
+                "crc_recalibrated": 0.13257553375697437,
+                "crc_recalibrated_threshold": 0.0020000000000000018
+              },
+              "0.1": {
+                "rcps_tgs_calibrated": 0.7929412023796937,
+                "crc_tgs_calibrated": 0.9012764776304206,
+                "rcps_recalibrated": 0.08765715275923645,
+                "rcps_recalibrated_threshold": 0.0010000000000000009,
+                "crc_recalibrated": 0.23354810322334668,
+                "crc_recalibrated_threshold": 0.007000000000000006
+              },
+              "0.2": {
+                "rcps_tgs_calibrated": 0.9598228082890815,
+                "crc_tgs_calibrated": 0.9765914994064028,
+                "rcps_recalibrated": 0.22081200070414359,
+                "rcps_recalibrated_threshold": 0.006000000000000005,
+                "crc_recalibrated": 0.40673999710898456,
+                "crc_recalibrated_threshold": 0.030000000000000027
+              }
+            },
+            "tgs_map": 0.8055000000000001,
+            "tgs_missed_salt_rcps_0.1": 0.056124939962832715
+          },
+          {
+            "f3_map": 0.30739436619718313,
+            "f3_iou_salt_tiles": 0.02399226436073784,
+            "f3_predicted_salt_share": 0.012230456714898768,
+            "f3_true_salt_share": 0.1276092529296875,
+            "f3_ece_pct": 10.201792626259177,
+            "f3_referral_aurc_ens_mi": 0.3940452326351586,
+            "missed_salt": {
+              "0.05": {
+                "rcps_tgs_calibrated": 0.4452375373446986,
+                "crc_tgs_calibrated": 0.7269168063499013,
+                "rcps_recalibrated": 0.0,
+                "rcps_recalibrated_threshold": 0.0,
+                "crc_recalibrated": 0.08765715275923645,
+                "crc_recalibrated_threshold": 0.0010000000000000009
+              },
+              "0.1": {
+                "rcps_tgs_calibrated": 0.7929412023796937,
+                "crc_tgs_calibrated": 0.9012764776304206,
+                "rcps_recalibrated": 0.0,
+                "rcps_recalibrated_threshold": 0.0,
+                "crc_recalibrated": 0.1630397790576227,
+                "crc_recalibrated_threshold": 0.0030000000000000027
+              },
+              "0.2": {
+                "rcps_tgs_calibrated": 0.9598228082890815,
+                "crc_tgs_calibrated": 0.9765914994064028,
+                "rcps_recalibrated": 0.1630397790576227,
+                "rcps_recalibrated_threshold": 0.0030000000000000027,
+                "crc_recalibrated": 0.3372006269207061,
+                "crc_recalibrated_threshold": 0.019000000000000017
+              }
+            },
+            "tgs_map": 0.8055000000000001,
+            "tgs_missed_salt_rcps_0.1": 0.056124939962832715
+          }
+        ],
+        "mean_std": {
+          "f3_map": [
+            0.30739436619718313,
+            0.0
+          ],
+          "f3_iou_salt_tiles": [
+            0.02399226436073784,
+            0.0
+          ],
+          "f3_predicted_salt_share": [
+            0.012230456714898768,
+            0.0
+          ],
+          "f3_true_salt_share": [
+            0.1276092529296875,
+            0.0
+          ],
+          "f3_ece_pct": [
+            10.201792626259177,
+            0.0
+          ],
+          "f3_referral_aurc_ens_mi": [
+            0.3940452326351586,
+            0.0
+          ],
+          "tgs_map": [
+            0.8055,
+            1.1102230246251565e-16
+          ],
+          "tgs_missed_salt_rcps_0.1": [
+            0.056124939962832715,
+            0.0
+          ],
+          "missed_salt.0.05.rcps_tgs_calibrated": [
+            0.4452375373446986,
+            0.0
+          ],
+          "missed_salt.0.05.crc_tgs_calibrated": [
+            0.7269168063499013,
+            0.0
+          ],
+          "missed_salt.0.05.rcps_recalibrated": [
+            0.0,
+            0.0
+          ],
+          "missed_salt.0.05.rcps_recalibrated_threshold": [
+            0.0,
+            0.0
+          ],
+          "missed_salt.0.05.crc_recalibrated": [
+            0.0734108955054036,
+            0.055053216206645314
+          ],
+          "missed_salt.0.05.crc_recalibrated_threshold": [
+            0.0010000000000000009,
+            0.0008164965809277268
+          ],
+          "missed_salt.0.1.rcps_tgs_calibrated": [
+            0.7929412023796937,
+            0.0
+          ],
+          "missed_salt.0.1.crc_tgs_calibrated": [
+            0.9012764776304206,
+            0.0
+          ],
+          "missed_salt.0.1.rcps_recalibrated": [
+            0.029219050919745485,
+            0.04132197809037413
+          ],
+          "missed_salt.0.1.rcps_recalibrated_threshold": [
+            0.00033333333333333365,
+            0.00047140452079103207
+          ],
+          "missed_salt.0.1.crc_recalibrated": [
+            0.17638780534598122,
+            0.042288629681482774
+          ],
+          "missed_salt.0.1.crc_recalibrated_threshold": [
+            0.0040000000000000036,
+            0.0021602468994692888
+          ],
+          "missed_salt.0.2.rcps_tgs_calibrated": [
+            0.9598228082890815,
+            0.0
+          ],
+          "missed_salt.0.2.crc_tgs_calibrated": [
+            0.9765914994064028,
+            0.0
+          ],
+          "missed_salt.0.2.rcps_recalibrated": [
+            0.1721424378395802,
+            0.036592916641569516
+          ],
+          "missed_salt.0.2.rcps_recalibrated_threshold": [
+            0.00366666666666667,
+            0.0016996731711975963
+          ],
+          "missed_salt.0.2.crc_recalibrated": [
+            0.3295967990679029,
+            0.06630975192201982
+          ],
+          "missed_salt.0.2.crc_recalibrated_threshold": [
+            0.019000000000000017,
+            0.008981462390204994
+          ]
+        }
+      }
+    },
+    "304": {
+      "finetune_recalibrate": {
+        "draws": [
+          {
+            "f3_map": 0.40492957746478875,
+            "f3_iou_salt_tiles": 0.333903426892238,
+            "f3_predicted_salt_share": 0.1094540878080986,
+            "f3_true_salt_share": 0.1276092529296875,
+            "f3_ece_pct": 1.4475630731922913,
+            "f3_referral_aurc_ens_mi": 0.3137250488312223,
+            "missed_salt": {
+              "0.05": {
+                "rcps_tgs_calibrated": 0.019896644763060044,
+                "crc_tgs_calibrated": 0.07152870023109151,
+                "rcps_recalibrated": 0.06735278225289074,
+                "rcps_recalibrated_threshold": 0.118,
+                "crc_recalibrated": 0.20811458181306658,
+                "crc_recalibrated_threshold": 0.271
+              },
+              "0.1": {
+                "rcps_tgs_calibrated": 0.10013796396382035,
+                "crc_tgs_calibrated": 0.2302083457056626,
+                "rcps_recalibrated": 0.2127787034304528,
+                "rcps_recalibrated_threshold": 0.275,
+                "crc_recalibrated": 0.35992740437996484,
+                "crc_recalibrated_threshold": 0.406
+              },
+              "0.2": {
+                "rcps_tgs_calibrated": 0.45447136240577807,
+                "crc_tgs_calibrated": 0.6281585905873038,
+                "rcps_recalibrated": 0.45447136240577807,
+                "rcps_recalibrated_threshold": 0.469,
+                "crc_recalibrated": 0.552941930943219,
+                "crc_recalibrated_threshold": 0.544
+              }
+            },
+            "tgs_map": 0.799,
+            "tgs_missed_salt_rcps_0.1": 0.08241312325431528,
+            "draw": 0,
+            "n_finetune": 152,
+            "n_calibration": 152,
+            "n_calibration_salt": 97,
+            "minutes": 9.260742819309234
+          },
+          {
+            "f3_map": 0.4158450704225352,
+            "f3_iou_salt_tiles": 0.3382049103331593,
+            "f3_predicted_salt_share": 0.0959655331893706,
+            "f3_true_salt_share": 0.1276092529296875,
+            "f3_ece_pct": 1.8753622818496658,
+            "f3_referral_aurc_ens_mi": 0.30846358948473135,
+            "missed_salt": {
+              "0.05": {
+                "rcps_tgs_calibrated": 0.026721244185403212,
+                "crc_tgs_calibrated": 0.09776374041542644,
+                "rcps_recalibrated": 0.11847548641473216,
+                "rcps_recalibrated_threshold": 0.15200000000000002,
+                "crc_recalibrated": 0.23013078509115545,
+                "crc_recalibrated_threshold": 0.29100000000000004
+              },
+              "0.1": {
+                "rcps_tgs_calibrated": 0.12475205682977426,
+                "crc_tgs_calibrated": 0.23259705871105762,
+                "rcps_recalibrated": 0.23259705871105762,
+                "rcps_recalibrated_threshold": 0.29300000000000004,
+                "crc_recalibrated": 0.4322878704113039,
+                "crc_recalibrated_threshold": 0.43399999999999994
+              },
+              "0.2": {
+                "rcps_tgs_calibrated": 0.4772284563627604,
+                "crc_tgs_calibrated": 0.6586644402608063,
+                "rcps_recalibrated": 0.48925428884728667,
+                "rcps_recalibrated_threshold": 0.478,
+                "crc_recalibrated": 0.5953788441286564,
+                "crc_recalibrated_threshold": 0.554
+              }
+            },
+            "tgs_map": 0.79825,
+            "tgs_missed_salt_rcps_0.1": 0.06176626566762487,
+            "draw": 1,
+            "n_finetune": 152,
+            "n_calibration": 152,
+            "n_calibration_salt": 97,
+            "minutes": 7.9069764335950214
+          },
+          {
+            "f3_map": 0.3855633802816901,
+            "f3_iou_salt_tiles": 0.25882246736270903,
+            "f3_predicted_salt_share": 0.0704588554274868,
+            "f3_true_salt_share": 0.1276092529296875,
+            "f3_ece_pct": 3.882426473838273,
+            "f3_referral_aurc_ens_mi": 0.3290681559270682,
+            "missed_salt": {
+              "0.05": {
+                "rcps_tgs_calibrated": 0.059934998474060176,
+                "crc_tgs_calibrated": 0.14413337303269916,
+                "rcps_recalibrated": 0.13535654931131064,
+                "rcps_recalibrated_threshold": 0.11399999999999999,
+                "crc_recalibrated": 0.30366892599769624,
+                "crc_recalibrated_threshold": 0.256
+              },
+              "0.1": {
+                "rcps_tgs_calibrated": 0.1809007671498448,
+                "crc_tgs_calibrated": 0.35736676778111776,
+                "rcps_recalibrated": 0.3120990510335356,
+                "rcps_recalibrated_threshold": 0.262,
+                "crc_recalibrated": 0.475462298089937,
+                "crc_recalibrated_threshold": 0.377
+              },
+              "0.2": {
+                "rcps_tgs_calibrated": 0.5964754673864323,
+                "crc_tgs_calibrated": 0.770518029386718,
+                "rcps_recalibrated": 0.5434199026086407,
+                "rcps_recalibrated_threshold": 0.42799999999999994,
+                "crc_recalibrated": 0.6556982904894662,
+                "crc_recalibrated_threshold": 0.511
+              }
+            },
+            "tgs_map": 0.80525,
+            "tgs_missed_salt_rcps_0.1": 0.08478934210125096,
+            "draw": 2,
+            "n_finetune": 152,
+            "n_calibration": 152,
+            "n_calibration_salt": 97,
+            "minutes": 9.121867612997692
+          }
+        ],
+        "mean_std": {
+          "f3_map": [
+            0.402112676056338,
+            0.012521884565438153
+          ],
+          "f3_iou_salt_tiles": [
+            0.31031026819603547,
+            0.03644969973298679
+          ],
+          "f3_predicted_salt_share": [
+            0.091959492141652,
+            0.01616979304673756
+          ],
+          "f3_true_salt_share": [
+            0.1276092529296875,
+            0.0
+          ],
+          "f3_ece_pct": [
+            2.4017839429600767,
+            1.0614392018751435
+          ],
+          "f3_referral_aurc_ens_mi": [
+            0.3170855980810073,
+            0.008740976605023067
+          ],
+          "tgs_map": [
+            0.8008333333333333,
+            0.0031380283972937857
+          ],
+          "tgs_missed_salt_rcps_0.1": [
+            0.0763229103410637,
+            0.01033871468844812
+          ],
+          "draw": [
+            1.0,
+            0.816496580927726
+          ],
+          "n_finetune": [
+            152.0,
+            0.0
+          ],
+          "n_calibration": [
+            152.0,
+            0.0
+          ],
+          "n_calibration_salt": [
+            97.0,
+            0.0
+          ],
+          "minutes": [
+            8.763195621967315,
+            0.6080871947534614
+          ],
+          "missed_salt.0.05.rcps_tgs_calibrated": [
+            0.035517629140841146,
+            0.01748903910425004
+          ],
+          "missed_salt.0.05.crc_tgs_calibrated": [
+            0.1044752712264057,
+            0.03001825125405286
+          ],
+          "missed_salt.0.05.rcps_recalibrated": [
+            0.10706160599297783,
+            0.02891176903668053
+          ],
+          "missed_salt.0.05.rcps_recalibrated_threshold": [
+            0.128,
+            0.01704894913672591
+          ],
+          "missed_salt.0.05.crc_recalibrated": [
+            0.2473047643006394,
+            0.04085639358007106
+          ],
+          "missed_salt.0.05.crc_recalibrated_threshold": [
+            0.27266666666666667,
+            0.01433720877840439
+          ],
+          "missed_salt.0.1.rcps_tgs_calibrated": [
+            0.13526359598114646,
+            0.03379868770740715
+          ],
+          "missed_salt.0.1.crc_tgs_calibrated": [
+            0.273390724065946,
+            0.05938803710060843
+          ],
+          "missed_salt.0.1.rcps_recalibrated": [
+            0.252491604391682,
+            0.042918353283710964
+          ],
+          "missed_salt.0.1.rcps_recalibrated_threshold": [
+            0.27666666666666667,
+            0.012710450643291757
+          ],
+          "missed_salt.0.1.crc_recalibrated": [
+            0.4225591909604019,
+            0.04766594395049393
+          ],
+          "missed_salt.0.1.crc_recalibrated_threshold": [
+            0.4056666666666667,
+            0.023271346234276055
+          ],
+          "missed_salt.0.2.rcps_tgs_calibrated": [
+            0.5093917620516569,
+            0.062274393520222106
+          ],
+          "missed_salt.0.2.crc_tgs_calibrated": [
+            0.6857803534116093,
+            0.061199166733556416
+          ],
+          "missed_salt.0.2.rcps_recalibrated": [
+            0.49571518462056846,
+            0.03659934500051402
+          ],
+          "missed_salt.0.2.rcps_recalibrated_threshold": [
+            0.4583333333333333,
+            0.021761331658599305
+          ],
+          "missed_salt.0.2.crc_recalibrated": [
+            0.6013396885204472,
+            0.042161325929472096
+          ],
+          "missed_salt.0.2.crc_recalibrated_threshold": [
+            0.5363333333333333,
+            0.01837268503936091
+          ]
+        }
+      },
+      "recalibrate_only": {
+        "draws": [
+          {
+            "f3_map": 0.30739436619718313,
+            "f3_iou_salt_tiles": 0.02399226436073784,
+            "f3_predicted_salt_share": 0.012230456714898768,
+            "f3_true_salt_share": 0.1276092529296875,
+            "f3_ece_pct": 10.201792626259177,
+            "f3_referral_aurc_ens_mi": 0.3940452326351586,
+            "missed_salt": {
+              "0.05": {
+                "rcps_tgs_calibrated": 0.4452375373446986,
+                "crc_tgs_calibrated": 0.7269168063499013,
+                "rcps_recalibrated": 0.0,
+                "rcps_recalibrated_threshold": 0.0,
+                "crc_recalibrated": 0.13257553375697437,
+                "crc_recalibrated_threshold": 0.0020000000000000018
+              },
+              "0.1": {
+                "rcps_tgs_calibrated": 0.7929412023796937,
+                "crc_tgs_calibrated": 0.9012764776304206,
+                "rcps_recalibrated": 0.13257553375697437,
+                "rcps_recalibrated_threshold": 0.0020000000000000018,
+                "crc_recalibrated": 0.22081200070414359,
+                "crc_recalibrated_threshold": 0.006000000000000005
+              },
+              "0.2": {
+                "rcps_tgs_calibrated": 0.9598228082890815,
+                "crc_tgs_calibrated": 0.9765914994064028,
+                "rcps_recalibrated": 0.2554947444902805,
+                "rcps_recalibrated_threshold": 0.009000000000000008,
+                "crc_recalibrated": 0.34555100796601057,
+                "crc_recalibrated_threshold": 0.020000000000000018
+              }
+            },
+            "tgs_map": 0.8055000000000001,
+            "tgs_missed_salt_rcps_0.1": 0.056124939962832715
+          },
+          {
+            "f3_map": 0.30739436619718313,
+            "f3_iou_salt_tiles": 0.02399226436073784,
+            "f3_predicted_salt_share": 0.012230456714898768,
+            "f3_true_salt_share": 0.1276092529296875,
+            "f3_ece_pct": 10.201792626259177,
+            "f3_referral_aurc_ens_mi": 0.3940452326351586,
+            "missed_salt": {
+              "0.05": {
+                "rcps_tgs_calibrated": 0.4452375373446986,
+                "crc_tgs_calibrated": 0.7269168063499013,
+                "rcps_recalibrated": 0.0,
+                "rcps_recalibrated_threshold": 0.0,
+                "crc_recalibrated": 0.08765715275923645,
+                "crc_recalibrated_threshold": 0.0010000000000000009
+              },
+              "0.1": {
+                "rcps_tgs_calibrated": 0.7929412023796937,
+                "crc_tgs_calibrated": 0.9012764776304206,
+                "rcps_recalibrated": 0.08765715275923645,
+                "rcps_recalibrated_threshold": 0.0010000000000000009,
+                "crc_recalibrated": 0.20577244623700355,
+                "crc_recalibrated_threshold": 0.0050000000000000044
+              },
+              "0.2": {
+                "rcps_tgs_calibrated": 0.9598228082890815,
+                "crc_tgs_calibrated": 0.9765914994064028,
+                "rcps_recalibrated": 0.23354810322334668,
+                "rcps_recalibrated_threshold": 0.007000000000000006,
+                "crc_recalibrated": 0.32186239424238683,
+                "crc_recalibrated_threshold": 0.017000000000000015
+              }
+            },
+            "tgs_map": 0.8055000000000001,
+            "tgs_missed_salt_rcps_0.1": 0.056124939962832715
+          },
+          {
+            "f3_map": 0.30739436619718313,
+            "f3_iou_salt_tiles": 0.02399226436073784,
+            "f3_predicted_salt_share": 0.012230456714898768,
+            "f3_true_salt_share": 0.1276092529296875,
+            "f3_ece_pct": 10.201792626259177,
+            "f3_referral_aurc_ens_mi": 0.3940452326351586,
+            "missed_salt": {
+              "0.05": {
+                "rcps_tgs_calibrated": 0.4452375373446986,
+                "crc_tgs_calibrated": 0.7269168063499013,
+                "rcps_recalibrated": 0.0,
+                "rcps_recalibrated_threshold": 0.0,
+                "crc_recalibrated": 0.08765715275923645,
+                "crc_recalibrated_threshold": 0.0010000000000000009
+              },
+              "0.1": {
+                "rcps_tgs_calibrated": 0.7929412023796937,
+                "crc_tgs_calibrated": 0.9012764776304206,
+                "rcps_recalibrated": 0.08765715275923645,
+                "rcps_recalibrated_threshold": 0.0010000000000000009,
+                "crc_recalibrated": 0.1630397790576227,
+                "crc_recalibrated_threshold": 0.0030000000000000027
+              },
+              "0.2": {
+                "rcps_tgs_calibrated": 0.9598228082890815,
+                "crc_tgs_calibrated": 0.9765914994064028,
+                "rcps_recalibrated": 0.20577244623700355,
+                "rcps_recalibrated_threshold": 0.0050000000000000044,
+                "crc_recalibrated": 0.29086932126377824,
+                "crc_recalibrated_threshold": 0.013000000000000012
+              }
+            },
+            "tgs_map": 0.8055000000000001,
+            "tgs_missed_salt_rcps_0.1": 0.056124939962832715
+          }
+        ],
+        "mean_std": {
+          "f3_map": [
+            0.30739436619718313,
+            0.0
+          ],
+          "f3_iou_salt_tiles": [
+            0.02399226436073784,
+            0.0
+          ],
+          "f3_predicted_salt_share": [
+            0.012230456714898768,
+            0.0
+          ],
+          "f3_true_salt_share": [
+            0.1276092529296875,
+            0.0
+          ],
+          "f3_ece_pct": [
+            10.201792626259177,
+            0.0
+          ],
+          "f3_referral_aurc_ens_mi": [
+            0.3940452326351586,
+            0.0
+          ],
+          "tgs_map": [
+            0.8055,
+            1.1102230246251565e-16
+          ],
+          "tgs_missed_salt_rcps_0.1": [
+            0.056124939962832715,
+            0.0
+          ],
+          "missed_salt.0.05.rcps_tgs_calibrated": [
+            0.4452375373446986,
+            0.0
+          ],
+          "missed_salt.0.05.crc_tgs_calibrated": [
+            0.7269168063499013,
+            0.0
+          ],
+          "missed_salt.0.05.rcps_recalibrated": [
+            0.0,
+            0.0
+          ],
+          "missed_salt.0.05.rcps_recalibrated_threshold": [
+            0.0,
+            0.0
+          ],
+          "missed_salt.0.05.crc_recalibrated": [
+            0.1026299464251491,
+            0.021174727868947626
+          ],
+          "missed_salt.0.05.crc_recalibrated_threshold": [
+            0.0013333333333333346,
+            0.00047140452079103207
+          ],
+          "missed_salt.0.1.rcps_tgs_calibrated": [
+            0.7929412023796937,
+            0.0
+          ],
+          "missed_salt.0.1.crc_tgs_calibrated": [
+            0.9012764776304206,
+            0.0
+          ],
+          "missed_salt.0.1.rcps_recalibrated": [
+            0.1026299464251491,
+            0.021174727868947626
+          ],
+          "missed_salt.0.1.rcps_recalibrated_threshold": [
+            0.0013333333333333346,
+            0.00047140452079103207
+          ],
+          "missed_salt.0.1.crc_recalibrated": [
+            0.1965414086662566,
+            0.024471976346671715
+          ],
+          "missed_salt.0.1.crc_recalibrated_threshold": [
+            0.0046666666666666705,
+            0.0012472191289246482
+          ],
+          "missed_salt.0.2.rcps_tgs_calibrated": [
+            0.9598228082890815,
+            0.0
+          ],
+          "missed_salt.0.2.crc_tgs_calibrated": [
+            0.9765914994064028,
+            0.0
+          ],
+          "missed_salt.0.2.rcps_recalibrated": [
+            0.23160509798354356,
+            0.02034548578789872
+          ],
+          "missed_salt.0.2.rcps_recalibrated_threshold": [
+            0.007000000000000006,
+            0.0016329931618554536
+          ],
+          "missed_salt.0.2.crc_recalibrated": [
+            0.3194275744907252,
+            0.022389997403120056
+          ],
+          "missed_salt.0.2.crc_recalibrated_threshold": [
+            0.01666666666666668,
+            0.002867441755680878
+          ]
+        }
+      }
+    }
+  },
+  "definitions": "Few-label adaptation to a new survey and re-certification (framework item F10). GPU.\n\nDesign fixed before any result.\n  pool        F3 training volume (304 tiles, 194 with salt), from e20_f3_prepare.py\n  evaluation  F3 test1 + test2 volumes (284 tiles, 198 with salt); never used for training,\n              calibration or any choice\n  draws       K = 25, 50, 100, 304 labelled tiles from the pool, stratified by salt presence,\n              3 draws (seeds 0, 1, 2); each draw split in half, stratified: one half\n              fine-tunes, the other calibrates\n  fine-tune   every member of the model set from its checkpoint; the v2 multi-task loss\n              (MultiTaskModule.training_step, signed DTM); AdamW lr 1e-4, weight decay 0.01;\n              400 steps of batch 16 = 8 F3 tiles (with replacement) + 8 TGS training tiles\n              (replay); v2 training augmentation; mixed precision; no early stopping\n  baselines   zero-shot (no fine-tuning, TGS-calibrated thresholds); recalibration only (no\n              fine-tuning, thresholds from the draw's calibration half)\n  re-certify  RCPS and CRC (alpha 0.05, 0.10, 0.20) on the salt tiles of the calibration half\n  metrics     F3 evaluation volumes: ensemble mAP, IoU on salt tiles, predicted / true salt\n              share, ECE; missed salt at the TGS-calibrated and the recalibrated thresholds;\n              referral AURC by ensemble MI. TGS test: mAP and missed salt at the TGS RCPS\n              threshold (alpha 0.10) after adaptation (forgetting)\nScores at 128 x 128 as in every other table.\n",
+  "provenance": {
+    "script": "eval\\e28_f3_adapt.py",
+    "timestamp_utc": "2026-10-31T12:21:49+00:00",
+    "git": {
+      "commit": "677c38c170db6723f5e76eb3850b84a5280938e8",
+      "dirty": true
+    },
+    "seed": 0,
+    "python": "3.13.0",
+    "torch": "2.6.0+cu124",
+    "cuda": "12.4",
+    "gpu": "NVIDIA GeForce RTX 4050 Laptop GPU",
+    "tiles": "data_external/f3_facies/tiles/f3_tiles.npz"
+  }
+}

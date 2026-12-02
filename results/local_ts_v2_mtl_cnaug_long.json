@@ -1,0 +1,202 @@
+{
+  "set": "v2_mtl_cnaug_long",
+  "members": [
+    "mtl_cnaug_long_seed0",
+    "mtl_cnaug_long_seed1",
+    "mtl_cnaug_long_seed2"
+  ],
+  "device": "cuda",
+  "regimes": {
+    "deterministic": {
+      "global_temperature": 1.130661456220455,
+      "lts": {
+        "lts_logit": {
+          "fold_best_epochs": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "epochs": 1,
+          "test_T_mean": 1.1303268671035767,
+          "test_T_band_mean": 1.1301606893539429,
+          "test_T_outside_band_mean": 1.1303377151489258
+        },
+        "lts_image": {
+          "fold_best_epochs": [
+            227,
+            1,
+            119,
+            1,
+            1
+          ],
+          "epochs": 1,
+          "test_T_mean": 1.1301875114440918,
+          "test_T_band_mean": 1.130121111869812,
+          "test_T_outside_band_mean": 1.1301918029785156
+        }
+      },
+      "test": {
+        "uncalibrated": {
+          "ece_pct": 1.626924480847801,
+          "nll": 0.1443457305431366,
+          "brier": 0.038998156785964966,
+          "band_ece_pct": 5.942526189273402,
+          "band_nll": 0.5745015740394592
+        },
+        "global_ts": {
+          "ece_pct": 1.8125277552110242,
+          "nll": 0.14130036532878876,
+          "brier": 0.03912358358502388,
+          "band_ece_pct": 5.968123357015574,
+          "band_nll": 0.5582914352416992
+        },
+        "lts_logit": {
+          "ece_pct": 1.812925344952353,
+          "nll": 0.14130239188671112,
+          "brier": 0.03912264481186867,
+          "band_ece_pct": 5.967542498646282,
+          "band_nll": 0.5583168268203735
+        },
+        "lts_image": {
+          "ece_pct": 1.8127730357763,
+          "nll": 0.14130619168281555,
+          "brier": 0.039122652262449265,
+          "band_ece_pct": 5.967832544231577,
+          "band_nll": 0.558335542678833
+        }
+      },
+      "paired_bootstrap_vs_global_ts": {
+        "lts_logit": {
+          "delta_ece_pct": 0.00039758974132886316,
+          "delta_ece_ci95": [
+            -0.0026005149189356567,
+            0.0038171976624561295
+          ],
+          "delta_band_ece_pct": -0.0005808583692914482,
+          "delta_band_ece_ci95": [
+            -0.005510928482830718,
+            0.0017713045209180947
+          ]
+        },
+        "lts_image": {
+          "delta_ece_pct": 0.0002452805652757295,
+          "delta_ece_ci95": [
+            -0.0024098922812075714,
+            0.0038021390846550845
+          ],
+          "delta_band_ece_pct": -0.00029081278399711863,
+          "delta_band_ece_ci95": [
+            -0.005240740600360675,
+            0.0015916231697013137
+          ]
+        }
+      }
+    },
+    "ensemble": {
+      "global_temperature": 0.7897300579896984,
+      "lts": {
+        "lts_logit": {
+          "fold_best_epochs": [
+            1,
+            376,
+            399,
+            97,
+            1
+          ],
+          "epochs": 97,
+          "test_T_mean": 0.7407776117324829,
+          "test_T_band_mean": 0.6859123706817627,
+          "test_T_outside_band_mean": 0.7443666458129883
+        },
+        "lts_image": {
+          "fold_best_epochs": [
+            142,
+            1,
+            130,
+            145,
+            1
+          ],
+          "epochs": 130,
+          "test_T_mean": 0.7857706546783447,
+          "test_T_band_mean": 0.6825245022773743,
+          "test_T_outside_band_mean": 0.7925246357917786
+        }
+      },
+      "test": {
+        "uncalibrated": {
+          "ece_pct": 1.5000391648496627,
+          "nll": 0.1216520145535469,
+          "brier": 0.03568117320537567,
+          "band_ece_pct": 6.474954271940955,
+          "band_nll": 0.5133501887321472
+        },
+        "global_ts": {
+          "ece_pct": 1.7890390014168922,
+          "nll": 0.12337429076433182,
+          "brier": 0.035600695759058,
+          "band_ece_pct": 6.788263170537166,
+          "band_nll": 0.5421631932258606
+        },
+        "lts_logit": {
+          "ece_pct": 1.490005845221616,
+          "nll": 0.12184605747461319,
+          "brier": 0.03579281270503998,
+          "band_ece_pct": 8.242373122003698,
+          "band_nll": 0.5433902740478516
+        },
+        "lts_image": {
+          "ece_pct": 1.3209339811454546,
+          "nll": 0.1250300407409668,
+          "brier": 0.035887911915779114,
+          "band_ece_pct": 8.412969554791403,
+          "band_nll": 0.5568416118621826
+        }
+      },
+      "paired_bootstrap_vs_global_ts": {
+        "lts_logit": {
+          "delta_ece_pct": -0.29903315619527615,
+          "delta_ece_ci95": [
+            -0.6921980910354787,
+            0.16212406250166692
+          ],
+          "delta_band_ece_pct": 1.454109951466532,
+          "delta_band_ece_ci95": [
+            0.2927223538850878,
+            2.359184637955463
+          ]
+        },
+        "lts_image": {
+          "delta_ece_pct": -0.46810502027143763,
+          "delta_ece_ci95": [
+            -0.8733041299683529,
+            -0.0006386155270289885
+          ],
+          "delta_band_ece_pct": 1.6247063842542362,
+          "delta_band_ece_ci95": [
+            0.48268304669815415,
+            2.5263296086865097
+          ]
+        }
+      }
+    }
+  },
+  "definitions": "Local temperature scaling: a small network predicts a temperature per pixel (framework item F7).\n\nLocal temperature scaling (Ding, Han, Liu, Niethammer; ICCV 2021, pp. 6889-6899) replaces the single\ntemperature by a map T(x) >= 0.05 predicted from the logits (and the image), so the\ncalibration can differ at the salt boundary. e13 showed that a temperature per bin of\ndistance to the predicted boundary does not lower boundary-band ECE; this tests whether\na learned, context-aware map does.\n  lts_logit   input: the logit map z (scaled by 1/10)\n  lts_image   input: z and the grey image\nNetwork: 3x3 convolutions 16-16-16 with dilations 1, 2, 4, ReLU, a 1x1 output and\nT = 0.05 + softplus(.), initialised so T equals the global temperature everywhere\n(4.9 k parameters). Loss: pixel NLL of sigmoid(z / T). Adam, lr 1e-3, weight decay 1e-4,\nfull-batch epochs.\nData: the validation split (360 images) is the only labelled data not used for training\nthe segmentation model, so the number of epochs is chosen by 5-fold cross-fitting on\nvalidation (median of the per-fold best epoch by held-out NLL); the final map is then fit\non all of validation and evaluated once on test.\nRegimes: single model (first member) and the ensemble (logit of the mean probability).\nMetrics on test: ECE, NLL, Brier, ECE and NLL in the 5-px ground-truth boundary band;\npaired image bootstrap (B resamples) of the change in ECE and band ECE against global\ntemperature scaling (fitted by NLL on validation).\n",
+  "provenance": {
+    "script": "eval\\e19_local_ts.py",
+    "timestamp_utc": "2026-10-31T14:31:04+00:00",
+    "git": {
+      "commit": "677c38c170db6723f5e76eb3850b84a5280938e8",
+      "dirty": true
+    },
+    "seed": 0,
+    "python": "3.13.0",
+    "torch": "2.6.0+cu124",
+    "cuda": "12.4",
+    "gpu": "NVIDIA GeForce RTX 4050 Laptop GPU",
+    "max_epochs": 400,
+    "folds": 5,
+    "n_boot": 1000
+  }
+}

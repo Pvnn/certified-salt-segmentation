@@ -1,0 +1,124 @@
+{
+  "set": "v2_mtl_long",
+  "members": [
+    "mtl_long_seed0",
+    "mtl_long_seed1",
+    "mtl_long_seed2"
+  ],
+  "band_pixels_test": 402392,
+  "regimes": {
+    "deterministic": {
+      "logit_size": {
+        "median_abs_z_band": 1.5322265625,
+        "median_abs_z_outside": 6.8671875,
+        "share_abs_z_below_1_band": 0.3434909242728484,
+        "share_abs_z_below_1_outside": 0.049537261624058235
+      },
+      "bias_band": {
+        "mean_p": 0.46717026829719543,
+        "salt_share": 0.537535548210144,
+        "difference": -0.07036527991294861,
+        "difference_ci95": [
+          -0.0931986168217611,
+          -0.049842778767409085
+        ]
+      },
+      "calibrators": {
+        "uncalibrated": {
+          "ece_pct": 1.605318129665727,
+          "band_ece_pct": 7.036528375260796,
+          "band_mean_p": 0.46717026829719543
+        },
+        "temperature": {
+          "ece_pct": 1.6060721576834671,
+          "band_ece_pct": 6.9968557967914595,
+          "band_mean_p": 0.46756699681282043,
+          "T": 1.12421875
+        },
+        "platt": {
+          "ece_pct": 1.4260396262018593,
+          "band_ece_pct": 5.247925028572951,
+          "band_mean_p": 0.48796430230140686,
+          "a": 0.9118556674569899,
+          "b": 0.14122529408428827
+        }
+      },
+      "paired_bootstrap_platt_minus_temperature": {
+        "delta_ece_pct": -0.1800325314816078,
+        "delta_ece_ci95": [
+          -0.40739601726191166,
+          0.22835296676830677
+        ],
+        "delta_band_ece_pct": -1.748930768218509,
+        "delta_band_ece_ci95": [
+          -2.0616929947209566,
+          -0.4689597088117939
+        ]
+      }
+    },
+    "ensemble": {
+      "logit_size": {
+        "median_abs_z_band": 1.5631142854690552,
+        "median_abs_z_outside": 6.456030368804932,
+        "share_abs_z_below_1_band": 0.3298723632676594,
+        "share_abs_z_below_1_outside": 0.04049025817367906
+      },
+      "bias_band": {
+        "mean_p": 0.4707036316394806,
+        "salt_share": 0.537535548210144,
+        "difference": -0.06683191657066345,
+        "difference_ci95": [
+          -0.08737633229425595,
+          -0.0481913225858822
+        ]
+      },
+      "calibrators": {
+        "uncalibrated": {
+          "ece_pct": 1.2303761838966814,
+          "band_ece_pct": 6.683190703514827,
+          "band_mean_p": 0.4707036316394806
+        },
+        "temperature": {
+          "ece_pct": 1.2626166157981706,
+          "band_ece_pct": 6.678325124427349,
+          "band_mean_p": 0.4707522392272949,
+          "T": 1.0056640625000002
+        },
+        "platt": {
+          "ece_pct": 1.2869478040365205,
+          "band_ece_pct": 4.3378461517617195,
+          "band_mean_p": 0.5007950663566589,
+          "a": 1.038546881379931,
+          "b": 0.22551754631769444
+        }
+      },
+      "paired_bootstrap_platt_minus_temperature": {
+        "delta_ece_pct": 0.0243311882383499,
+        "delta_ece_ci95": [
+          -0.5195121043427453,
+          0.3822856914277955
+        ],
+        "delta_band_ece_pct": -2.34047897266563,
+        "delta_band_ece_ci95": [
+          -2.8908815219458623,
+          -1.1299439964851048
+        ]
+      }
+    }
+  },
+  "definitions": "Why no temperature fixes the boundary: logit size and bias in the boundary band (F7 follow-up). CPU, cache only.\n\ne13 (per-bin calibrators) and e19 (local temperature scaling) leave most of the boundary-band\nECE in place, while the global two-parameter Platt map lowers it (e02). This records the\nevidence for the explanation used in the paper:\n  logit size   median |z| and share of pixels with |z| < 1, inside and outside the 5-px\n               ground-truth boundary band; a temperature cannot move sigma(z / T) far from\n               0.5 when z is near 0\n  bias         mean predicted probability vs salt share in the band (pixel-pooled), with a\n               95% image-bootstrap CI of the difference\n  calibrators  global temperature (NLL on val) and Platt sigmoid(a z + b) (NLL on val);\n               band mean probability, band ECE, ECE after each; paired image bootstrap of\n               Platt minus temperature for ECE and band ECE\nRegimes: single model (first member) and ensemble (logit of the mean probability).\nValidation fits only; every metric on the test split.\n",
+  "provenance": {
+    "script": "eval\\e29_band_bias.py",
+    "timestamp_utc": "2026-10-31T11:03:14+00:00",
+    "git": {
+      "commit": "677c38c170db6723f5e76eb3850b84a5280938e8",
+      "dirty": true
+    },
+    "seed": 0,
+    "python": "3.13.0",
+    "torch": "2.6.0+cu124",
+    "cuda": "12.4",
+    "gpu": "NVIDIA GeForce RTX 4050 Laptop GPU",
+    "n_boot": 1000
+  }
+}

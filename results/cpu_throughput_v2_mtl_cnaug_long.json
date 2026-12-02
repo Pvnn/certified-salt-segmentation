@@ -1,0 +1,67 @@
+{
+  "set": "v2_mtl_cnaug_long",
+  "device": "cpu",
+  "cpu": "AMD64 Family 25 Model 116 Stepping 1, AuthenticAMD",
+  "threads": 8,
+  "timing": {
+    "batch_1": {
+      "one_model": {
+        "ms_mean": 75.23059999997108,
+        "ms_std": 9.685492864709998,
+        "patches_per_s": 13.292463439084422
+      },
+      "ensemble_3_sequential": {
+        "ms_mean": 199.66783666670077,
+        "ms_std": 28.187627140352994,
+        "patches_per_s": 5.008317897835837
+      },
+      "mc_T5_sequential": {
+        "ms_mean": 410.1537100000314,
+        "ms_std": 27.491707758044548,
+        "patches_per_s": 2.438110336731864
+      },
+      "mc_T5_batched": {
+        "ms_mean": 289.37680333331934,
+        "ms_std": 18.742743335627846,
+        "patches_per_s": 3.455702006798892
+      }
+    },
+    "batch_16": {
+      "one_model": {
+        "ms_mean": 852.33984666667,
+        "ms_std": 37.373143839687096,
+        "patches_per_s": 18.77185498551169
+      },
+      "ensemble_3_sequential": {
+        "ms_mean": 2530.056126666659,
+        "ms_std": 43.07181598082673,
+        "patches_per_s": 6.32397037811171
+      },
+      "mc_T5_sequential": {
+        "ms_mean": 4678.2984433334,
+        "ms_std": 70.97975521782976,
+        "patches_per_s": 3.420046881104835
+      },
+      "mc_T5_batched": {
+        "ms_mean": 5024.366229999941,
+        "ms_std": 343.75675133970344,
+        "patches_per_s": 3.1844812395373867
+      }
+    }
+  },
+  "provenance": {
+    "script": "eval\\e43_cpu_throughput.py",
+    "timestamp_utc": "2026-11-13T04:32:57+00:00",
+    "git": {
+      "commit": "677c38c170db6723f5e76eb3850b84a5280938e8",
+      "dirty": true
+    },
+    "seed": 0,
+    "python": "3.13.0",
+    "torch": "2.6.0+cu124",
+    "cuda": "12.4",
+    "gpu": null,
+    "warmup": 5,
+    "iters": 30
+  }
+}

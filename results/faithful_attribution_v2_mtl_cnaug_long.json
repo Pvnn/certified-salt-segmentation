@@ -1,0 +1,247 @@
+{
+  "set": "v2_mtl_cnaug_long",
+  "model": "mtl_cnaug_long_seed0",
+  "n_images": 237,
+  "device": "cuda",
+  "methods": {
+    "occlusion": {
+      "band_ratio": {
+        "mean": 3.4248713788566265,
+        "median": 2.528977952561937,
+        "n": 237
+      },
+      "salt_ratio": {
+        "mean": 2.362475530125822,
+        "median": 1.3799704016221874,
+        "n": 237
+      },
+      "auc_morf": {
+        "mean": 0.7338656808685843,
+        "median": 0.7584137558937074,
+        "n": 237
+      },
+      "auc_lerf": {
+        "mean": 0.9301984262963137,
+        "median": 0.9744922876358032,
+        "n": 237
+      },
+      "gap": {
+        "mean": 0.19633274542772947,
+        "median": 0.1793770730495453,
+        "n": 237
+      },
+      "auc_morf_median": {
+        "mean": 0.6611258157792221,
+        "median": 0.6605593085289001,
+        "n": 237
+      },
+      "auc_lerf_median": {
+        "mean": 0.8831123276853359,
+        "median": 0.933904355764389,
+        "n": 237
+      },
+      "gap_median": {
+        "mean": 0.22198651190611382,
+        "median": 0.19432651400566092,
+        "n": 237
+      }
+    },
+    "rise": {
+      "band_ratio": {
+        "mean": 2.228445620302548,
+        "median": 1.7547769925571766,
+        "n": 237
+      },
+      "salt_ratio": {
+        "mean": 0.8265583499092949,
+        "median": 0.45036515673192257,
+        "n": 237
+      },
+      "auc_morf": {
+        "mean": 0.6119145624701107,
+        "median": 0.626187714934349,
+        "n": 237
+      },
+      "auc_lerf": {
+        "mean": 0.9167021461298792,
+        "median": 0.9567826271057129,
+        "n": 237
+      },
+      "gap": {
+        "mean": 0.3047875836597685,
+        "median": 0.2830580443143844,
+        "n": 237
+      },
+      "auc_morf_median": {
+        "mean": 0.5862645074971735,
+        "median": 0.588296639919281,
+        "n": 237
+      },
+      "auc_lerf_median": {
+        "mean": 0.8269038937508447,
+        "median": 0.8603326082229614,
+        "n": 237
+      },
+      "gap_median": {
+        "mean": 0.24063938625367115,
+        "median": 0.25044551491737344,
+        "n": 237
+      }
+    },
+    "gradcam": {
+      "band_ratio": {
+        "mean": 5.55327416322493,
+        "median": 0.5324247374428117,
+        "n": 237
+      },
+      "salt_ratio": {
+        "mean": 15.163336221612019,
+        "median": 2.6691965331235745,
+        "n": 237
+      },
+      "auc_morf": {
+        "mean": 0.8076434230086106,
+        "median": 0.8811392247676849,
+        "n": 237
+      },
+      "auc_lerf": {
+        "mean": 0.7211082900398831,
+        "median": 0.7599291265010835,
+        "n": 237
+      },
+      "gap": {
+        "mean": -0.08653513296872753,
+        "median": -0.0877817213535309,
+        "n": 237
+      },
+      "auc_morf_median": {
+        "mean": 0.7365764475098462,
+        "median": 0.81774200797081,
+        "n": 237
+      },
+      "auc_lerf_median": {
+        "mean": 0.6947227207862257,
+        "median": 0.7117405235767365,
+        "n": 237
+      },
+      "gap_median": {
+        "mean": -0.04185372672362039,
+        "median": -0.048559981584548884,
+        "n": 237
+      }
+    },
+    "hirescam": {
+      "band_ratio": {
+        "mean": 5.601040857727874,
+        "median": 0.5578504612041476,
+        "n": 237
+      },
+      "salt_ratio": {
+        "mean": 14.90780146186019,
+        "median": 2.681349248209287,
+        "n": 237
+      },
+      "auc_morf": {
+        "mean": 0.80636509085302,
+        "median": 0.8881421983242035,
+        "n": 237
+      },
+      "auc_lerf": {
+        "mean": 0.7213556637952128,
+        "median": 0.761497974395752,
+        "n": 237
+      },
+      "gap": {
+        "mean": -0.08500942705780708,
+        "median": -0.08752852082252494,
+        "n": 237
+      },
+      "auc_morf_median": {
+        "mean": 0.7367793859481685,
+        "median": 0.8184687376022339,
+        "n": 237
+      },
+      "auc_lerf_median": {
+        "mean": 0.6964760720491102,
+        "median": 0.7181317701935769,
+        "n": 237
+      },
+      "gap_median": {
+        "mean": -0.04030331389905828,
+        "median": -0.04505264759063721,
+        "n": 237
+      }
+    }
+  },
+  "sanity_spearman_vs_trained": {
+    "decoder_heads": {
+      "occlusion": {
+        "mean": 0.1555280075125046,
+        "median": 0.1399431489575495,
+        "n": 40
+      },
+      "rise": {
+        "mean": 0.29659699248757565,
+        "median": 0.3155413251129253,
+        "n": 40
+      },
+      "gradcam": {
+        "mean": 0.002315785668389201,
+        "median": 0.01111561888634116,
+        "n": 40
+      },
+      "hirescam": {
+        "mean": 0.004830230307285459,
+        "median": 0.011933638319263713,
+        "n": 40
+      }
+    },
+    "all": {
+      "occlusion": {
+        "mean": 0.10296394543179203,
+        "median": 0.08786269020436713,
+        "n": 40
+      },
+      "rise": {
+        "mean": 0.0036732388710201376,
+        "median": 0.057346075609892744,
+        "n": 40
+      },
+      "gradcam": {
+        "mean": -0.03407721243047018,
+        "median": -0.024420817013419076,
+        "n": 40
+      },
+      "hirescam": {
+        "mean": -0.0456856807172559,
+        "median": -0.030646990531466856,
+        "n": 40
+      }
+    }
+  },
+  "definitions": "Perturbation-based attribution with a coherent baseline, plus sanity checks (framework item F6).\n\ne11 found Grad-CAM and HiResCAM unfaithful under deletion. Two causes are separated here:\nthe attribution method, and the deletion baseline (scattered single-pixel replacement by\nthe median acts like impulse noise, to which the model is fragile).\nMethods, single model (first member), same target as e11: mean salt probability over the\nclean prediction's salt pixels.\n  occlusion   a 16 x 16 window, stride 8 (225 positions), replaced by the baseline image;\n              relevance of a pixel = mean drop of the target over the windows covering it\n  rise        RISE (Petsiuk et al., BMVC 2018): N random masks (8 x 8 cell grid, keep\n              probability 0.5, bilinear upsampling with a random sub-cell shift); pixels\n              outside the mask take the baseline image; relevance = mean of the masks weighted by the\n              target minus its mean over the N masks\n  gradcam, hirescam   at the last decoder stage, as in e11 (reference)\nBaseline image: the input blurred with a Gaussian of sigma 5 px (removes the local\nreflectors but keeps the amplitude level), so occlusion, RISE and deletion all replace\ncontent by a spatially coherent version of the same image instead of a constant.\nMetrics on the e11 image set (salt and background in the ground truth, salt predicted):\nboundary-band and salt enrichment (mass share / area share; mean and median), deletion\nAUC with most-relevant-first (MoRF) and least-relevant-first (LeRF) order up to 50% of the\npixels, faithfulness gap = LeRF - MoRF, all with the blurred baseline; the median baseline\nof e11 is also reported for the gradient methods for comparison.\nSanity check (Adebayo et al., NeurIPS 2018), on the first N_SANITY images: the maps are\nrecomputed after re-initialising (a) the decoder and heads and (b) the whole network\nincluding the encoder; Spearman rank correlation of each map with the trained model's map\n(a method that explains the model must change: low correlation).\nRuns on the GPU if one is free, otherwise CPU.\n",
+  "provenance": {
+    "script": "eval\\e18_faithful_attribution.py",
+    "timestamp_utc": "2026-10-31T17:48:02+00:00",
+    "git": {
+      "commit": "677c38c170db6723f5e76eb3850b84a5280938e8",
+      "dirty": true
+    },
+    "seed": 0,
+    "python": "3.13.0",
+    "torch": "2.6.0+cu124",
+    "cuda": "12.4",
+    "gpu": "NVIDIA GeForce RTX 4050 Laptop GPU",
+    "occlusion": [
+      16,
+      8
+    ],
+    "rise": [
+      500,
+      8,
+      0.5
+    ],
+    "blur_sigma": 5.0,
+    "n_sanity": 40
+  }
+}

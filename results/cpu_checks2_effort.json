@@ -1,0 +1,70 @@
+{
+  "assumptions": "minutes to check a referred tile in {0.5, 1, 2}; minutes to check a flagged accepted tile in {0.1, 0.25, 0.5}",
+  "per_1000_tiles": {
+    "ref0.5_flag0.1": 110.2,
+    "ref0.5_flag0.25": 200.6,
+    "ref0.5_flag0.5": 351.2,
+    "ref1_flag0.1": 160.2,
+    "ref1_flag0.25": 250.6,
+    "ref1_flag0.5": 401.2,
+    "ref2_flag0.1": 260.2,
+    "ref2_flag0.25": 350.6,
+    "ref2_flag0.5": 501.2
+  },
+  "flagged_accepted_per_1000": 602.4999999999999,
+  "range_minutes_per_1000": [
+    110.2,
+    501.2
+  ],
+  "break_even": {
+    "labels_saved_per_survey": "K * u * (1 - a0)",
+    "note": "u = share of unshifted surveys, a0 = survey false-alarm rate (0 independent, 0.25 neighbouring); monitor never costs labels relative to always-adapt, so it pays whenever u * (1 - a0) > 0 and its own cost (running the test) is negligible",
+    "curve": {
+      "u=0.0": {
+        "a0=0": 0.0,
+        "a0=0.25": 0.0
+      },
+      "u=0.1": {
+        "a0=0": 10.0,
+        "a0=0.25": 7.5
+      },
+      "u=0.2": {
+        "a0=0": 20.0,
+        "a0=0.25": 15.0
+      },
+      "u=0.3": {
+        "a0=0": 30.0,
+        "a0=0.25": 22.5
+      },
+      "u=0.4": {
+        "a0=0": 40.0,
+        "a0=0.25": 30.0
+      },
+      "u=0.5": {
+        "a0=0": 50.0,
+        "a0=0.25": 37.5
+      },
+      "u=0.6": {
+        "a0=0": 60.0,
+        "a0=0.25": 45.0
+      },
+      "u=0.7": {
+        "a0=0": 70.0,
+        "a0=0.25": 52.5
+      },
+      "u=0.8": {
+        "a0=0": 80.0,
+        "a0=0.25": 60.0
+      },
+      "u=0.9": {
+        "a0=0": 90.0,
+        "a0=0.25": 67.5
+      },
+      "u=1.0": {
+        "a0=0": 100.0,
+        "a0=0.25": 75.0
+      }
+    }
+  },
+  "definitions": "Further CPU analyses (monitor partitions, F3 after adaptation, boundary misses, AUROC intervals, near-duplicates, interpreter effort). Cached outputs only.\n\nParts (python e54_cpu_checks2.py <part>; each writes results/cpu_checks2_<part>.json):\n  partitions clean-protocol monitor over 100 random partitions of the 700 clean calibration + test tiles\n         into a 300-tile reference and a 400-tile pool (statistics from e48's cache, unshifted):\n         per partition the false-alarm rate on 500 batches of 50 and the two-in-a-row alarm rate on\n         200 surveys of 20 batches; spread over partitions (2.5 / 50 / 97.5 percentiles)\n  f3     from the e34 re-run per-tile outputs (K = 100, three draws):\n           model vs image-blind depth prior (e38 construction) at each one's RCPS alpha 0.10\n               threshold on held-out tiles: precision and predicted-over-true area, difference with a\n               95% percentile interval from 2000 bootstrap resamples of held-out sections\n           held-out sections with at least one tile carrying predicted salt at the renewed threshold\n               (sections an interpreter opens) vs all held-out sections (no model), and the share of\n               salt-bearing sections among them\n           monitor after adaptation (four statistics, KS, Bonferroni, 0.01, as e34) with the\n               calibration half as reference vs all labelled tiles (fine-tune + calibration) as\n               reference: false alarms on 500 random held-out batches (n = 10, 25) and alarm rate on\n               500 batches of TGS test tiles (n = 25, 50)\n  boundary missed salt at the certified threshold split into boundary band (salt pixels within 5 px of\n         the true boundary) and interior, original (0.215) and clean (0.107) protocols\n  auroc_ci error-detection AUROC with a 95% percentile interval over 1000 image-bootstrap resamples, same\n         seeded pixel subsample as e05 (analysis model v2_mtl_long), for every row of Table 3\n  duplicates nearest-neighbour similarity of each TGS test image to the training images (Pearson correlation\n         of the 101 x 101 grey images): share of test images with r >= 0.95 / 0.99 to some training image\n  effort interpreter effort model and monitor break-even (pure arithmetic from stated counts)\n"
+}

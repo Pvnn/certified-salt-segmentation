@@ -1,0 +1,728 @@
+{
+  "set": "v2_mtl_long",
+  "members": [
+    "mtl_long_seed0",
+    "mtl_long_seed1",
+    "mtl_long_seed2"
+  ],
+  "alphas": [
+    0.01,
+    0.02,
+    0.05,
+    0.1,
+    0.15,
+    0.2
+  ],
+  "delta": 0.1,
+  "n_cal_salt_images": 216,
+  "n_test_salt_images": 265,
+  "regimes": {
+    "deterministic": {
+      "default_threshold_0.5": {
+        "test_missed_salt": 0.20171129795842416,
+        "salt_precision": 0.9381552215051387,
+        "predicted_area_over_gt_area": 0.9051981336132836,
+        "background_fpr": 0.02067888819843032,
+        "kaggle_map": 0.78625,
+        "empty_images_with_predicted_salt": 0.044444444444444446
+      },
+      "crc": {
+        "0.01": {
+          "lambda_hat": 0.996,
+          "probability_threshold": 0.0040000000000000036,
+          "test_missed_salt": 0.005409329897303262,
+          "test_missed_salt_ci95": [
+            0.0010733264443744121,
+            0.011119041009278118
+          ],
+          "test_share_images_above_alpha": 0.033962264150943396,
+          "salt_precision": 0.502004198335143,
+          "predicted_area_over_gt_area": 1.4868421810773094,
+          "background_fpr": 0.35698084745417963,
+          "kaggle_map": 0.28125,
+          "empty_images_with_predicted_salt": 1.0,
+          "resplit_mean_risk": 0.006381795424567762,
+          "resplit_share_risk_above_alpha": 0.2,
+          "resplit_risk_p95": 0.01692475732882177
+        },
+        "0.02": {
+          "lambda_hat": 0.973,
+          "probability_threshold": 0.027000000000000024,
+          "test_missed_salt": 0.025132735949013482,
+          "test_missed_salt_ci95": [
+            0.010053369829979395,
+            0.041287285061910914
+          ],
+          "test_share_images_above_alpha": 0.06792452830188679,
+          "salt_precision": 0.6326271767574959,
+          "predicted_area_over_gt_area": 1.2760520320406374,
+          "background_fpr": 0.2062627359510707,
+          "kaggle_map": 0.35450000000000004,
+          "empty_images_with_predicted_salt": 1.0,
+          "resplit_mean_risk": 0.016883679499681035,
+          "resplit_share_risk_above_alpha": 0.312,
+          "resplit_risk_p95": 0.0335208593787586
+        },
+        "0.05": {
+          "lambda_hat": 0.916,
+          "probability_threshold": 0.08399999999999996,
+          "test_missed_salt": 0.048080362650155715,
+          "test_missed_salt_ci95": [
+            0.028379433439051843,
+            0.07029228798053334
+          ],
+          "test_share_images_above_alpha": 0.0830188679245283,
+          "salt_precision": 0.7130930094351364,
+          "predicted_area_over_gt_area": 1.1631002577863105,
+          "background_fpr": 0.1401810772565023,
+          "kaggle_map": 0.485,
+          "empty_images_with_predicted_salt": 0.725925925925926,
+          "resplit_mean_risk": 0.04694263639525218,
+          "resplit_share_risk_above_alpha": 0.389,
+          "resplit_risk_p95": 0.07847809353396232
+        },
+        "0.1": {
+          "lambda_hat": 0.741,
+          "probability_threshold": 0.259,
+          "test_missed_salt": 0.12087452565262076,
+          "test_missed_salt_ci95": [
+            0.08625167753533387,
+            0.15773082275579012
+          ],
+          "test_share_images_above_alpha": 0.1660377358490566,
+          "salt_precision": 0.8508181413018103,
+          "predicted_area_over_gt_area": 1.0196606716272574,
+          "background_fpr": 0.05835800096885589,
+          "kaggle_map": 0.73275,
+          "empty_images_with_predicted_salt": 0.15555555555555556,
+          "resplit_mean_risk": 0.0983564683917531,
+          "resplit_share_risk_above_alpha": 0.458,
+          "resplit_risk_p95": 0.14079567038697496
+        },
+        "0.15": {
+          "lambda_hat": 0.543,
+          "probability_threshold": 0.45699999999999996,
+          "test_missed_salt": 0.18650143764160557,
+          "test_missed_salt_ci95": [
+            0.1491546205336627,
+            0.22830833628365388
+          ],
+          "test_share_images_above_alpha": 0.23018867924528302,
+          "salt_precision": 0.9320529349147768,
+          "predicted_area_over_gt_area": 0.9192951382446792,
+          "background_fpr": 0.02309168805496991,
+          "kaggle_map": 0.7859999999999999,
+          "empty_images_with_predicted_salt": 0.05185185185185185,
+          "resplit_mean_risk": 0.14766109877960362,
+          "resplit_share_risk_above_alpha": 0.464,
+          "resplit_risk_p95": 0.19562218368413734
+        },
+        "0.2": {
+          "lambda_hat": 0.392,
+          "probability_threshold": 0.608,
+          "test_missed_salt": 0.24495719682476894,
+          "test_missed_salt_ci95": [
+            0.20247656383416182,
+            0.2915242141199139
+          ],
+          "test_share_images_above_alpha": 0.27547169811320754,
+          "salt_precision": 0.9593684006688631,
+          "predicted_area_over_gt_area": 0.8638105817996181,
+          "background_fpr": 0.01289068159053427,
+          "kaggle_map": 0.78,
+          "empty_images_with_predicted_salt": 0.022222222222222223,
+          "resplit_mean_risk": 0.19763273949271956,
+          "resplit_share_risk_above_alpha": 0.48,
+          "resplit_risk_p95": 0.24980162570373354
+        }
+      },
+      "rcps": {
+        "0.01": {
+          "lambda_hat": 1.0,
+          "probability_threshold": 0.0,
+          "test_missed_salt": 0.0,
+          "test_missed_salt_ci95": [
+            0.0,
+            0.0
+          ],
+          "test_share_images_above_alpha": 0.0,
+          "salt_precision": 0.26482330322265624,
+          "predicted_area_over_gt_area": 2.501668062961166,
+          "background_fpr": 1.0,
+          "kaggle_map": 0.1295,
+          "empty_images_with_predicted_salt": 1.0,
+          "resplit_mean_risk": 0.0,
+          "resplit_share_risk_above_alpha": 0.0,
+          "resplit_risk_p95": 0.0
+        },
+        "0.02": {
+          "lambda_hat": 0.997,
+          "probability_threshold": 0.0030000000000000027,
+          "test_missed_salt": 0.0046142116614285794,
+          "test_missed_salt_ci95": [
+            0.0007805379744955235,
+            0.010121192015091547
+          ],
+          "test_share_images_above_alpha": 0.01509433962264151,
+          "salt_precision": 0.4867266845184085,
+          "predicted_area_over_gt_area": 1.5174561780557818,
+          "background_fpr": 0.37957627706123676,
+          "kaggle_map": 0.27,
+          "empty_images_with_predicted_salt": 1.0,
+          "resplit_mean_risk": 0.004309997750062287,
+          "resplit_share_risk_above_alpha": 0.005,
+          "resplit_risk_p95": 0.01291213555407382
+        },
+        "0.05": {
+          "lambda_hat": 0.9570000000000001,
+          "probability_threshold": 0.04299999999999993,
+          "test_missed_salt": 0.0325569598429047,
+          "test_missed_salt_ci95": [
+            0.017472226227351076,
+            0.050698293089087
+          ],
+          "test_share_images_above_alpha": 0.06792452830188679,
+          "salt_precision": 0.6694784621862185,
+          "predicted_area_over_gt_area": 1.2318693944153598,
+          "background_fpr": 0.17449866688916313,
+          "kaggle_map": 0.37125,
+          "empty_images_with_predicted_salt": 1.0,
+          "resplit_mean_risk": 0.023088135449979227,
+          "resplit_share_risk_above_alpha": 0.027,
+          "resplit_risk_p95": 0.04421881695794684
+        },
+        "0.1": {
+          "lambda_hat": 0.872,
+          "probability_threshold": 0.128,
+          "test_missed_salt": 0.0657050311644461,
+          "test_missed_salt_ci95": [
+            0.041565093776460664,
+            0.09141045635321018
+          ],
+          "test_share_images_above_alpha": 0.09811320754716982,
+          "salt_precision": 0.7570672704478525,
+          "predicted_area_over_gt_area": 1.1044126747432796,
+          "background_fpr": 0.10947511173598304,
+          "kaggle_map": 0.623,
+          "empty_images_with_predicted_salt": 0.362962962962963,
+          "resplit_mean_risk": 0.06247748969189271,
+          "resplit_share_risk_above_alpha": 0.041,
+          "resplit_risk_p95": 0.09822213579760339
+        },
+        "0.15": {
+          "lambda_hat": 0.716,
+          "probability_threshold": 0.28400000000000003,
+          "test_missed_salt": 0.13335602598329332,
+          "test_missed_salt_ci95": [
+            0.09941416980533278,
+            0.16885961997541513
+          ],
+          "test_share_images_above_alpha": 0.16226415094339622,
+          "salt_precision": 0.8666799633578068,
+          "predicted_area_over_gt_area": 1.0041416361191233,
+          "background_fpr": 0.0507773470367912,
+          "kaggle_map": 0.74625,
+          "empty_images_with_predicted_salt": 0.1259259259259259,
+          "resplit_mean_risk": 0.10201158367609224,
+          "resplit_share_risk_above_alpha": 0.03,
+          "resplit_risk_p95": 0.1424397797333792
+        },
+        "0.2": {
+          "lambda_hat": 0.536,
+          "probability_threshold": 0.46399999999999997,
+          "test_missed_salt": 0.18842135614903371,
+          "test_missed_salt_ci95": [
+            0.14716682222224808,
+            0.23254633828389473
+          ],
+          "test_share_images_above_alpha": 0.2,
+          "salt_precision": 0.9331079835440348,
+          "predicted_area_over_gt_area": 0.9168088889605922,
+          "background_fpr": 0.0226680730435981,
+          "kaggle_map": 0.7855000000000001,
+          "empty_images_with_predicted_salt": 0.05185185185185185,
+          "resplit_mean_risk": 0.14987155663399865,
+          "resplit_share_risk_above_alpha": 0.052,
+          "resplit_risk_p95": 0.20085283842263862
+        }
+      }
+    },
+    "mc_dropout": {
+      "default_threshold_0.5": {
+        "test_missed_salt": 0.20129886243935952,
+        "salt_precision": 0.9381236942323887,
+        "predicted_area_over_gt_area": 0.9046991551938122,
+        "background_fpr": 0.02067868064575449,
+        "kaggle_map": 0.7907500000000001,
+        "empty_images_with_predicted_salt": 0.02962962962962963
+      },
+      "crc": {
+        "0.01": {
+          "lambda_hat": 0.985,
+          "probability_threshold": 0.015000000000000013,
+          "test_missed_salt": 0.006967067097678691,
+          "test_missed_salt_ci95": [
+            0.0018037001212732901,
+            0.01385800392444624
+          ],
+          "test_share_images_above_alpha": 0.03018867924528302,
+          "salt_precision": 0.477633373863415,
+          "predicted_area_over_gt_area": 1.5995381280588357,
+          "background_fpr": 0.3934947595024879,
+          "kaggle_map": 0.24700000000000003,
+          "empty_images_with_predicted_salt": 1.0,
+          "resplit_mean_risk": 0.0064286577241823295,
+          "resplit_share_risk_above_alpha": 0.199,
+          "resplit_risk_p95": 0.019020210848439266
+        },
+        "0.02": {
+          "lambda_hat": 0.9520000000000001,
+          "probability_threshold": 0.04799999999999993,
+          "test_missed_salt": 0.02689737808048201,
+          "test_missed_salt_ci95": [
+            0.012387825890479777,
+            0.043989161797468285
+          ],
+          "test_share_images_above_alpha": 0.06415094339622641,
+          "salt_precision": 0.6376993713886927,
+          "predicted_area_over_gt_area": 1.2767469142275687,
+          "background_fpr": 0.20160089529922245,
+          "kaggle_map": 0.34924999999999995,
+          "empty_images_with_predicted_salt": 1.0,
+          "resplit_mean_risk": 0.0163420867709089,
+          "resplit_share_risk_above_alpha": 0.307,
+          "resplit_risk_p95": 0.033091418659253434
+        },
+        "0.05": {
+          "lambda_hat": 0.902,
+          "probability_threshold": 0.09799999999999998,
+          "test_missed_salt": 0.04798968372087398,
+          "test_missed_salt_ci95": [
+            0.026765183785570103,
+            0.07145532616333276
+          ],
+          "test_share_images_above_alpha": 0.08679245283018867,
+          "salt_precision": 0.7107918264713682,
+          "predicted_area_over_gt_area": 1.168132679859825,
+          "background_fpr": 0.14170285347569786,
+          "kaggle_map": 0.47,
+          "empty_images_with_predicted_salt": 0.762962962962963,
+          "resplit_mean_risk": 0.04794077662772427,
+          "resplit_share_risk_above_alpha": 0.424,
+          "resplit_risk_p95": 0.0794307921813343
+        },
+        "0.1": {
+          "lambda_hat": 0.731,
+          "probability_threshold": 0.269,
+          "test_missed_salt": 0.12303567421574324,
+          "test_missed_salt_ci95": [
+            0.08591731635018936,
+            0.1612597085279712
+          ],
+          "test_share_images_above_alpha": 0.16981132075471697,
+          "salt_precision": 0.8541286885342303,
+          "predicted_area_over_gt_area": 1.0174653970566034,
+          "background_fpr": 0.05663406844340059,
+          "kaggle_map": 0.72875,
+          "empty_images_with_predicted_salt": 0.16296296296296298,
+          "resplit_mean_risk": 0.09760442910568472,
+          "resplit_share_risk_above_alpha": 0.439,
+          "resplit_risk_p95": 0.14294276305679368
+        },
+        "0.15": {
+          "lambda_hat": 0.538,
+          "probability_threshold": 0.46199999999999997,
+          "test_missed_salt": 0.18771192843084034,
+          "test_missed_salt_ci95": [
+            0.1454406362355301,
+            0.2297730345958875
+          ],
+          "test_share_images_above_alpha": 0.23018867924528302,
+          "salt_precision": 0.9326501878782576,
+          "predicted_area_over_gt_area": 0.9176979463523295,
+          "background_fpr": 0.022845323028758083,
+          "kaggle_map": 0.7859999999999999,
+          "empty_images_with_predicted_salt": 0.05185185185185185,
+          "resplit_mean_risk": 0.14793732607379573,
+          "resplit_share_risk_above_alpha": 0.467,
+          "resplit_risk_p95": 0.19382017794907389
+        },
+        "0.2": {
+          "lambda_hat": 0.391,
+          "probability_threshold": 0.609,
+          "test_missed_salt": 0.2462571428008958,
+          "test_missed_salt_ci95": [
+            0.20192341906077496,
+            0.2907516626650348
+          ],
+          "test_share_images_above_alpha": 0.27547169811320754,
+          "salt_precision": 0.9591734943213245,
+          "predicted_area_over_gt_area": 0.8632390037486762,
+          "background_fpr": 0.012945475496953749,
+          "kaggle_map": 0.77925,
+          "empty_images_with_predicted_salt": 0.022222222222222223,
+          "resplit_mean_risk": 0.19699028810055172,
+          "resplit_share_risk_above_alpha": 0.457,
+          "resplit_risk_p95": 0.2502849752251329
+        }
+      },
+      "rcps": {
+        "0.01": {
+          "lambda_hat": 1.0,
+          "probability_threshold": 0.0,
+          "test_missed_salt": 0.0,
+          "test_missed_salt_ci95": [
+            0.0,
+            0.0
+          ],
+          "test_share_images_above_alpha": 0.0,
+          "salt_precision": 0.26482330322265624,
+          "predicted_area_over_gt_area": 2.501668062961166,
+          "background_fpr": 1.0,
+          "kaggle_map": 0.1295,
+          "empty_images_with_predicted_salt": 1.0,
+          "resplit_mean_risk": 0.0,
+          "resplit_share_risk_above_alpha": 0.0,
+          "resplit_risk_p95": 0.0
+        },
+        "0.02": {
+          "lambda_hat": 0.987,
+          "probability_threshold": 0.013000000000000012,
+          "test_missed_salt": 0.005724090560551391,
+          "test_missed_salt_ci95": [
+            0.0010465169364375921,
+            0.011960406907407595
+          ],
+          "test_share_images_above_alpha": 0.022641509433962263,
+          "salt_precision": 0.4611338353526323,
+          "predicted_area_over_gt_area": 1.6441148779692385,
+          "background_fpr": 0.420591176437624,
+          "kaggle_map": 0.23450000000000004,
+          "empty_images_with_predicted_salt": 1.0,
+          "resplit_mean_risk": 0.004236047335580187,
+          "resplit_share_risk_above_alpha": 0.01,
+          "resplit_risk_p95": 0.012440353533803392
+        },
+        "0.05": {
+          "lambda_hat": 0.9410000000000001,
+          "probability_threshold": 0.05899999999999994,
+          "test_missed_salt": 0.03127276273712648,
+          "test_missed_salt_ci95": [
+            0.01614336613159779,
+            0.04954991564019562
+          ],
+          "test_share_images_above_alpha": 0.06037735849056604,
+          "salt_precision": 0.6596553722903287,
+          "predicted_area_over_gt_area": 1.244967866020261,
+          "background_fpr": 0.18255731463366745,
+          "kaggle_map": 0.3635,
+          "empty_images_with_predicted_salt": 1.0,
+          "resplit_mean_risk": 0.022991816824787306,
+          "resplit_share_risk_above_alpha": 0.024,
+          "resplit_risk_p95": 0.04397684564984192
+        },
+        "0.1": {
+          "lambda_hat": 0.86,
+          "probability_threshold": 0.14,
+          "test_missed_salt": 0.060481562554933435,
+          "test_missed_salt_ci95": [
+            0.0376502930948646,
+            0.08600792637902775
+          ],
+          "test_share_images_above_alpha": 0.08679245283018867,
+          "salt_precision": 0.7539593120217953,
+          "predicted_area_over_gt_area": 1.1187914350872867,
+          "background_fpr": 0.11231401723600441,
+          "kaggle_map": 0.6125,
+          "empty_images_with_predicted_salt": 0.3925925925925926,
+          "resplit_mean_risk": 0.06254199639195117,
+          "resplit_share_risk_above_alpha": 0.049,
+          "resplit_risk_p95": 0.09936447601874425
+        },
+        "0.15": {
+          "lambda_hat": 0.71,
+          "probability_threshold": 0.29000000000000004,
+          "test_missed_salt": 0.13402023987058245,
+          "test_missed_salt_ci95": [
+            0.09723057797203125,
+            0.17542521899955035
+          ],
+          "test_share_images_above_alpha": 0.16226415094339622,
+          "salt_precision": 0.8679126164016006,
+          "predicted_area_over_gt_area": 1.005255406655888,
+          "background_fpr": 0.05019848262389753,
+          "kaggle_map": 0.743,
+          "empty_images_with_predicted_salt": 0.13333333333333333,
+          "resplit_mean_risk": 0.10221128651596027,
+          "resplit_share_risk_above_alpha": 0.043,
+          "resplit_risk_p95": 0.1478512235945001
+        },
+        "0.2": {
+          "lambda_hat": 0.531,
+          "probability_threshold": 0.469,
+          "test_missed_salt": 0.1897123067548564,
+          "test_missed_salt_ci95": [
+            0.14916991558772594,
+            0.23338949721233598
+          ],
+          "test_share_images_above_alpha": 0.2037735849056604,
+          "salt_precision": 0.9337452561888137,
+          "predicted_area_over_gt_area": 0.9152808395744049,
+          "background_fpr": 0.022411330383594705,
+          "kaggle_map": 0.78475,
+          "empty_images_with_predicted_salt": 0.05185185185185185,
+          "resplit_mean_risk": 0.14709467473456805,
+          "resplit_share_risk_above_alpha": 0.038,
+          "resplit_risk_p95": 0.1960488505014483
+        }
+      }
+    },
+    "ensemble": {
+      "default_threshold_0.5": {
+        "test_missed_salt": 0.19861289364651005,
+        "salt_precision": 0.9487745419768597,
+        "predicted_area_over_gt_area": 0.898914232178231,
+        "background_fpr": 0.017009149337056,
+        "kaggle_map": 0.8055000000000001,
+        "empty_images_with_predicted_salt": 0.02962962962962963
+      },
+      "crc": {
+        "0.01": {
+          "lambda_hat": 0.989,
+          "probability_threshold": 0.01100000000000001,
+          "test_missed_salt": 0.009463625136901372,
+          "test_missed_salt_ci95": [
+            0.0023672715506545474,
+            0.01911565004079363
+          ],
+          "test_share_images_above_alpha": 0.026415094339622643,
+          "salt_precision": 0.5559590414591424,
+          "predicted_area_over_gt_area": 1.3951217657152273,
+          "background_fpr": 0.2862790661956051,
+          "kaggle_map": 0.31325000000000003,
+          "empty_images_with_predicted_salt": 1.0,
+          "resplit_mean_risk": 0.006410842469820656,
+          "resplit_share_risk_above_alpha": 0.202,
+          "resplit_risk_p95": 0.017616471528717068
+        },
+        "0.02": {
+          "lambda_hat": 0.975,
+          "probability_threshold": 0.025000000000000022,
+          "test_missed_salt": 0.016005775877564767,
+          "test_missed_salt_ci95": [
+            0.005198094323794172,
+            0.029178624341364447
+          ],
+          "test_share_images_above_alpha": 0.03018867924528302,
+          "salt_precision": 0.6157742743353921,
+          "predicted_area_over_gt_area": 1.3056461770532155,
+          "background_fpr": 0.22334556648804682,
+          "kaggle_map": 0.34825,
+          "empty_images_with_predicted_salt": 1.0,
+          "resplit_mean_risk": 0.017146651386459304,
+          "resplit_share_risk_above_alpha": 0.319,
+          "resplit_risk_p95": 0.036251729356087455
+        },
+        "0.05": {
+          "lambda_hat": 0.875,
+          "probability_threshold": 0.125,
+          "test_missed_salt": 0.03999856128785447,
+          "test_missed_salt_ci95": [
+            0.021568043595862507,
+            0.061517134159826174
+          ],
+          "test_share_images_above_alpha": 0.06792452830188679,
+          "salt_precision": 0.7625942680682908,
+          "predicted_area_over_gt_area": 1.1290320164374785,
+          "background_fpr": 0.10920570836275392,
+          "kaggle_map": 0.635,
+          "empty_images_with_predicted_salt": 0.37037037037037035,
+          "resplit_mean_risk": 0.0465536581270284,
+          "resplit_share_risk_above_alpha": 0.381,
+          "resplit_risk_p95": 0.07756445767115054
+        },
+        "0.1": {
+          "lambda_hat": 0.707,
+          "probability_threshold": 0.29300000000000004,
+          "test_missed_salt": 0.12482555475019368,
+          "test_missed_salt_ci95": [
+            0.09203673249657945,
+            0.16313949707380698
+          ],
+          "test_share_images_above_alpha": 0.16981132075471697,
+          "salt_precision": 0.8909397073571049,
+          "predicted_area_over_gt_area": 0.9797187743799358,
+          "background_fpr": 0.04038103350439825,
+          "kaggle_map": 0.77875,
+          "empty_images_with_predicted_salt": 0.0962962962962963,
+          "resplit_mean_risk": 0.0972380475895684,
+          "resplit_share_risk_above_alpha": 0.434,
+          "resplit_risk_p95": 0.1402372679874542
+        },
+        "0.15": {
+          "lambda_hat": 0.541,
+          "probability_threshold": 0.45899999999999996,
+          "test_missed_salt": 0.18347674388964363,
+          "test_missed_salt_ci95": [
+            0.14168765436299183,
+            0.22534733360085715
+          ],
+          "test_share_images_above_alpha": 0.2188679245283019,
+          "salt_precision": 0.9427017051509331,
+          "predicted_area_over_gt_area": 0.9112296649008439,
+          "background_fpr": 0.019306549905833352,
+          "kaggle_map": 0.80525,
+          "empty_images_with_predicted_salt": 0.037037037037037035,
+          "resplit_mean_risk": 0.1474453444688253,
+          "resplit_share_risk_above_alpha": 0.447,
+          "resplit_risk_p95": 0.19531338261459538
+        },
+        "0.2": {
+          "lambda_hat": 0.4,
+          "probability_threshold": 0.6,
+          "test_missed_salt": 0.24088715885436704,
+          "test_missed_salt_ci95": [
+            0.1972033308612024,
+            0.28526848747653305
+          ],
+          "test_share_images_above_alpha": 0.2641509433962264,
+          "salt_precision": 0.9698173132482288,
+          "predicted_area_over_gt_area": 0.8680121414240821,
+          "background_fpr": 0.00956236688090254,
+          "kaggle_map": 0.79375,
+          "empty_images_with_predicted_salt": 0.014814814814814815,
+          "resplit_mean_risk": 0.19624174356531277,
+          "resplit_share_risk_above_alpha": 0.45,
+          "resplit_risk_p95": 0.24620513236394448
+        }
+      },
+      "rcps": {
+        "0.01": {
+          "lambda_hat": 1.0,
+          "probability_threshold": 0.0,
+          "test_missed_salt": 0.0,
+          "test_missed_salt_ci95": [
+            0.0,
+            0.0
+          ],
+          "test_share_images_above_alpha": 0.0,
+          "salt_precision": 0.26482330322265624,
+          "predicted_area_over_gt_area": 2.501668062961166,
+          "background_fpr": 1.0,
+          "kaggle_map": 0.1295,
+          "empty_images_with_predicted_salt": 1.0,
+          "resplit_mean_risk": 0.0,
+          "resplit_share_risk_above_alpha": 0.0,
+          "resplit_risk_p95": 0.0
+        },
+        "0.02": {
+          "lambda_hat": 0.99,
+          "probability_threshold": 0.010000000000000009,
+          "test_missed_salt": 0.00879870472187241,
+          "test_missed_salt_ci95": [
+            0.001872696842528223,
+            0.017806982590783834
+          ],
+          "test_share_images_above_alpha": 0.022641509433962263,
+          "salt_precision": 0.5492179084280716,
+          "predicted_area_over_gt_area": 1.4065533267340653,
+          "background_fpr": 0.2942640327401893,
+          "kaggle_map": 0.308,
+          "empty_images_with_predicted_salt": 1.0,
+          "resplit_mean_risk": 0.004526528237450826,
+          "resplit_share_risk_above_alpha": 0.014,
+          "resplit_risk_p95": 0.014656896652007638
+        },
+        "0.05": {
+          "lambda_hat": 0.962,
+          "probability_threshold": 0.038000000000000034,
+          "test_missed_salt": 0.01982958618624605,
+          "test_missed_salt_ci95": [
+            0.007544048127549433,
+            0.034325845855340216
+          ],
+          "test_share_images_above_alpha": 0.03018867924528302,
+          "salt_precision": 0.6481539853859527,
+          "predicted_area_over_gt_area": 1.2649932643675248,
+          "background_fpr": 0.19414394276195326,
+          "kaggle_map": 0.365,
+          "empty_images_with_predicted_salt": 1.0,
+          "resplit_mean_risk": 0.024136923941883215,
+          "resplit_share_risk_above_alpha": 0.036,
+          "resplit_risk_p95": 0.04712601737951955
+        },
+        "0.1": {
+          "lambda_hat": 0.839,
+          "probability_threshold": 0.16100000000000003,
+          "test_missed_salt": 0.05612575796448779,
+          "test_missed_salt_ci95": [
+            0.0321821331179916,
+            0.08411480172633023
+          ],
+          "test_share_images_above_alpha": 0.07169811320754717,
+          "salt_precision": 0.797764822125852,
+          "predicted_area_over_gt_area": 1.0836993084597009,
+          "background_fpr": 0.08746892417561115,
+          "kaggle_map": 0.69025,
+          "empty_images_with_predicted_salt": 0.24444444444444444,
+          "resplit_mean_risk": 0.0629059028736203,
+          "resplit_share_risk_above_alpha": 0.043,
+          "resplit_risk_p95": 0.09809066541441036
+        },
+        "0.15": {
+          "lambda_hat": 0.6950000000000001,
+          "probability_threshold": 0.30499999999999994,
+          "test_missed_salt": 0.1301266237292889,
+          "test_missed_salt_ci95": [
+            0.09629528171305525,
+            0.1680166805872096
+          ],
+          "test_share_images_above_alpha": 0.15471698113207547,
+          "salt_precision": 0.8965028168456979,
+          "predicted_area_over_gt_area": 0.9735973578343645,
+          "background_fpr": 0.03801534810527238,
+          "kaggle_map": 0.7865000000000001,
+          "empty_images_with_predicted_salt": 0.08148148148148149,
+          "resplit_mean_risk": 0.10310266491827991,
+          "resplit_share_risk_above_alpha": 0.044,
+          "resplit_risk_p95": 0.1474756551089873
+        },
+        "0.2": {
+          "lambda_hat": 0.531,
+          "probability_threshold": 0.469,
+          "test_missed_salt": 0.18706231712838467,
+          "test_missed_salt_ci95": [
+            0.14636287105645077,
+            0.2290696932683007
+          ],
+          "test_share_images_above_alpha": 0.2037735849056604,
+          "salt_precision": 0.9442111451598246,
+          "predicted_area_over_gt_area": 0.9081234378115014,
+          "background_fpr": 0.01873059123040132,
+          "kaggle_map": 0.805,
+          "empty_images_with_predicted_salt": 0.037037037037037035,
+          "resplit_mean_risk": 0.14921701899693307,
+          "resplit_share_risk_above_alpha": 0.042,
+          "resplit_risk_p95": 0.197470991936553
+        }
+      }
+    }
+  },
+  "definitions": "Conformal risk control of the missed-salt rate (framework item F1). CPU only, from the cache.\n\nConformal risk control (Angelopoulos, Bates, Fisch, Lei, Schuster; ICLR 2024) chooses a\nthreshold on the calibration split so that the expected loss on a new exchangeable image\nis at most alpha. Here:\n  prediction    C_lam(x) = {pixels with P(salt) >= 1 - lam}, lam in [0, 1]\n  loss          L_i(lam) = 1 - |C_lam(x_i) & Y_i| / |Y_i|, the fraction of the image's salt\n                that is missed (false-negative rate); non-increasing in lam, bounded by B = 1\n  population    images whose ground truth contains salt, so the guarantee reads\n                E[missed-salt fraction | image contains salt] <= alpha\n  threshold     lam_hat = inf{lam : n/(n+1) * Rhat_n(lam) + B/(n+1) <= alpha},\n                Rhat_n = mean calibration loss, on a grid of 1001 values of lam\nCalibration = validation split, evaluation = test split. Reported per alpha and regime:\nprobability threshold 1 - lam_hat, test missed-salt fraction (image-bootstrap 95% CI), the\nfraction of test images whose own missed fraction exceeds alpha, and the cost: salt\nprecision, predicted-salt area relative to ground truth, false-positive rate on\nbackground, Kaggle mAP of the thresholded mask, and on images without salt the share\nwith any predicted salt.\nHigh-confidence variant (RCPS; Bates, Angelopoulos, Lei, Malik, Jordan, J. ACM 2021): CRC\ncontrols the expected risk over draws of the calibration set, so about half of the draws\ngive a realised risk above alpha. RCPS instead picks the smallest lam whose Hoeffding-\nBentkus upper confidence bound is below alpha for it and every larger lam, so that\nP(risk > alpha) <= delta (delta = 0.1).\nValidity check: validation and test are pooled and re-split at random R times into a\ncalibration part of the validation size and an evaluation part; the mean realised risk\nmust be <= alpha and the realised risks follow the Beta-type distribution of the theory.\n",
+  "provenance": {
+    "script": "eval\\e14_conformal.py",
+    "timestamp_utc": "2026-10-30T10:11:47+00:00",
+    "git": {
+      "commit": "677c38c170db6723f5e76eb3850b84a5280938e8",
+      "dirty": true
+    },
+    "seed": 0,
+    "python": "3.13.0",
+    "torch": "2.6.0+cu124",
+    "cuda": "12.4",
+    "gpu": "NVIDIA GeForce RTX 4050 Laptop GPU",
+    "n_boot": 1000,
+    "resplits": 1000,
+    "grid": 1001
+  }
+}

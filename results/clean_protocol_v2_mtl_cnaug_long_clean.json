@@ -1,0 +1,746 @@
+{
+  "set": "v2_mtl_cnaug_long_clean",
+  "members": [
+    "mtl_cnaug_long_clean_seed0",
+    "mtl_cnaug_long_clean_seed1",
+    "mtl_cnaug_long_clean_seed2"
+  ],
+  "smoke": false,
+  "split": {
+    "protocol": "clean",
+    "sizes": [
+      3000,
+      300,
+      400,
+      300
+    ],
+    "parts_order": "[train, model_selection, test, calibration]",
+    "coverage_class_counts": {
+      "train": [
+        1172,
+        432,
+        698,
+        698
+      ],
+      "model_selection": [
+        117,
+        43,
+        70,
+        70
+      ],
+      "calibration": [
+        117,
+        43,
+        70,
+        70
+      ],
+      "test": [
+        156,
+        58,
+        93,
+        93
+      ]
+    },
+    "n_calibration_used": 300,
+    "n_test_used": 400
+  },
+  "test_accuracy": {
+    "ensemble": {
+      "kaggle_map": 0.8095,
+      "hd95_px": 12.156679814141903,
+      "ece_pct": 1.2623449065489294,
+      "ece_ci95_pct": [
+        1.3725305157017536,
+        2.767545786998404
+      ],
+      "band_ece_pct": 5.89772325701265,
+      "n_images_hd95": 210
+    },
+    "per_seed": {
+      "mtl_cnaug_long_clean_seed0": {
+        "kaggle_map": 0.7880000000000001,
+        "hd95_px": 12.200031069603265,
+        "ece_pct": 1.5859015167389447,
+        "ece_ci95_pct": [
+          1.1829738580701012,
+          3.105973022047304
+        ],
+        "band_ece_pct": 6.865633273242241,
+        "n_images_hd95": 208
+      },
+      "mtl_cnaug_long_clean_seed1": {
+        "kaggle_map": 0.8142500000000001,
+        "hd95_px": 11.17789355111582,
+        "ece_pct": 1.5936543732608288,
+        "ece_ci95_pct": [
+          1.163238822786524,
+          2.9446976565739305
+        ],
+        "band_ece_pct": 5.066132401680236,
+        "n_images_hd95": 211
+      },
+      "mtl_cnaug_long_clean_seed2": {
+        "kaggle_map": 0.7780000000000001,
+        "hd95_px": 14.68288754132834,
+        "ece_pct": 2.031127096523429,
+        "ece_ci95_pct": [
+          1.624025657587937,
+          3.4008224716912845
+        ],
+        "band_ece_pct": 6.047423764569633,
+        "n_images_hd95": 213
+      }
+    },
+    "per_seed_mean": {
+      "kaggle_map": 0.7934166666666668,
+      "hd95_px": 12.686937387349142,
+      "ece_pct": 1.7368943288410676,
+      "band_ece_pct": 5.99306314649737
+    },
+    "per_seed_sd": {
+      "kaggle_map": 0.01872220161555081,
+      "hd95_px": 1.8025132564150828,
+      "ece_pct": 0.25484253545979935,
+      "band_ece_pct": 0.9009812174990124
+    }
+  },
+  "conformal": {
+    "n_cal_salt_images": 183,
+    "n_test_salt_images": 244,
+    "delta": 0.1,
+    "default_threshold_0.5": {
+      "test_missed_salt": 0.20949017371775655,
+      "salt_precision": 0.9314766277100889,
+      "predicted_area_over_gt_area": 0.9132890928610443,
+      "background_fpr": 0.02084305120756976,
+      "kaggle_map": 0.8095,
+      "empty_images_with_predicted_salt": 0.02564102564102564
+    },
+    "rcps": {
+      "0.05": {
+        "probability_threshold": 0.05599999999999994,
+        "test_missed_salt": 0.015534179434492928,
+        "test_missed_salt_ci95": [
+          0.0032171150506489265,
+          0.03129262230861061
+        ],
+        "salt_precision": 0.6169968191671492,
+        "kaggle_map": 0.32425,
+        "empty_tile_false_salt_rate": 1.0,
+        "predicted_area_over_gt_area": 1.2915369692555922
+      },
+      "0.1": {
+        "probability_threshold": 0.10699999999999998,
+        "test_missed_salt": 0.03246716396140222,
+        "test_missed_salt_ci95": [
+          0.014477350420775312,
+          0.05378905669348383
+        ],
+        "salt_precision": 0.7212294418980857,
+        "kaggle_map": 0.57075,
+        "empty_tile_false_salt_rate": 0.4551282051282051,
+        "predicted_area_over_gt_area": 1.1755030417940622
+      },
+      "0.2": {
+        "probability_threshold": 0.28300000000000003,
+        "test_missed_salt": 0.11581425936526042,
+        "test_missed_salt_ci95": [
+          0.08085017021662358,
+          0.1530767637753411
+        ],
+        "salt_precision": 0.8565552758932019,
+        "kaggle_map": 0.7815000000000001,
+        "empty_tile_false_salt_rate": 0.07051282051282051,
+        "predicted_area_over_gt_area": 1.0143419491339205
+      }
+    },
+    "crc": {
+      "0.05": {
+        "probability_threshold": 0.09399999999999997,
+        "test_missed_salt": 0.027746349097920696,
+        "test_missed_salt_ci95": [
+          0.010607634477794689,
+          0.04792453130592583
+        ],
+        "salt_precision": 0.6986017556075896,
+        "kaggle_map": 0.48650000000000004,
+        "empty_tile_false_salt_rate": 0.6538461538461539,
+        "predicted_area_over_gt_area": 1.2003622528738518
+      },
+      "0.1": {
+        "probability_threshold": 0.17699999999999994,
+        "test_missed_salt": 0.07231235544201525,
+        "test_missed_salt_ci95": [
+          0.04564305874677505,
+          0.10310049306409484
+        ],
+        "salt_precision": 0.7935031381184398,
+        "kaggle_map": 0.7265,
+        "empty_tile_false_salt_rate": 0.1282051282051282,
+        "predicted_area_over_gt_area": 1.0845938938103101
+      },
+      "0.2": {
+        "probability_threshold": 0.41100000000000003,
+        "test_missed_salt": 0.17833437091034118,
+        "test_missed_salt_ci95": [
+          0.13619355636550742,
+          0.22292288549782935
+        ],
+        "salt_precision": 0.9074722717970646,
+        "kaggle_map": 0.8030000000000002,
+        "empty_tile_false_salt_rate": 0.04487179487179487,
+        "predicted_area_over_gt_area": 0.9443681292809563
+      }
+    }
+  },
+  "monitor": {
+    "reference": "calibration part",
+    "n": 50,
+    "batches_ks": 500,
+    "batches_mmd": 200,
+    "permutations": 200,
+    "level": 0.01,
+    "threshold_rcps_alpha_0.10": 0.10699999999999998,
+    "alpha": 0.1,
+    "held_out_family": [
+      {
+        "amplitude": 0.05,
+        "wavelength_px": 2
+      },
+      {
+        "amplitude": 0.1,
+        "wavelength_px": 2
+      },
+      {
+        "amplitude": 0.2,
+        "wavelength_px": 2
+      },
+      {
+        "amplitude": 0.05,
+        "wavelength_px": 3
+      },
+      {
+        "amplitude": 0.1,
+        "wavelength_px": 3
+      },
+      {
+        "amplitude": 0.2,
+        "wavelength_px": 3
+      },
+      {
+        "amplitude": 0.05,
+        "wavelength_px": 40
+      },
+      {
+        "amplitude": 0.1,
+        "wavelength_px": 40
+      },
+      {
+        "amplitude": 0.2,
+        "wavelength_px": 40
+      },
+      {
+        "amplitude": 0.05,
+        "wavelength_px": 60
+      },
+      {
+        "amplitude": 0.1,
+        "wavelength_px": 60
+      },
+      {
+        "amplitude": 0.2,
+        "wavelength_px": 60
+      },
+      {
+        "amplitude": 0.3,
+        "wavelength_px": 10
+      }
+    ],
+    "conditions": [
+      {
+        "label": "clean test",
+        "group": "clean",
+        "missed_salt": 0.03245868487433109,
+        "missed_ci95": [
+          0.013985560954020492,
+          0.05366666132845297
+        ],
+        "verdict": "within",
+        "ks_alarm_rate": 0.002,
+        "mmd7_alarm_rate": 0.0
+      },
+      {
+        "label": "legacy_band",
+        "group": "e07 perturbation",
+        "missed_salt": 0.043116087216348055,
+        "missed_ci95": [
+          0.025141855225391654,
+          0.06452712160637948
+        ],
+        "verdict": "within",
+        "ks_alarm_rate": 1.0,
+        "mmd7_alarm_rate": 1.0
+      },
+      {
+        "label": "dead_traces",
+        "group": "e07 perturbation",
+        "missed_salt": 0.03970494433560492,
+        "missed_ci95": [
+          0.018966863504938227,
+          0.06436177137323947
+        ],
+        "verdict": "within",
+        "ks_alarm_rate": 1.0,
+        "mmd7_alarm_rate": 1.0
+      },
+      {
+        "label": "shadow_zone",
+        "group": "e07 perturbation",
+        "missed_salt": 0.04607293429202577,
+        "missed_ci95": [
+          0.027353472107363917,
+          0.06841922220888107
+        ],
+        "verdict": "within",
+        "ks_alarm_rate": 1.0,
+        "mmd7_alarm_rate": 1.0
+      },
+      {
+        "label": "footprint",
+        "group": "e07 perturbation",
+        "missed_salt": 0.05788472391807982,
+        "missed_ci95": [
+          0.032807551220924366,
+          0.08769849713240915
+        ],
+        "verdict": "within",
+        "ks_alarm_rate": 1.0,
+        "mmd7_alarm_rate": 1.0
+      },
+      {
+        "label": "coherent_noise",
+        "group": "e07 perturbation",
+        "missed_salt": 0.042304561312730526,
+        "missed_ci95": [
+          0.023544498072378673,
+          0.06449122134933291
+        ],
+        "verdict": "within",
+        "ks_alarm_rate": 1.0,
+        "mmd7_alarm_rate": 1.0
+      },
+      {
+        "label": "random_noise",
+        "group": "e07 perturbation",
+        "missed_salt": 0.311737527306875,
+        "missed_ci95": [
+          0.25808028328134064,
+          0.36526026845112625
+        ],
+        "verdict": "harmful",
+        "ks_alarm_rate": 1.0,
+        "mmd7_alarm_rate": 1.0
+      },
+      {
+        "label": "coherent A=0.025 L=5",
+        "group": "e10 coherent sweep",
+        "missed_salt": 0.08135885814437872,
+        "missed_ci95": [
+          0.051849550840596836,
+          0.11474674947479159
+        ],
+        "verdict": "borderline",
+        "ks_alarm_rate": 0.86,
+        "mmd7_alarm_rate": 0.68
+      },
+      {
+        "label": "coherent A=0.05 L=5",
+        "group": "e10 coherent sweep",
+        "missed_salt": 0.04387567193761311,
+        "missed_ci95": [
+          0.022843246847003864,
+          0.06823567745585082
+        ],
+        "verdict": "within",
+        "ks_alarm_rate": 1.0,
+        "mmd7_alarm_rate": 1.0
+      },
+      {
+        "label": "coherent A=0.1 L=5",
+        "group": "e10 coherent sweep",
+        "missed_salt": 0.03484143955680421,
+        "missed_ci95": [
+          0.017543214436926177,
+          0.05628573323048927
+        ],
+        "verdict": "within",
+        "ks_alarm_rate": 1.0,
+        "mmd7_alarm_rate": 1.0
+      },
+      {
+        "label": "coherent A=0.15 L=5",
+        "group": "e10 coherent sweep",
+        "missed_salt": 0.024033615680850676,
+        "missed_ci95": [
+          0.009749038889043852,
+          0.041542731400330095
+        ],
+        "verdict": "within",
+        "ks_alarm_rate": 1.0,
+        "mmd7_alarm_rate": 1.0
+      },
+      {
+        "label": "coherent A=0.2 L=5",
+        "group": "e10 coherent sweep",
+        "missed_salt": 0.0267874059632317,
+        "missed_ci95": [
+          0.013133734226740364,
+          0.04410446882702897
+        ],
+        "verdict": "within",
+        "ks_alarm_rate": 1.0,
+        "mmd7_alarm_rate": 1.0
+      },
+      {
+        "label": "coherent A=0.3 L=5",
+        "group": "e10 coherent sweep",
+        "missed_salt": 0.0785480900941076,
+        "missed_ci95": [
+          0.052482734447984215,
+          0.10588754538070286
+        ],
+        "verdict": "borderline",
+        "ks_alarm_rate": 1.0,
+        "mmd7_alarm_rate": 1.0
+      },
+      {
+        "label": "coherent A=0.025 L=10",
+        "group": "e10 coherent sweep",
+        "missed_salt": 0.07489466929718519,
+        "missed_ci95": [
+          0.04775650795150906,
+          0.10812669125624973
+        ],
+        "verdict": "borderline",
+        "ks_alarm_rate": 0.36,
+        "mmd7_alarm_rate": 0.235
+      },
+      {
+        "label": "coherent A=0.05 L=10",
+        "group": "e10 coherent sweep",
+        "missed_salt": 0.0615356607566694,
+        "missed_ci95": [
+          0.03591314209849868,
+          0.08906614312254162
+        ],
+        "verdict": "within",
+        "ks_alarm_rate": 0.932,
+        "mmd7_alarm_rate": 0.865
+      },
+      {
+        "label": "coherent A=0.1 L=10",
+        "group": "e10 coherent sweep",
+        "missed_salt": 0.058449585529352546,
+        "missed_ci95": [
+          0.03318344332689917,
+          0.08647072297213867
+        ],
+        "verdict": "within",
+        "ks_alarm_rate": 1.0,
+        "mmd7_alarm_rate": 1.0
+      },
+      {
+        "label": "coherent A=0.15 L=10",
+        "group": "e10 coherent sweep",
+        "missed_salt": 0.039858774140861336,
+        "missed_ci95": [
+          0.02083325008217061,
+          0.06216605245121357
+        ],
+        "verdict": "within",
+        "ks_alarm_rate": 1.0,
+        "mmd7_alarm_rate": 1.0
+      },
+      {
+        "label": "coherent A=0.2 L=10",
+        "group": "e10 coherent sweep",
+        "missed_salt": 0.031692730846129745,
+        "missed_ci95": [
+          0.01551977471368854,
+          0.05005451101229906
+        ],
+        "verdict": "within",
+        "ks_alarm_rate": 1.0,
+        "mmd7_alarm_rate": 1.0
+      },
+      {
+        "label": "coherent A=0.3 L=10",
+        "group": "e10 coherent sweep",
+        "missed_salt": 0.021705056268058184,
+        "missed_ci95": [
+          0.008907185675357391,
+          0.03797115191766165
+        ],
+        "verdict": "within",
+        "ks_alarm_rate": 1.0,
+        "mmd7_alarm_rate": 1.0
+      },
+      {
+        "label": "coherent A=0.025 L=20",
+        "group": "e10 coherent sweep",
+        "missed_salt": 0.03378014835443194,
+        "missed_ci95": [
+          0.014311247735571436,
+          0.05489170793289015
+        ],
+        "verdict": "within",
+        "ks_alarm_rate": 0.002,
+        "mmd7_alarm_rate": 0.005
+      },
+      {
+        "label": "coherent A=0.05 L=20",
+        "group": "e10 coherent sweep",
+        "missed_salt": 0.03653073062995624,
+        "missed_ci95": [
+          0.01767496788520233,
+          0.05899713343639451
+        ],
+        "verdict": "within",
+        "ks_alarm_rate": 0.028,
+        "mmd7_alarm_rate": 0.0
+      },
+      {
+        "label": "coherent A=0.1 L=20",
+        "group": "e10 coherent sweep",
+        "missed_salt": 0.037209130246250124,
+        "missed_ci95": [
+          0.01726350867653427,
+          0.059513178434631046
+        ],
+        "verdict": "within",
+        "ks_alarm_rate": 0.93,
+        "mmd7_alarm_rate": 0.05
+      },
+      {
+        "label": "coherent A=0.15 L=20",
+        "group": "e10 coherent sweep",
+        "missed_salt": 0.04428603131061958,
+        "missed_ci95": [
+          0.02349887534057555,
+          0.06863236538725964
+        ],
+        "verdict": "within",
+        "ks_alarm_rate": 1.0,
+        "mmd7_alarm_rate": 0.28
+      },
+      {
+        "label": "coherent A=0.2 L=20",
+        "group": "e10 coherent sweep",
+        "missed_salt": 0.044369262204368085,
+        "missed_ci95": [
+          0.023021588190151217,
+          0.06736857684392485
+        ],
+        "verdict": "within",
+        "ks_alarm_rate": 1.0,
+        "mmd7_alarm_rate": 0.945
+      },
+      {
+        "label": "coherent A=0.3 L=20",
+        "group": "e10 coherent sweep",
+        "missed_salt": 0.07158814117831337,
+        "missed_ci95": [
+          0.04593612615084768,
+          0.10080611108903906
+        ],
+        "verdict": "borderline",
+        "ks_alarm_rate": 1.0,
+        "mmd7_alarm_rate": 1.0
+      },
+      {
+        "label": "held-out A=0.05 L=2",
+        "group": "held-out (outside augmentation range)",
+        "missed_salt": 0.03665204437677885,
+        "missed_ci95": [
+          0.01715212025727286,
+          0.05794013551294827
+        ],
+        "verdict": "within",
+        "ks_alarm_rate": 0.096,
+        "mmd7_alarm_rate": 0.015
+      },
+      {
+        "label": "held-out A=0.1 L=2",
+        "group": "held-out (outside augmentation range)",
+        "missed_salt": 0.03604836794883913,
+        "missed_ci95": [
+          0.017199804391659735,
+          0.058101946983589975
+        ],
+        "verdict": "within",
+        "ks_alarm_rate": 1.0,
+        "mmd7_alarm_rate": 0.325
+      },
+      {
+        "label": "held-out A=0.2 L=2",
+        "group": "held-out (outside augmentation range)",
+        "missed_salt": 0.04852745134118395,
+        "missed_ci95": [
+          0.026026743076022655,
+          0.07641225450007429
+        ],
+        "verdict": "within",
+        "ks_alarm_rate": 1.0,
+        "mmd7_alarm_rate": 1.0
+      },
+      {
+        "label": "held-out A=0.05 L=3",
+        "group": "held-out (outside augmentation range)",
+        "missed_salt": 0.03586563382550386,
+        "missed_ci95": [
+          0.015733739097195422,
+          0.05883341632827813
+        ],
+        "verdict": "within",
+        "ks_alarm_rate": 0.118,
+        "mmd7_alarm_rate": 0.005
+      },
+      {
+        "label": "held-out A=0.1 L=3",
+        "group": "held-out (outside augmentation range)",
+        "missed_salt": 0.034749761315280535,
+        "missed_ci95": [
+          0.0154227724251012,
+          0.056295439248950335
+        ],
+        "verdict": "within",
+        "ks_alarm_rate": 1.0,
+        "mmd7_alarm_rate": 0.7
+      },
+      {
+        "label": "held-out A=0.2 L=3",
+        "group": "held-out (outside augmentation range)",
+        "missed_salt": 0.047350662021488674,
+        "missed_ci95": [
+          0.024669851491853603,
+          0.07335012010976237
+        ],
+        "verdict": "within",
+        "ks_alarm_rate": 1.0,
+        "mmd7_alarm_rate": 1.0
+      },
+      {
+        "label": "held-out A=0.05 L=40",
+        "group": "held-out (outside augmentation range)",
+        "missed_salt": 0.04155851472242042,
+        "missed_ci95": [
+          0.021098240836189497,
+          0.06705627314348257
+        ],
+        "verdict": "within",
+        "ks_alarm_rate": 0.024,
+        "mmd7_alarm_rate": 0.015
+      },
+      {
+        "label": "held-out A=0.1 L=40",
+        "group": "held-out (outside augmentation range)",
+        "missed_salt": 0.06124962268829367,
+        "missed_ci95": [
+          0.03580048042967615,
+          0.08900852530434147
+        ],
+        "verdict": "within",
+        "ks_alarm_rate": 0.508,
+        "mmd7_alarm_rate": 0.15
+      },
+      {
+        "label": "held-out A=0.2 L=40",
+        "group": "held-out (outside augmentation range)",
+        "missed_salt": 0.07649558599158489,
+        "missed_ci95": [
+          0.04788669141218728,
+          0.10793169430687946
+        ],
+        "verdict": "borderline",
+        "ks_alarm_rate": 1.0,
+        "mmd7_alarm_rate": 0.825
+      },
+      {
+        "label": "held-out A=0.05 L=60",
+        "group": "held-out (outside augmentation range)",
+        "missed_salt": 0.04260499624901257,
+        "missed_ci95": [
+          0.021911341756154713,
+          0.06671154598983968
+        ],
+        "verdict": "within",
+        "ks_alarm_rate": 0.02,
+        "mmd7_alarm_rate": 0.03
+      },
+      {
+        "label": "held-out A=0.1 L=60",
+        "group": "held-out (outside augmentation range)",
+        "missed_salt": 0.056830239663227554,
+        "missed_ci95": [
+          0.03232869478253039,
+          0.08379600922902593
+        ],
+        "verdict": "within",
+        "ks_alarm_rate": 0.764,
+        "mmd7_alarm_rate": 0.225
+      },
+      {
+        "label": "held-out A=0.2 L=60",
+        "group": "held-out (outside augmentation range)",
+        "missed_salt": 0.11595021897008759,
+        "missed_ci95": [
+          0.07996190664640744,
+          0.15551545764846175
+        ],
+        "verdict": "borderline",
+        "ks_alarm_rate": 1.0,
+        "mmd7_alarm_rate": 0.985
+      },
+      {
+        "label": "held-out A=0.3 L=10",
+        "group": "held-out (outside augmentation range)",
+        "missed_salt": 0.0072378368368105515,
+        "missed_ci95": [
+          0.0005213870699444852,
+          0.016376388938306112
+        ],
+        "verdict": "within",
+        "ks_alarm_rate": 1.0,
+        "mmd7_alarm_rate": 1.0
+      }
+    ]
+  },
+  "definitions": "Clean evaluation protocol (separate model-selection, calibration and test parts). GPU cache + feature pass, then CPU.\n\nDesign fixed before any result of this script was seen.\n  split       SALT_SPLIT=clean (src/datasets/salt_data_module.py CLEAN_SPLIT): four disjoint parts\n              of the 4000 labelled TGS images, stratified by salt coverage (0, (0,0.1], (0.1,0.5],\n              >0.5), own seed: train 3000, model selection 300 (early stopping / checkpoint only),\n              calibration 300 (thresholds and monitor reference only), test 400 (touched once, here).\n  models      set v2_mtl_cnaug_long_clean: scripts/train.py --variant mtl_cnaug --recipe long\n              --split clean, seeds 0, 1, 2; ensemble = mean of the members' P(salt).\n  accuracy    on test: Kaggle mAP (IoU 0.50-0.95), class-1 ECE (15 bins), boundary-band ECE\n              (5 px), HD95 (images where truth and prediction are non-empty), threshold 0.5;\n              ensemble and per-seed mean (sd).\n  guarantee   RCPS (Hoeffding-Bentkus, delta 0.1) and CRC thresholds on the missed-salt fraction,\n              alpha 0.05 / 0.10 / 0.20, fitted on the calibration part's salt images only\n              (e14 code); on test: missed salt with a 95% image-bootstrap interval (2000\n              resamples of the salt images), salt precision, Kaggle mAP and the share of empty\n              tiles with any predicted salt (empty-tile false-salt rate).\n  monitor     seven per-tile statistics (e27/e35: maha, gda, knn from encoder densities fitted on\n              the clean train part; amplitude; ens_mi; ens_entropy; pred_share). Reference = the\n              calibration part. KS monitor: two-sided KS per statistic, Bonferroni over 7, alarm\n              if min p x 7 < 0.01; MMD monitor: Gaussian-kernel MMD on the seven standardized\n              statistics (e35 MMD class, 200 permutations), alarm if p < 0.01. Batches of n = 50\n              without replacement: 500 (KS) / 200 (MMD) per condition, seed 0. Clean test gives\n              the false-alarm rate; perturbed test gives the power.\n  conditions  clean test; the six e07 perturbations (seeds as in e35); the e10 coherent sweep\n              (dip 20-60 deg, L in {5, 10, 20}, A in {0.025 ... 0.3}, seeds as in e35); and a\n              HELD-OUT family outside the augmentation range of the deployed model (training\n              augmentation: dip 0-180 deg, L 4-30 px, A 0.02-0.2 on 30% of images): coherent\n              noise (e10 generator) with L in {2, 3, 40, 60} px x A in {0.05, 0.1, 0.2}, and\n              A = 0.3 at L = 10 px.\n  verdict     per condition, missed salt at the clean RCPS alpha = 0.10 threshold with its 95%\n              bootstrap interval: 'harmful' if the lower bound > alpha, 'borderline' if the\n              interval contains alpha, 'within' if the upper bound <= alpha.\nOutputs: results/clean_protocol_<set>.json and results/clean_protocol_summary.md.\n",
+  "provenance": {
+    "script": "eval\\e39_clean_protocol.py",
+    "timestamp_utc": "2026-11-12T19:27:56+00:00",
+    "git": {
+      "commit": "677c38c170db6723f5e76eb3850b84a5280938e8",
+      "dirty": true
+    },
+    "seed": 0,
+    "python": "3.13.0",
+    "torch": "2.6.0+cu124",
+    "cuda": "12.4",
+    "gpu": "NVIDIA GeForce RTX 4050 Laptop GPU",
+    "checkpoints": {
+      "mtl_cnaug_long_clean_seed0": {
+        "path": "mtl_cnaug_long_clean_seed0-epoch=71-val_mAP=0.8027.ckpt",
+        "sha256": "5e1f32653d60c7c5f39c138109bb0904805af33f7dbf65a5c7395265befb47fb"
+      },
+      "mtl_cnaug_long_clean_seed1": {
+        "path": "mtl_cnaug_long_clean_seed1-epoch=56-val_mAP=0.8123.ckpt",
+        "sha256": "f6f6c023a437e5897ce65e2750eca7d96acd10cbdad4647b8016390f51a82f30"
+      },
+      "mtl_cnaug_long_clean_seed2": {
+        "path": "mtl_cnaug_long_clean_seed2-epoch=39-val_mAP=0.7860.ckpt",
+        "sha256": "05ef296b9fccf70bb7da26cf7e1bf28d0999e6ec1c4891b0dfffe8ff533d59fd"
+      }
+    }
+  }
+}

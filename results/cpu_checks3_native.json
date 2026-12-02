@@ -1,0 +1,133 @@
+{
+  "original": {
+    "128": {
+      "rcps": {
+        "threshold": 0.21499999999999997,
+        "missed_salt": [
+          0.07689623517460108,
+          0.04931533252136576,
+          0.10605721704602265
+        ],
+        "share_above_alpha": 0.1169811320754717,
+        "precision": 0.8212459308422473,
+        "map": 0.7295,
+        "empty_with_predicted_salt": 0.16296296296296298
+      },
+      "crc": {
+        "threshold": 0.31199999999999994,
+        "missed_salt": [
+          0.13315841046758142,
+          0.09754194027476465,
+          0.16799734221901425
+        ],
+        "share_above_alpha": 0.19245283018867926,
+        "precision": 0.8791203223769847,
+        "map": 0.77375,
+        "empty_with_predicted_salt": 0.08148148148148149
+      }
+    },
+    "alignment_pixel_agreement": {
+      "calibration": 0.9944896469845004,
+      "test": 0.9931168512890893
+    },
+    "101": {
+      "rcps": {
+        "threshold": 0.21299999999999997,
+        "missed_salt": [
+          0.07611840298636846,
+          0.04887519464472911,
+          0.10487430184184622
+        ],
+        "share_above_alpha": 0.11320754716981132,
+        "precision": 0.8199723488228154,
+        "map": 0.7255000000000001,
+        "empty_with_predicted_salt": 0.16296296296296298
+      },
+      "crc": {
+        "threshold": 0.30799999999999994,
+        "missed_salt": [
+          0.13186881329827665,
+          0.09740273959072139,
+          0.16851316978083167
+        ],
+        "share_above_alpha": 0.19622641509433963,
+        "precision": 0.8773526023517999,
+        "map": 0.77125,
+        "empty_with_predicted_salt": 0.08148148148148149
+      }
+    }
+  },
+  "clean": {
+    "128": {
+      "rcps": {
+        "threshold": 0.10699999999999998,
+        "missed_salt": [
+          0.03246716396140222,
+          0.013756083338248586,
+          0.053921921547868505
+        ],
+        "share_above_alpha": 0.045081967213114756,
+        "precision": 0.7212294418980857,
+        "map": 0.57075,
+        "empty_with_predicted_salt": 0.4551282051282051
+      },
+      "crc": {
+        "threshold": 0.17699999999999994,
+        "missed_salt": [
+          0.07231235544201525,
+          0.04579754630947686,
+          0.10236637101603965
+        ],
+        "share_above_alpha": 0.10245901639344263,
+        "precision": 0.7935031381184398,
+        "map": 0.7265,
+        "empty_with_predicted_salt": 0.1282051282051282
+      }
+    },
+    "alignment_pixel_agreement": {
+      "calibration": 0.9939430774760645,
+      "test": 0.9941946867954122
+    },
+    "101": {
+      "rcps": {
+        "threshold": 0.10799999999999998,
+        "missed_salt": [
+          0.03334694890397081,
+          0.015214657740778233,
+          0.05371437943287438
+        ],
+        "share_above_alpha": 0.045081967213114756,
+        "precision": 0.7232204558551305,
+        "map": 0.5965,
+        "empty_with_predicted_salt": 0.391025641025641
+      },
+      "crc": {
+        "threshold": 0.17899999999999994,
+        "missed_salt": [
+          0.07121168903634399,
+          0.04452229775862158,
+          0.10146132835686197
+        ],
+        "share_above_alpha": 0.09836065573770492,
+        "precision": 0.7951905564350031,
+        "map": 0.727,
+        "empty_with_predicted_salt": 0.1282051282051282
+      }
+    }
+  },
+  "definitions": "Further CPU analyses (test-image overlap, per-image and per-body missed salt, F3 distance, ensemble size, native resolution, trace statistics). Cached outputs only.\n\nParts (python e55_cpu_checks3.py <part>; each writes results/cpu_checks3_<part>.json):\n  overlap  replays the original split (train_test_split on train.csv order, seed 42: test 0.1,\n           then validation 0.1 of the rest) and the clean split (CLEAN_SPLIT seed, coverage-\n           stratified). Counts clean-test images that were in the original test or validation part\n           (both informed design choices). Then, with the clean RCPS threshold refitted on the\n           unchanged calibration part, missed salt, precision and mAP on the clean test part with\n           and without those images, and the fixed MMD monitor's clean false-alarm rate on 1000\n           batches of 50 drawn only from the non-overlapping clean-test tiles.\n  tails    distribution of per-image missed salt over test images with salt, at the original\n           (0.215, original test) and clean (0.107, clean test) RCPS thresholds: mean, median,\n           75/90/95th percentiles, max, share above alpha.\n  bodies   salt bodies = 8-connected components of the true mask (128 x 128 cache). A body is\n           found if at least one of its pixels is predicted at the threshold, and covered if at\n           least half are. Recall overall and by body size (pixels: < 100, 100-999, >= 1000),\n           original (0.215) and clean (0.107) protocols, 95% percentile intervals from 2000\n           resamples of images.\n  f3dist   F3 held-out tiles of the six K = 80 / 100 draws (e34 re-run per-tile outputs).\n           Distance of each held-out tile's inline section to the nearest labelled (fine-tune or\n           calibration) section of the same volume, in inlines. Missed salt of held-out salt tiles\n           at each draw's renewed RCPS threshold (alpha 0.10, delta 0.1), by distance bin.\n           Three draws per K: descriptive only.\n",
+  "runtime_min": 0.23,
+  "provenance": {
+    "script": "eval\\e55_review3_cpu.py",
+    "timestamp_utc": "2026-12-02T08:02:09+00:00",
+    "git": {
+      "commit": "677c38c170db6723f5e76eb3850b84a5280938e8",
+      "dirty": true
+    },
+    "seed": 55,
+    "python": "3.13.0",
+    "torch": "2.6.0+cu124",
+    "cuda": "12.4",
+    "gpu": "NVIDIA GeForce RTX 4050 Laptop GPU"
+  }
+}

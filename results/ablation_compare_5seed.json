@@ -1,0 +1,181 @@
+{
+  "reference": "v2_mtl_long_5seed",
+  "sets": {
+    "v2_ce_lovasz_long_5seed": {
+      "members": [
+        "ce_lovasz_long_seed0",
+        "ce_lovasz_long_seed1",
+        "ce_lovasz_long_seed2",
+        "ce_lovasz_long_seed3",
+        "ce_lovasz_long_seed4"
+      ],
+      "per_seed": {
+        "ce_lovasz_long_seed0": {
+          "kaggle_map": 0.797,
+          "hd95_px": 12.619854568281943,
+          "ece_pct": 2.0502518068010156,
+          "band_ece_pct": 7.745556791089939
+        },
+        "ce_lovasz_long_seed1": {
+          "kaggle_map": 0.7872499999999999,
+          "hd95_px": 13.718393330802927,
+          "ece_pct": 1.5564124922929923,
+          "band_ece_pct": 6.140476934485843
+        },
+        "ce_lovasz_long_seed2": {
+          "kaggle_map": 0.772,
+          "hd95_px": 14.56953490501907,
+          "ece_pct": 2.0693901532162156,
+          "band_ece_pct": 9.444778756062455
+        },
+        "ce_lovasz_long_seed3": {
+          "kaggle_map": 0.805,
+          "hd95_px": 11.720935449498466,
+          "ece_pct": 1.4997997439776012,
+          "band_ece_pct": 7.184384388244701
+        },
+        "ce_lovasz_long_seed4": {
+          "kaggle_map": 0.78825,
+          "hd95_px": 12.959236444621515,
+          "ece_pct": 1.656668180088039,
+          "band_ece_pct": 7.6079010111813865
+        }
+      },
+      "ensemble": {
+        "kaggle_map": 0.81025,
+        "hd95_px": 11.569416903494117,
+        "ece_pct": 2.3786621680454916,
+        "band_ece_pct": 7.532264292764415
+      },
+      "seed_mean_std": {
+        "kaggle_map": [
+          0.7899,
+          0.012334656460558618
+        ],
+        "hd95_px": [
+          13.117590939644781,
+          1.0831169132918574
+        ],
+        "ece_pct": [
+          1.7665044752751726,
+          0.2736724085472316
+        ],
+        "band_ece_pct": [
+          7.624619576212865,
+          1.1962829057195767
+        ]
+      },
+      "paired_vs_reference": {
+        "kaggle_map": {
+          "delta": 0.004249999999999976,
+          "ci95": [
+            -0.005750000000000033,
+            0.013506250000000138
+          ]
+        },
+        "ece_pct": {
+          "delta": 0.9475355017831568,
+          "ci95": [
+            -0.022052351139788446,
+            1.3147793933624714
+          ]
+        },
+        "band_ece_pct": {
+          "delta": 1.0372320185001573,
+          "ci95": [
+            0.4850490545508596,
+            1.549934917422221
+          ]
+        },
+        "hd95_px": {
+          "delta": -0.48861120822961635,
+          "ci95": [
+            -1.2942617993090748,
+            0.2896969135921225
+          ]
+        },
+        "n_hd95_images": 228
+      }
+    },
+    "v2_mtl_long_5seed": {
+      "members": [
+        "mtl_long_seed0",
+        "mtl_long_seed1",
+        "mtl_long_seed2",
+        "mtl_long_seed3",
+        "mtl_long_seed4"
+      ],
+      "per_seed": {
+        "mtl_long_seed0": {
+          "kaggle_map": 0.78625,
+          "hd95_px": 12.78811489957966,
+          "ece_pct": 1.6053349543368436,
+          "band_ece_pct": 7.036526045654427
+        },
+        "mtl_long_seed1": {
+          "kaggle_map": 0.8080000000000002,
+          "hd95_px": 11.944754715902983,
+          "ece_pct": 1.5091268040286416,
+          "band_ece_pct": 6.158514641556153
+        },
+        "mtl_long_seed2": {
+          "kaggle_map": 0.7875,
+          "hd95_px": 12.351698761905562,
+          "ece_pct": 1.820986548969538,
+          "band_ece_pct": 6.891692181647895
+        },
+        "mtl_long_seed3": {
+          "kaggle_map": 0.775,
+          "hd95_px": 13.803354237257821,
+          "ece_pct": 1.649044328554226,
+          "band_ece_pct": 7.05566093793675
+        },
+        "mtl_long_seed4": {
+          "kaggle_map": 0.7917500000000001,
+          "hd95_px": 13.080800850006638,
+          "ece_pct": 1.078773707436717,
+          "band_ece_pct": 5.44457527021887
+        }
+      },
+      "ensemble": {
+        "kaggle_map": 0.806,
+        "hd95_px": 10.682660703902544,
+        "ece_pct": 1.4311266662623348,
+        "band_ece_pct": 6.495032274264258
+      },
+      "seed_mean_std": {
+        "kaggle_map": [
+          0.7897000000000001,
+          0.011957476740516847
+        ],
+        "hd95_px": [
+          12.793744692930533,
+          0.7102698343084484
+        ],
+        "ece_pct": [
+          1.5326532686651935,
+          0.27772546580412727
+        ],
+        "band_ece_pct": [
+          6.517393815402819,
+          0.7033958570698597
+        ]
+      }
+    }
+  },
+  "n_boot": 2000,
+  "definitions": "Loss ablation, paired comparison against the main model (V-G). GPU for uncached sets, then CPU.\n\nFor each ablation set (default: every v2 *_long set with three finished seeds), the\ndeterministic test logits of each seed are taken from the e01 cache when the set has one,\notherwise computed once and stored in results/cache/ablation/<member>_test_z.npy (keyed\nby checkpoint SHA-256 in a sidecar JSON). Then, on the 400 test images:\n  per seed     Kaggle mAP, HD95 (images where truth and prediction both contain salt),\n               ECE and boundary-band ECE (5 px), raw probabilities\n  ensemble     the same for the mean probability of the three seeds\n  paired test  ensemble(variant) - ensemble(reference) by paired image bootstrap\n               (B = 2000, 95% percentile CI) for mAP, HD95 (on images both models and the\n               truth have salt), ECE and boundary-band ECE (ECE from resampled per-image\n               bin statistics)\nSeed-level summaries (mean \u00b1 std over three seeds) are reported alongside, since with\nthree seeds a test across seeds has little power; the image bootstrap measures test-set\nsampling only, not seed variation.\nOutputs: results/ablation_compare.json, results/ablation_compare.md,\nfigures/clean/<reference>/Fig_Loss_Ablation.png (dot plot: seeds, seed mean, ensemble).\n",
+  "provenance": {
+    "script": "eval\\e23_ablation_compare.py",
+    "timestamp_utc": "2026-10-31T10:17:32+00:00",
+    "git": {
+      "commit": "677c38c170db6723f5e76eb3850b84a5280938e8",
+      "dirty": true
+    },
+    "seed": 0,
+    "python": "3.13.0",
+    "torch": "2.6.0+cu124",
+    "cuda": "12.4",
+    "gpu": "NVIDIA GeForce RTX 4050 Laptop GPU"
+  }
+}

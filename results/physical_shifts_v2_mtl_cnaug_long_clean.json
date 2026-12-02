@@ -1,0 +1,225 @@
+{
+  "set": "v2_mtl_cnaug_long_clean",
+  "conditions": [
+    {
+      "label": "phase rotation 45 deg",
+      "group": "phase",
+      "alarm_rate": 0.006,
+      "wilson95": [
+        0.002042559297638913,
+        0.017490563810893606
+      ],
+      "harm_clean_thr": {
+        "missed_salt": 0.030273525685560507,
+        "missed_ci95": [
+          0.012506826356297634,
+          0.05066796526557109
+        ],
+        "verdict": "within"
+      },
+      "harm_orig_thr": {
+        "missed_salt": 0.08936081484692995,
+        "missed_ci95": [
+          0.05982546395942813,
+          0.12409439951669973
+        ],
+        "verdict": "borderline"
+      }
+    },
+    {
+      "label": "phase rotation 90 deg",
+      "group": "phase",
+      "alarm_rate": 0.006,
+      "wilson95": [
+        0.002042559297638913,
+        0.017490563810893606
+      ],
+      "harm_clean_thr": {
+        "missed_salt": 0.03436760579953428,
+        "missed_ci95": [
+          0.015494407688985107,
+          0.0567446257552651
+        ],
+        "verdict": "within"
+      },
+      "harm_orig_thr": {
+        "missed_salt": 0.0899313426897174,
+        "missed_ci95": [
+          0.06018532979317376,
+          0.12306648042114053
+        ],
+        "verdict": "borderline"
+      }
+    },
+    {
+      "label": "phase rotation 180 deg",
+      "group": "phase",
+      "alarm_rate": 0.002,
+      "wilson95": [
+        0.000353127309584542,
+        0.011240992747195207
+      ],
+      "harm_clean_thr": {
+        "missed_salt": 0.04319398813560361,
+        "missed_ci95": [
+          0.022982384966777975,
+          0.06818534861334034
+        ],
+        "verdict": "within"
+      },
+      "harm_orig_thr": {
+        "missed_salt": 0.11665177027710148,
+        "missed_ci95": [
+          0.08335283212974423,
+          0.15355269802031946
+        ],
+        "verdict": "borderline"
+      }
+    },
+    {
+      "label": "low-pass 0.25 cycles/px",
+      "group": "band-pass",
+      "alarm_rate": 0.004,
+      "wilson95": [
+        0.0010976075412372681,
+        0.014466014041418871
+      ],
+      "harm_clean_thr": {
+        "missed_salt": 0.02969712751810668,
+        "missed_ci95": [
+          0.012127243263311074,
+          0.05110242193351025
+        ],
+        "verdict": "within"
+      },
+      "harm_orig_thr": {
+        "missed_salt": 0.09377305160780422,
+        "missed_ci95": [
+          0.061958654609615686,
+          0.12808159856034104
+        ],
+        "verdict": "borderline"
+      }
+    },
+    {
+      "label": "low-pass 0.12 cycles/px",
+      "group": "band-pass",
+      "alarm_rate": 0.176,
+      "wilson95": [
+        0.14512588004549448,
+        0.21181487276253086
+      ],
+      "harm_clean_thr": {
+        "missed_salt": 0.06733281714994399,
+        "missed_ci95": [
+          0.042527353409372394,
+          0.09582106351974556
+        ],
+        "verdict": "within"
+      },
+      "harm_orig_thr": {
+        "missed_salt": 0.17371301108696421,
+        "missed_ci95": [
+          0.13220512300241188,
+          0.21562183641019406
+        ],
+        "verdict": "harmful"
+      },
+      "survey_m20_two_in_a_row": 0.28
+    },
+    {
+      "label": "low-cut 0.04 cycles/px",
+      "group": "band-pass",
+      "alarm_rate": 0.248,
+      "wilson95": [
+        0.21216358811767894,
+        0.28767921962189635
+      ],
+      "harm_clean_thr": {
+        "missed_salt": 0.12015207453829344,
+        "missed_ci95": [
+          0.0894323084442342,
+          0.15447405557774127
+        ],
+        "verdict": "borderline"
+      },
+      "harm_orig_thr": {
+        "missed_salt": 0.23274857929495515,
+        "missed_ci95": [
+          0.18814473385449315,
+          0.2800945583914147
+        ],
+        "verdict": "harmful"
+      },
+      "survey_m20_two_in_a_row": 0.44
+    },
+    {
+      "label": "vertical stretch s=0.75",
+      "group": "resampling",
+      "alarm_rate": 0.052,
+      "wilson95": [
+        0.03573001990962654,
+        0.07510163829406287
+      ],
+      "harm_clean_thr": {
+        "missed_salt": 0.05232877976128033,
+        "missed_ci95": [
+          0.02632760734164289,
+          0.08115106626812899
+        ],
+        "verdict": "within"
+      },
+      "harm_orig_thr": {
+        "missed_salt": 0.08016790502837726,
+        "missed_ci95": [
+          0.04846486513103758,
+          0.11486145210053238
+        ],
+        "verdict": "borderline"
+      }
+    },
+    {
+      "label": "vertical stretch s=1.33",
+      "group": "resampling",
+      "alarm_rate": 0.008,
+      "wilson95": [
+        0.0031152647975077885,
+        0.020387359836901122
+      ],
+      "harm_clean_thr": {
+        "missed_salt": 0.09671434369243559,
+        "missed_ci95": [
+          0.06847650306146652,
+          0.12733787345837366
+        ],
+        "verdict": "borderline"
+      },
+      "harm_orig_thr": {
+        "missed_salt": 0.17580651699519548,
+        "missed_ci95": [
+          0.13686240320322943,
+          0.21289435246440233
+        ],
+        "verdict": "harmful"
+      },
+      "survey_m20_two_in_a_row": 0.0
+    }
+  ],
+  "minutes": 1.958752993742625,
+  "definitions": "Physically motivated shifts for the fixed monitor on the clean protocol. GPU pass, then CPU.\n\nDesign fixed before any result was seen. Same models, reference (clean calibration part), monitor\n(e42 MMD on seven statistics, n = 50, p < 0.01, two in a row) and harm rule as e48. Every\noperation acts on each trace (image column = trace, rows = depth or time) of the [0, 1] image,\nresized to 128 x 128, as the processing of a different survey would:\n  phase rotation     zero-phase-free rotation of each mean-removed trace by theta via the analytic\n                     signal, x cos(theta) - H[x] sin(theta), mean added back; theta = 45, 90, 180 deg\n                     (180 = reversed polarity)\n  vertical band-pass FFT filter along each trace, trace mean kept, filtered trace rescaled to the\n                     original standard deviation: low-pass keeping |f| <= 0.25 or <= 0.12 cycles/px\n                     (lower resolution), high-pass removing |f| < 0.04 cycles/px (low-cut)\n  vertical resampling each image stretched (s = 0.75) or compressed (s = 1.33) in depth about its centre,\n                     linear interpolation, edges reflected; the mask resampled the same way\n                     (nearest sample), so missed salt is scored against the moved salt\nOutputs: results/physical_shifts_<set>.json; cache clean_monitor_physical_stats.npz.\n",
+  "provenance": {
+    "script": "eval\\e53_physical_shifts.py",
+    "timestamp_utc": "2026-11-15T16:42:25+00:00",
+    "git": {
+      "commit": "677c38c170db6723f5e76eb3850b84a5280938e8",
+      "dirty": true
+    },
+    "seed": 53,
+    "python": "3.13.0",
+    "torch": "2.6.0+cu124",
+    "cuda": "12.4",
+    "gpu": "NVIDIA GeForce RTX 4050 Laptop GPU",
+    "B_cond": 500,
+    "surveys": 100
+  }
+}

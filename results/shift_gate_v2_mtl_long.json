@@ -1,0 +1,818 @@
+{
+  "set": "v2_mtl_long",
+  "members": [
+    "mtl_long_seed0",
+    "mtl_long_seed1",
+    "mtl_long_seed2"
+  ],
+  "rcps_alpha": 0.1,
+  "rcps_threshold": 0.16100000000000003,
+  "gate_thresholds_val_q95": {
+    "maha": 12.833105087280273,
+    "gda": -1358.4542236328125,
+    "knn": 0.02244323119521141,
+    "amplitude": 1.8416775465011597
+  },
+  "clean": {
+    "missed_salt_all": 0.05611629830355517,
+    "gates": {
+      "maha+amplitude": {
+        "false_alarm_rate": 0.125,
+        "missed_salt_accepted": 0.056255824073734695
+      },
+      "gda+amplitude": {
+        "false_alarm_rate": 0.1125,
+        "missed_salt_accepted": 0.0536743125763024
+      },
+      "knn+amplitude": {
+        "false_alarm_rate": 0.13,
+        "missed_salt_accepted": 0.05142244291034173
+      }
+    }
+  },
+  "perturbations": [
+    {
+      "label": "legacy_band",
+      "detection_auroc": {
+        "maha": 0.6366937500000001,
+        "gda": 0.54914375,
+        "knn": 0.633171875,
+        "amplitude": 0.977596875,
+        "edge_mean": 0.6244937499999998,
+        "ens_mi": 0.69259375,
+        "det_entropy": 0.643275
+      },
+      "missed_salt_all": 0.05819536159071785,
+      "gates": {
+        "maha+amplitude": {
+          "flag_rate": 0.99,
+          "share_salt_images_accepted": 0.0,
+          "missed_salt_accepted": null
+        },
+        "gda+amplitude": {
+          "flag_rate": 0.9825,
+          "share_salt_images_accepted": 0.0,
+          "missed_salt_accepted": null
+        },
+        "knn+amplitude": {
+          "flag_rate": 0.975,
+          "share_salt_images_accepted": 0.0,
+          "missed_salt_accepted": null
+        }
+      }
+    },
+    {
+      "label": "dead_traces",
+      "detection_auroc": {
+        "maha": 0.5846968749999999,
+        "gda": 0.5519093749999999,
+        "knn": 0.576290625,
+        "amplitude": 0.9734468749999999,
+        "edge_mean": 0.558128125,
+        "ens_mi": 0.6005375000000001,
+        "det_entropy": 0.585084375
+      },
+      "missed_salt_all": 0.06088259864292321,
+      "gates": {
+        "maha+amplitude": {
+          "flag_rate": 0.975,
+          "share_salt_images_accepted": 0.0,
+          "missed_salt_accepted": null
+        },
+        "gda+amplitude": {
+          "flag_rate": 0.975,
+          "share_salt_images_accepted": 0.0,
+          "missed_salt_accepted": null
+        },
+        "knn+amplitude": {
+          "flag_rate": 0.975,
+          "share_salt_images_accepted": 0.0,
+          "missed_salt_accepted": null
+        }
+      }
+    },
+    {
+      "label": "shadow_zone",
+      "detection_auroc": {
+        "maha": 0.658765625,
+        "gda": 0.5552531250000001,
+        "knn": 0.6357781249999999,
+        "amplitude": 0.910896875,
+        "edge_mean": 0.668903125,
+        "ens_mi": 0.6706749999999999,
+        "det_entropy": 0.631753125
+      },
+      "missed_salt_all": 0.05459442386446953,
+      "gates": {
+        "maha+amplitude": {
+          "flag_rate": 0.5575,
+          "share_salt_images_accepted": 0.41132075471698115,
+          "missed_salt_accepted": 0.0387457381529488
+        },
+        "gda+amplitude": {
+          "flag_rate": 0.46,
+          "share_salt_images_accepted": 0.47547169811320755,
+          "missed_salt_accepted": 0.05356732061375681
+        },
+        "knn+amplitude": {
+          "flag_rate": 0.5175,
+          "share_salt_images_accepted": 0.4339622641509434,
+          "missed_salt_accepted": 0.05645051232135478
+        }
+      }
+    },
+    {
+      "label": "footprint",
+      "detection_auroc": {
+        "maha": 0.5657375,
+        "gda": 0.64834375,
+        "knn": 0.5535,
+        "amplitude": 0.7788499999999999,
+        "edge_mean": 0.5079250000000001,
+        "ens_mi": 0.6429437499999999,
+        "det_entropy": 0.63083125
+      },
+      "missed_salt_all": 0.14012968372426726,
+      "gates": {
+        "maha+amplitude": {
+          "flag_rate": 0.235,
+          "share_salt_images_accepted": 0.7018867924528301,
+          "missed_salt_accepted": 0.16583473706089147
+        },
+        "gda+amplitude": {
+          "flag_rate": 0.195,
+          "share_salt_images_accepted": 0.7735849056603774,
+          "missed_salt_accepted": 0.14289329920746976
+        },
+        "knn+amplitude": {
+          "flag_rate": 0.2175,
+          "share_salt_images_accepted": 0.7396226415094339,
+          "missed_salt_accepted": 0.15964887415543644
+        }
+      }
+    },
+    {
+      "label": "coherent_noise",
+      "detection_auroc": {
+        "maha": 0.20407499999999998,
+        "gda": 0.77680625,
+        "knn": 0.21165625000000002,
+        "amplitude": 0.20531875,
+        "edge_mean": 0.14649375,
+        "ens_mi": 0.1821375,
+        "det_entropy": 0.18219375000000002
+      },
+      "missed_salt_all": 0.9846501103524999,
+      "gates": {
+        "maha+amplitude": {
+          "flag_rate": 0.0,
+          "share_salt_images_accepted": 1.0,
+          "missed_salt_accepted": 0.9846501103524999
+        },
+        "gda+amplitude": {
+          "flag_rate": 0.0,
+          "share_salt_images_accepted": 1.0,
+          "missed_salt_accepted": 0.9846501103524999
+        },
+        "knn+amplitude": {
+          "flag_rate": 0.0,
+          "share_salt_images_accepted": 1.0,
+          "missed_salt_accepted": 0.9846501103524999
+        }
+      }
+    },
+    {
+      "label": "random_noise",
+      "detection_auroc": {
+        "maha": 0.40850624999999996,
+        "gda": 0.8470187499999999,
+        "knn": 0.38949375,
+        "amplitude": 0.212775,
+        "edge_mean": 0.13679375,
+        "ens_mi": 0.563075,
+        "det_entropy": 0.34793124999999997
+      },
+      "missed_salt_all": 0.8857959275452767,
+      "gates": {
+        "maha+amplitude": {
+          "flag_rate": 0.1425,
+          "share_salt_images_accepted": 0.8301886792452831,
+          "missed_salt_accepted": 0.9211789888044966
+        },
+        "gda+amplitude": {
+          "flag_rate": 0.26,
+          "share_salt_images_accepted": 0.6679245283018868,
+          "missed_salt_accepted": 0.9128443733720087
+        },
+        "knn+amplitude": {
+          "flag_rate": 0.1125,
+          "share_salt_images_accepted": 0.8754716981132076,
+          "missed_salt_accepted": 0.9137544528466229
+        }
+      }
+    }
+  ],
+  "coherent_sweep": [
+    {
+      "label": "coherent A=0.025 L=5",
+      "detection_auroc": {
+        "maha": 0.6119375,
+        "gda": 0.77425,
+        "knn": 0.6253875,
+        "amplitude": 0.4722375,
+        "edge_mean": 0.4070125,
+        "ens_mi": 0.6067374999999999,
+        "det_entropy": 0.4804875
+      },
+      "missed_salt_all": 0.5373216129604695,
+      "gates": {
+        "maha+amplitude": {
+          "flag_rate": 0.2225,
+          "share_salt_images_accepted": 0.7245283018867924,
+          "missed_salt_accepted": 0.6281631343902799
+        },
+        "gda+amplitude": {
+          "flag_rate": 0.155,
+          "share_salt_images_accepted": 0.8490566037735849,
+          "missed_salt_accepted": 0.5784880103277064
+        },
+        "knn+amplitude": {
+          "flag_rate": 0.175,
+          "share_salt_images_accepted": 0.7849056603773585,
+          "missed_salt_accepted": 0.6214024510660768
+        }
+      },
+      "amplitude": 0.025,
+      "wavelength_px": 5
+    },
+    {
+      "label": "coherent A=0.05 L=5",
+      "detection_auroc": {
+        "maha": 0.49950000000000006,
+        "gda": 0.82426875,
+        "knn": 0.47438749999999996,
+        "amplitude": 0.41506875,
+        "edge_mean": 0.20198750000000001,
+        "ens_mi": 0.3739,
+        "det_entropy": 0.24790625
+      },
+      "missed_salt_all": 0.8347239427881828,
+      "gates": {
+        "maha+amplitude": {
+          "flag_rate": 0.1875,
+          "share_salt_images_accepted": 0.7396226415094339,
+          "missed_salt_accepted": 0.9058580589603026
+        },
+        "gda+amplitude": {
+          "flag_rate": 0.1775,
+          "share_salt_images_accepted": 0.7849056603773585,
+          "missed_salt_accepted": 0.900860376082763
+        },
+        "knn+amplitude": {
+          "flag_rate": 0.1325,
+          "share_salt_images_accepted": 0.8150943396226416,
+          "missed_salt_accepted": 0.9013156936876774
+        }
+      },
+      "amplitude": 0.05,
+      "wavelength_px": 5
+    },
+    {
+      "label": "coherent A=0.1 L=5",
+      "detection_auroc": {
+        "maha": 0.30154374999999994,
+        "gda": 0.87000625,
+        "knn": 0.20153125,
+        "amplitude": 0.28233125000000003,
+        "edge_mean": 0.05777499999999999,
+        "ens_mi": 0.07470625,
+        "det_entropy": 0.0492125
+      },
+      "missed_salt_all": 0.9920795413312855,
+      "gates": {
+        "maha+amplitude": {
+          "flag_rate": 0.0175,
+          "share_salt_images_accepted": 0.9735849056603774,
+          "missed_salt_accepted": 0.9918854198848029
+        },
+        "gda+amplitude": {
+          "flag_rate": 0.04,
+          "share_salt_images_accepted": 0.9773584905660377,
+          "missed_salt_accepted": 0.9919167503099582
+        },
+        "knn+amplitude": {
+          "flag_rate": 0.01,
+          "share_salt_images_accepted": 0.9849056603773585,
+          "missed_salt_accepted": 0.9919786909206099
+        }
+      },
+      "amplitude": 0.1,
+      "wavelength_px": 5
+    },
+    {
+      "label": "coherent A=0.15 L=5",
+      "detection_auroc": {
+        "maha": 0.23670625,
+        "gda": 0.8755062499999999,
+        "knn": 0.13304375000000002,
+        "amplitude": 0.17031249999999998,
+        "edge_mean": 0.03420624999999999,
+        "ens_mi": 0.019925,
+        "det_entropy": 0.015087499999999997
+      },
+      "missed_salt_all": 0.9962260166165248,
+      "gates": {
+        "maha+amplitude": {
+          "flag_rate": 0.0,
+          "share_salt_images_accepted": 1.0,
+          "missed_salt_accepted": 0.9962260166165248
+        },
+        "gda+amplitude": {
+          "flag_rate": 0.0025,
+          "share_salt_images_accepted": 1.0,
+          "missed_salt_accepted": 0.9962260166165248
+        },
+        "knn+amplitude": {
+          "flag_rate": 0.0,
+          "share_salt_images_accepted": 1.0,
+          "missed_salt_accepted": 0.9962260166165248
+        }
+      },
+      "amplitude": 0.15,
+      "wavelength_px": 5
+    },
+    {
+      "label": "coherent A=0.2 L=5",
+      "detection_auroc": {
+        "maha": 0.21914375,
+        "gda": 0.8743874999999999,
+        "knn": 0.12264062500000002,
+        "amplitude": 0.09545000000000001,
+        "edge_mean": 0.02943124999999999,
+        "ens_mi": 0.009212499999999998,
+        "det_entropy": 0.006356249999999994
+      },
+      "missed_salt_all": 1.0,
+      "gates": {
+        "maha+amplitude": {
+          "flag_rate": 0.0,
+          "share_salt_images_accepted": 1.0,
+          "missed_salt_accepted": 1.0
+        },
+        "gda+amplitude": {
+          "flag_rate": 0.0,
+          "share_salt_images_accepted": 1.0,
+          "missed_salt_accepted": 1.0
+        },
+        "knn+amplitude": {
+          "flag_rate": 0.0,
+          "share_salt_images_accepted": 1.0,
+          "missed_salt_accepted": 1.0
+        }
+      },
+      "amplitude": 0.2,
+      "wavelength_px": 5
+    },
+    {
+      "label": "coherent A=0.3 L=5",
+      "detection_auroc": {
+        "maha": 0.20848125,
+        "gda": 0.87138125,
+        "knn": 0.11881875,
+        "amplitude": 0.03456875000000001,
+        "edge_mean": 0.026456249999999994,
+        "ens_mi": 0.002968749999999999,
+        "det_entropy": 0.0018312499999999937
+      },
+      "missed_salt_all": 1.0,
+      "gates": {
+        "maha+amplitude": {
+          "flag_rate": 0.0,
+          "share_salt_images_accepted": 1.0,
+          "missed_salt_accepted": 1.0
+        },
+        "gda+amplitude": {
+          "flag_rate": 0.0,
+          "share_salt_images_accepted": 1.0,
+          "missed_salt_accepted": 1.0
+        },
+        "knn+amplitude": {
+          "flag_rate": 0.0,
+          "share_salt_images_accepted": 1.0,
+          "missed_salt_accepted": 1.0
+        }
+      },
+      "amplitude": 0.3,
+      "wavelength_px": 5
+    },
+    {
+      "label": "coherent A=0.025 L=10",
+      "detection_auroc": {
+        "maha": 0.6214375,
+        "gda": 0.710009375,
+        "knn": 0.6280562500000001,
+        "amplitude": 0.47393125,
+        "edge_mean": 0.50083125,
+        "ens_mi": 0.6261875,
+        "det_entropy": 0.5591499999999999
+      },
+      "missed_salt_all": 0.35124001902247076,
+      "gates": {
+        "maha+amplitude": {
+          "flag_rate": 0.2175,
+          "share_salt_images_accepted": 0.720754716981132,
+          "missed_salt_accepted": 0.38513537307532164
+        },
+        "gda+amplitude": {
+          "flag_rate": 0.1425,
+          "share_salt_images_accepted": 0.8679245283018868,
+          "missed_salt_accepted": 0.36975274200753583
+        },
+        "knn+amplitude": {
+          "flag_rate": 0.155,
+          "share_salt_images_accepted": 0.8075471698113208,
+          "missed_salt_accepted": 0.4004278989222503
+        }
+      },
+      "amplitude": 0.025,
+      "wavelength_px": 10
+    },
+    {
+      "label": "coherent A=0.05 L=10",
+      "detection_auroc": {
+        "maha": 0.50276875,
+        "gda": 0.7082499999999999,
+        "knn": 0.52155,
+        "amplitude": 0.42486875,
+        "edge_mean": 0.37371875,
+        "ens_mi": 0.52463125,
+        "det_entropy": 0.45425
+      },
+      "missed_salt_all": 0.6242023156334184,
+      "gates": {
+        "maha+amplitude": {
+          "flag_rate": 0.1675,
+          "share_salt_images_accepted": 0.7811320754716982,
+          "missed_salt_accepted": 0.6972609948886623
+        },
+        "gda+amplitude": {
+          "flag_rate": 0.08,
+          "share_salt_images_accepted": 0.9358490566037736,
+          "missed_salt_accepted": 0.6469681998622453
+        },
+        "knn+amplitude": {
+          "flag_rate": 0.1,
+          "share_salt_images_accepted": 0.879245283018868,
+          "missed_salt_accepted": 0.6935231773641087
+        }
+      },
+      "amplitude": 0.05,
+      "wavelength_px": 10
+    },
+    {
+      "label": "coherent A=0.1 L=10",
+      "detection_auroc": {
+        "maha": 0.3004,
+        "gda": 0.70884375,
+        "knn": 0.3256375,
+        "amplitude": 0.3040875,
+        "edge_mean": 0.2138,
+        "ens_mi": 0.32023749999999995,
+        "det_entropy": 0.290025
+      },
+      "missed_salt_all": 0.9249206048225564,
+      "gates": {
+        "maha+amplitude": {
+          "flag_rate": 0.0375,
+          "share_salt_images_accepted": 0.9509433962264151,
+          "missed_salt_accepted": 0.9351827465562361
+        },
+        "gda+amplitude": {
+          "flag_rate": 0.01,
+          "share_salt_images_accepted": 0.9886792452830189,
+          "missed_salt_accepted": 0.924111697964995
+        },
+        "knn+amplitude": {
+          "flag_rate": 0.02,
+          "share_salt_images_accepted": 0.9735849056603774,
+          "missed_salt_accepted": 0.9314757479694996
+        }
+      },
+      "amplitude": 0.1,
+      "wavelength_px": 10
+    },
+    {
+      "label": "coherent A=0.15 L=10",
+      "detection_auroc": {
+        "maha": 0.20608125,
+        "gda": 0.77743125,
+        "knn": 0.21315625,
+        "amplitude": 0.19966249999999997,
+        "edge_mean": 0.1499375,
+        "ens_mi": 0.19019375,
+        "det_entropy": 0.18814375
+      },
+      "missed_salt_all": 0.9845101795843134,
+      "gates": {
+        "maha+amplitude": {
+          "flag_rate": 0.005,
+          "share_salt_images_accepted": 0.9924528301886792,
+          "missed_salt_accepted": 0.9843975387332915
+        },
+        "gda+amplitude": {
+          "flag_rate": 0.0025,
+          "share_salt_images_accepted": 0.9962264150943396,
+          "missed_salt_accepted": 0.9844515060221328
+        },
+        "knn+amplitude": {
+          "flag_rate": 0.0025,
+          "share_salt_images_accepted": 0.9962264150943396,
+          "missed_salt_accepted": 0.9844515060221328
+        }
+      },
+      "amplitude": 0.15,
+      "wavelength_px": 10
+    },
+    {
+      "label": "coherent A=0.2 L=10",
+      "detection_auroc": {
+        "maha": 0.20356249999999998,
+        "gda": 0.8359,
+        "knn": 0.184875,
+        "amplitude": 0.12248125000000001,
+        "edge_mean": 0.11753125,
+        "ens_mi": 0.1165,
+        "det_entropy": 0.12506250000000002
+      },
+      "missed_salt_all": 0.9914673921921775,
+      "gates": {
+        "maha+amplitude": {
+          "flag_rate": 0.0,
+          "share_salt_images_accepted": 1.0,
+          "missed_salt_accepted": 0.9914673921921775
+        },
+        "gda+amplitude": {
+          "flag_rate": 0.0,
+          "share_salt_images_accepted": 1.0,
+          "missed_salt_accepted": 0.9914673921921775
+        },
+        "knn+amplitude": {
+          "flag_rate": 0.0,
+          "share_salt_images_accepted": 1.0,
+          "missed_salt_accepted": 0.9914673921921775
+        }
+      },
+      "amplitude": 0.2,
+      "wavelength_px": 10
+    },
+    {
+      "label": "coherent A=0.3 L=10",
+      "detection_auroc": {
+        "maha": 0.23071875,
+        "gda": 0.86833125,
+        "knn": 0.17746250000000002,
+        "amplitude": 0.050731250000000006,
+        "edge_mean": 0.08316875,
+        "ens_mi": 0.07404999999999999,
+        "det_entropy": 0.07171875
+      },
+      "missed_salt_all": 0.9986674764781557,
+      "gates": {
+        "maha+amplitude": {
+          "flag_rate": 0.0,
+          "share_salt_images_accepted": 1.0,
+          "missed_salt_accepted": 0.9986674764781557
+        },
+        "gda+amplitude": {
+          "flag_rate": 0.0,
+          "share_salt_images_accepted": 1.0,
+          "missed_salt_accepted": 0.9986674764781557
+        },
+        "knn+amplitude": {
+          "flag_rate": 0.0,
+          "share_salt_images_accepted": 1.0,
+          "missed_salt_accepted": 0.9986674764781557
+        }
+      },
+      "amplitude": 0.3,
+      "wavelength_px": 10
+    },
+    {
+      "label": "coherent A=0.025 L=20",
+      "detection_auroc": {
+        "maha": 0.4975375,
+        "gda": 0.503346875,
+        "knn": 0.50224375,
+        "amplitude": 0.48264375,
+        "edge_mean": 0.50739375,
+        "ens_mi": 0.51300625,
+        "det_entropy": 0.5085375000000001
+      },
+      "missed_salt_all": 0.05822385173330176,
+      "gates": {
+        "maha+amplitude": {
+          "flag_rate": 0.08,
+          "share_salt_images_accepted": 0.9207547169811321,
+          "missed_salt_accepted": 0.05872280704716714
+        },
+        "gda+amplitude": {
+          "flag_rate": 0.0575,
+          "share_salt_images_accepted": 0.969811320754717,
+          "missed_salt_accepted": 0.052213392211745056
+        },
+        "knn+amplitude": {
+          "flag_rate": 0.08,
+          "share_salt_images_accepted": 0.9358490566037736,
+          "missed_salt_accepted": 0.05762571162289233
+        }
+      },
+      "amplitude": 0.025,
+      "wavelength_px": 20
+    },
+    {
+      "label": "coherent A=0.05 L=20",
+      "detection_auroc": {
+        "maha": 0.51833125,
+        "gda": 0.51915625,
+        "knn": 0.5195375,
+        "amplitude": 0.43803125,
+        "edge_mean": 0.5110625000000001,
+        "ens_mi": 0.5346281249999999,
+        "det_entropy": 0.5390375000000001
+      },
+      "missed_salt_all": 0.06973945680150033,
+      "gates": {
+        "maha+amplitude": {
+          "flag_rate": 0.075,
+          "share_salt_images_accepted": 0.9358490566037736,
+          "missed_salt_accepted": 0.06236696143271675
+        },
+        "gda+amplitude": {
+          "flag_rate": 0.085,
+          "share_salt_images_accepted": 0.9660377358490566,
+          "missed_salt_accepted": 0.0533859618516688
+        },
+        "knn+amplitude": {
+          "flag_rate": 0.0775,
+          "share_salt_images_accepted": 0.939622641509434,
+          "missed_salt_accepted": 0.06525968413411044
+        }
+      },
+      "amplitude": 0.05,
+      "wavelength_px": 20
+    },
+    {
+      "label": "coherent A=0.1 L=20",
+      "detection_auroc": {
+        "maha": 0.5727375,
+        "gda": 0.6146375,
+        "knn": 0.56651875,
+        "amplitude": 0.33966875,
+        "edge_mean": 0.53268125,
+        "ens_mi": 0.5861937500000001,
+        "det_entropy": 0.5947125
+      },
+      "missed_salt_all": 0.1262336624556049,
+      "gates": {
+        "maha+amplitude": {
+          "flag_rate": 0.125,
+          "share_salt_images_accepted": 0.8377358490566038,
+          "missed_salt_accepted": 0.13839684913180916
+        },
+        "gda+amplitude": {
+          "flag_rate": 0.095,
+          "share_salt_images_accepted": 0.9018867924528302,
+          "missed_salt_accepted": 0.1285922782012464
+        },
+        "knn+amplitude": {
+          "flag_rate": 0.11,
+          "share_salt_images_accepted": 0.8716981132075472,
+          "missed_salt_accepted": 0.13575816224526407
+        }
+      },
+      "amplitude": 0.1,
+      "wavelength_px": 20
+    },
+    {
+      "label": "coherent A=0.15 L=20",
+      "detection_auroc": {
+        "maha": 0.56060625,
+        "gda": 0.6997625000000001,
+        "knn": 0.547553125,
+        "amplitude": 0.25564375,
+        "edge_mean": 0.48099375,
+        "ens_mi": 0.59460625,
+        "det_entropy": 0.5673125
+      },
+      "missed_salt_all": 0.2606134623934308,
+      "gates": {
+        "maha+amplitude": {
+          "flag_rate": 0.2075,
+          "share_salt_images_accepted": 0.7056603773584905,
+          "missed_salt_accepted": 0.32749658960095696
+        },
+        "gda+amplitude": {
+          "flag_rate": 0.135,
+          "share_salt_images_accepted": 0.8150943396226416,
+          "missed_salt_accepted": 0.29730092586289164
+        },
+        "knn+amplitude": {
+          "flag_rate": 0.145,
+          "share_salt_images_accepted": 0.7886792452830189,
+          "missed_salt_accepted": 0.31608256767371523
+        }
+      },
+      "amplitude": 0.15,
+      "wavelength_px": 20
+    },
+    {
+      "label": "coherent A=0.2 L=20",
+      "detection_auroc": {
+        "maha": 0.5342625000000001,
+        "gda": 0.7318499999999999,
+        "knn": 0.522896875,
+        "amplitude": 0.19305625000000004,
+        "edge_mean": 0.40556875000000003,
+        "ens_mi": 0.5762125,
+        "det_entropy": 0.52049375
+      },
+      "missed_salt_all": 0.4306159829884467,
+      "gates": {
+        "maha+amplitude": {
+          "flag_rate": 0.21,
+          "share_salt_images_accepted": 0.6981132075471698,
+          "missed_salt_accepted": 0.4821341063203972
+        },
+        "gda+amplitude": {
+          "flag_rate": 0.145,
+          "share_salt_images_accepted": 0.8,
+          "missed_salt_accepted": 0.46119711407303915
+        },
+        "knn+amplitude": {
+          "flag_rate": 0.1425,
+          "share_salt_images_accepted": 0.7962264150943397,
+          "missed_salt_accepted": 0.4775083757906061
+        }
+      },
+      "amplitude": 0.2,
+      "wavelength_px": 20
+    },
+    {
+      "label": "coherent A=0.3 L=20",
+      "detection_auroc": {
+        "maha": 0.45868125,
+        "gda": 0.740390625,
+        "knn": 0.426584375,
+        "amplitude": 0.09205625,
+        "edge_mean": 0.2979875,
+        "ens_mi": 0.48899999999999993,
+        "det_entropy": 0.40746874999999994
+      },
+      "missed_salt_all": 0.6949141267633742,
+      "gates": {
+        "maha+amplitude": {
+          "flag_rate": 0.1275,
+          "share_salt_images_accepted": 0.8226415094339623,
+          "missed_salt_accepted": 0.758386946740198
+        },
+        "gda+amplitude": {
+          "flag_rate": 0.0775,
+          "share_salt_images_accepted": 0.8905660377358491,
+          "missed_salt_accepted": 0.716678571749198
+        },
+        "knn+amplitude": {
+          "flag_rate": 0.0725,
+          "share_salt_images_accepted": 0.9018867924528302,
+          "missed_salt_accepted": 0.727902207181661
+        }
+      },
+      "amplitude": 0.3,
+      "wavelength_px": 20
+    }
+  ],
+  "edge_head_missed_salt": {
+    "n_empty_predictions": 166,
+    "n_missed_salt": 35,
+    "auroc_edge_max": 0.8,
+    "auroc_mask_entropy": 0.7533260632497274
+  },
+  "definitions": "Shift gate in front of the segmentation output (framework item F4; edge-head part of F3). GPU.\n\nUncertainty from the output layer fails under coherent noise (e07, e10): the model becomes\nconfidently wrong. A shift gate scores the INPUT instead, before the prediction is used:\n  maha        Mahalanobis distance of the image's encoder feature (global mean of MiT stages\n              3 and 4, 160 + 256 = 416 dims) to the clean training features, Ledoit-Wolf\n              covariance (Lee et al., NeurIPS 2018)\n  gda         class-conditional version (DDU, Mukhoti et al., CVPR 2023): one Gaussian per\n              image class (salt present / absent), score = -log max_c N(f; mu_c, Sigma_c)\n  knn         distance to the 10th nearest clean training feature after L2 normalisation\n              (Sun et al., ICML 2022)\n  amplitude   label-free input check: max over columns of |log(column std / median column std)|\n  edge_mean   mean edge-head probability (edge part of F3)\n  ens_mi, det_entropy   output-uncertainty references (image means), as in e07/e10\nDensity models are fitted on the clean training split (3240 images, validation transform,\nno augmentation). Gates: flag an image if the feature score (maha, gda or knn: one gate\neach) or the amplitude score exceeds the 95th percentile of its clean validation scores.\nEvaluation on the test split, clean vs perturbed, with the same perturbations and seeds as\ne07 (6 kinds) and e10 (coherent-noise amplitude x wavelength):\n  image-level detection AUROC of every score; gate detection rate and clean false-alarm rate\n  conformal guarantee under shift: the ensemble RCPS threshold for alpha = 0.10\n  (results/conformal_<set>.json) is applied to the perturbed images; missed-salt fraction\n  on all salt images vs on the salt images each gate accepts\nEdge head on clean test (F3): among images with no predicted salt, AUROC of the maximum\nedge probability for separating missed-salt images from correctly empty ones.\n",
+  "provenance": {
+    "script": "eval\\e17_shift_gate.py",
+    "timestamp_utc": "2026-10-31T04:33:26+00:00",
+    "git": {
+      "commit": "677c38c170db6723f5e76eb3850b84a5280938e8",
+      "dirty": true
+    },
+    "seed": 0,
+    "python": "3.13.0",
+    "torch": "2.6.0+cu124",
+    "cuda": "12.4",
+    "gpu": "NVIDIA GeForce RTX 4050 Laptop GPU",
+    "k_nn": 10,
+    "encoder_stages": [
+      4,
+      5
+    ]
+  }
+}

@@ -1,0 +1,750 @@
+{
+  "n_test_volume_inline_tiles": 155,
+  "n_test_volume_inline_salt_sections": 42,
+  "draws": {
+    "K80_draw0": {
+      "sections": {
+        "finetune": 13,
+        "calibration": 13,
+        "heldout": 24,
+        "calibration_salt": 10,
+        "heldout_salt": 22
+      },
+      "tiles": {
+        "finetune": 44,
+        "calibration": 41,
+        "heldout": 70
+      },
+      "monitor_heldout": {
+        "10": {
+          "contiguous_windows": 61,
+          "contiguous_alarm_rate": 0.18032786885245902,
+          "contiguous_wilson95": [
+            0.10379034061426573,
+            0.2947439336787807
+          ],
+          "random_alarm_rate": 0.012,
+          "random_wilson95": [
+            0.0055109199671753584,
+            0.025930707718986326
+          ],
+          "sections_per_window_mean": 3.8852459016393444
+        },
+        "25": {
+          "contiguous_windows": 46,
+          "contiguous_alarm_rate": 0.2826086956521739,
+          "contiguous_wilson95": [
+            0.1732404154491407,
+            0.42548835730293777
+          ],
+          "random_alarm_rate": 0.002,
+          "random_wilson95": [
+            0.000353127309584542,
+            0.011240992747195207
+          ],
+          "sections_per_window_mean": 8.065217391304348
+        }
+      },
+      "delta_sweep": {
+        "0.05": {
+          "threshold": 0.02300000000000002,
+          "heldout_missed": 0.006557911633046161,
+          "heldout_precision": 0.3487386531560059,
+          "heldout_area": 2.697721598002497,
+          "resplits": 200,
+          "resplit_share_above_alpha": 0.0,
+          "resplit_wilson95": [
+            0.0,
+            0.018846005918320894
+          ],
+          "resplit_mean_missed": 0.003357798765218759
+        },
+        "0.1": {
+          "threshold": 0.07599999999999996,
+          "heldout_missed": 0.02715556084466812,
+          "heldout_precision": 0.4664725519287834,
+          "heldout_area": 1.9714122228167172,
+          "resplits": 200,
+          "resplit_share_above_alpha": 0.005,
+          "resplit_wilson95": [
+            0.0008831459893662054,
+            0.02777439986977148
+          ],
+          "resplit_mean_missed": 0.0139952494660334
+        },
+        "0.2": {
+          "threshold": 0.08899999999999997,
+          "heldout_missed": 0.03550019438148561,
+          "heldout_precision": 0.4865895872088916,
+          "heldout_area": 1.866045419416206,
+          "resplits": 200,
+          "resplit_share_above_alpha": 0.05,
+          "resplit_wilson95": [
+            0.027382349028644986,
+            0.08957905629784384
+          ],
+          "resplit_mean_missed": 0.02818251820853108
+        }
+      },
+      "section_rcps_all_sections": {
+        "n_salt_sections": 20,
+        "threshold": 0.0,
+        "calibration_section_mean_missed_at_threshold": 0.0
+      }
+    },
+    "K80_draw1": {
+      "sections": {
+        "finetune": 12,
+        "calibration": 15,
+        "heldout": 23,
+        "calibration_salt": 11,
+        "heldout_salt": 20
+      },
+      "tiles": {
+        "finetune": 40,
+        "calibration": 41,
+        "heldout": 74
+      },
+      "monitor_heldout": {
+        "10": {
+          "contiguous_windows": 65,
+          "contiguous_alarm_rate": 0.46153846153846156,
+          "contiguous_wilson95": [
+            0.34590137149936684,
+            0.5814681260137647
+          ],
+          "random_alarm_rate": 0.376,
+          "random_wilson95": [
+            0.33463927845578423,
+            0.41925162693987983
+          ],
+          "sections_per_window_mean": 3.5384615384615383
+        },
+        "25": {
+          "contiguous_windows": 50,
+          "contiguous_alarm_rate": 1.0,
+          "contiguous_wilson95": [
+            0.9286499658256813,
+            1.0
+          ],
+          "random_alarm_rate": 0.91,
+          "random_wilson95": [
+            0.8816900083946269,
+            0.9320578044100325
+          ],
+          "sections_per_window_mean": 6.96
+        }
+      },
+      "delta_sweep": {
+        "0.05": {
+          "threshold": 0.0,
+          "heldout_missed": 0.0,
+          "heldout_precision": 0.11875791807432433,
+          "heldout_area": 6.37226358484276,
+          "resplits": 200,
+          "resplit_share_above_alpha": 0.0,
+          "resplit_wilson95": [
+            0.0,
+            0.018846005918320894
+          ],
+          "resplit_mean_missed": 0.00018809430573990044
+        },
+        "0.1": {
+          "threshold": 0.007000000000000006,
+          "heldout_missed": 0.0001855162323081641,
+          "heldout_precision": 0.2250310777530198,
+          "heldout_area": 3.914691910212246,
+          "resplits": 200,
+          "resplit_share_above_alpha": 0.0,
+          "resplit_wilson95": [
+            0.0,
+            0.018846005918320894
+          ],
+          "resplit_mean_missed": 0.010312067249833901
+        },
+        "0.2": {
+          "threshold": 0.027000000000000024,
+          "heldout_missed": 0.0019595266127012947,
+          "heldout_precision": 0.3111997757306682,
+          "heldout_area": 2.821473219246583,
+          "resplits": 200,
+          "resplit_share_above_alpha": 0.0,
+          "resplit_wilson95": [
+            0.0,
+            0.018846005918320894
+          ],
+          "resplit_mean_missed": 0.02315075414126662
+        }
+      },
+      "section_rcps_all_sections": {
+        "n_salt_sections": 20,
+        "threshold": 0.0,
+        "calibration_section_mean_missed_at_threshold": 0.0
+      }
+    },
+    "K80_draw2": {
+      "sections": {
+        "finetune": 14,
+        "calibration": 14,
+        "heldout": 22,
+        "calibration_salt": 12,
+        "heldout_salt": 17
+      },
+      "tiles": {
+        "finetune": 45,
+        "calibration": 39,
+        "heldout": 71
+      },
+      "monitor_heldout": {
+        "10": {
+          "contiguous_windows": 62,
+          "contiguous_alarm_rate": 0.1935483870967742,
+          "contiguous_wilson95": [
+            0.11433696420146605,
+            0.3085203175170827
+          ],
+          "random_alarm_rate": 0.008,
+          "random_wilson95": [
+            0.0031152647975077885,
+            0.020387359836901122
+          ],
+          "sections_per_window_mean": 3.338709677419355
+        },
+        "25": {
+          "contiguous_windows": 47,
+          "contiguous_alarm_rate": 0.3829787234042553,
+          "contiguous_wilson95": [
+            0.2579048266351308,
+            0.5257369155602367
+          ],
+          "random_alarm_rate": 0.0,
+          "random_wilson95": [
+            0.0,
+            0.007624618530903363
+          ],
+          "sections_per_window_mean": 6.085106382978723
+        }
+      },
+      "delta_sweep": {
+        "0.05": {
+          "threshold": 0.02300000000000002,
+          "heldout_missed": 0.01064317045451606,
+          "heldout_precision": 0.30530016158880174,
+          "heldout_area": 2.821645956856314,
+          "resplits": 200,
+          "resplit_share_above_alpha": 0.0,
+          "resplit_wilson95": [
+            0.0,
+            0.018846005918320894
+          ],
+          "resplit_mean_missed": 0.0034017231824167815
+        },
+        "0.1": {
+          "threshold": 0.07799999999999996,
+          "heldout_missed": 0.04564293051661684,
+          "heldout_precision": 0.4342467435828896,
+          "heldout_area": 2.0113536016147346,
+          "resplits": 200,
+          "resplit_share_above_alpha": 0.0,
+          "resplit_wilson95": [
+            0.0,
+            0.018846005918320894
+          ],
+          "resplit_mean_missed": 0.014225195888758112
+        },
+        "0.2": {
+          "threshold": 0.10999999999999999,
+          "heldout_missed": 0.0667098766083854,
+          "heldout_precision": 0.4923951355595276,
+          "heldout_area": 1.771075122997351,
+          "resplits": 200,
+          "resplit_share_above_alpha": 0.01,
+          "resplit_wilson95": [
+            0.0027466006037749346,
+            0.03572248519617954
+          ],
+          "resplit_mean_missed": 0.02861594839694301
+        }
+      },
+      "section_rcps_all_sections": {
+        "n_salt_sections": 20,
+        "threshold": 0.0,
+        "calibration_section_mean_missed_at_threshold": 0.0
+      }
+    },
+    "K100_draw0": {
+      "sections": {
+        "finetune": 20,
+        "calibration": 17,
+        "heldout": 13,
+        "calibration_salt": 15,
+        "heldout_salt": 12
+      },
+      "tiles": {
+        "finetune": 51,
+        "calibration": 49,
+        "heldout": 55
+      },
+      "monitor_heldout": {
+        "10": {
+          "contiguous_windows": 46,
+          "contiguous_alarm_rate": 0.06521739130434782,
+          "contiguous_wilson95": [
+            0.02242745446634356,
+            0.17503009103781358
+          ],
+          "random_alarm_rate": 0.008,
+          "random_wilson95": [
+            0.0031152647975077885,
+            0.020387359836901122
+          ],
+          "sections_per_window_mean": 2.782608695652174
+        },
+        "25": {
+          "contiguous_windows": 31,
+          "contiguous_alarm_rate": 0.0,
+          "contiguous_wilson95": [
+            0.0,
+            0.11025900073475385
+          ],
+          "random_alarm_rate": 0.0,
+          "random_wilson95": [
+            0.0,
+            0.007624618530903363
+          ],
+          "sections_per_window_mean": 5.419354838709677
+        }
+      },
+      "delta_sweep": {
+        "0.05": {
+          "threshold": 0.026000000000000023,
+          "heldout_missed": 1.2163674402763586e-05,
+          "heldout_precision": 0.3157129394657057,
+          "heldout_area": 2.9951818273283175,
+          "resplits": 200,
+          "resplit_share_above_alpha": 0.02,
+          "resplit_wilson95": [
+            0.007804300176394188,
+            0.050287865505193874
+          ],
+          "resplit_mean_missed": 0.018774290887171502
+        },
+        "0.1": {
+          "threshold": 0.05699999999999994,
+          "heldout_missed": 0.00017434599977294476,
+          "heldout_precision": 0.37502621534331615,
+          "heldout_area": 2.6033559522877936,
+          "resplits": 200,
+          "resplit_share_above_alpha": 0.025,
+          "resplit_wilson95": [
+            0.010724561470787711,
+            0.05717914415161715
+          ],
+          "resplit_mean_missed": 0.0229588776628898
+        },
+        "0.2": {
+          "threshold": 0.07699999999999996,
+          "heldout_missed": 0.0002554371624580353,
+          "heldout_precision": 0.4054758977941276,
+          "heldout_area": 2.427073435211787,
+          "resplits": 200,
+          "resplit_share_above_alpha": 0.07,
+          "resplit_wilson95": [
+            0.04215178292291873,
+            0.11405578216683726
+          ],
+          "resplit_mean_missed": 0.02744961203982418
+        }
+      },
+      "section_rcps_all_sections": {
+        "n_salt_sections": 20,
+        "threshold": 0.0,
+        "calibration_section_mean_missed_at_threshold": 0.0
+      },
+      "depth_comparison": {
+        "by_offset": {
+          "0": {
+            "n_tiles": 8,
+            "n_salt_tiles": 0,
+            "model": {
+              "threshold": 0.05699999999999994,
+              "missed": null,
+              "precision": 0.0,
+              "area": null,
+              "predicted_share": 0.0206146240234375
+            },
+            "depth_prior": {
+              "threshold": 0.010000000000000009,
+              "missed": null,
+              "precision": 0.0,
+              "area": null,
+              "predicted_share": 0.0
+            }
+          },
+          "77": {
+            "n_tiles": 14,
+            "n_salt_tiles": 6,
+            "model": {
+              "threshold": 0.05699999999999994,
+              "missed": 0.0,
+              "precision": 0.02188507307142338,
+              "area": 43.5703211517165,
+              "predicted_share": 0.17988368443080358
+            },
+            "depth_prior": {
+              "threshold": 0.010000000000000009,
+              "missed": 0.03792870093720473,
+              "precision": 0.024994125939849624,
+              "area": 16.159468438538205,
+              "predicted_share": 0.1484375
+            }
+          },
+          "154": {
+            "n_tiles": 33,
+            "n_salt_tiles": 28,
+            "model": {
+              "threshold": 0.05699999999999994,
+              "missed": 0.00021170585686714722,
+              "precision": 0.4551728748707874,
+              "area": 2.1855900621118014,
+              "predicted_share": 0.3596394856770833
+            },
+            "depth_prior": {
+              "threshold": 0.010000000000000009,
+              "missed": 0.00035533742262052425,
+              "precision": 0.18059773380355276,
+              "area": 4.69501976284585,
+              "predicted_share": 0.90625
+            }
+          }
+        },
+        "model_threshold": 0.05699999999999994,
+        "prior_threshold": 0.010000000000000009,
+        "within_depth_bin_pixel_auroc_mean": 0.9763169287954441,
+        "within_depth_bin_pixel_auroc_range": [
+          0.965213181275388,
+          0.9877388337524663
+        ],
+        "n_bins": 11
+      }
+    },
+    "K100_draw1": {
+      "sections": {
+        "finetune": 15,
+        "calibration": 16,
+        "heldout": 19,
+        "calibration_salt": 11,
+        "heldout_salt": 16
+      },
+      "tiles": {
+        "finetune": 55,
+        "calibration": 49,
+        "heldout": 51
+      },
+      "monitor_heldout": {
+        "10": {
+          "contiguous_windows": 42,
+          "contiguous_alarm_rate": 0.0,
+          "contiguous_wilson95": [
+            0.0,
+            0.08380161250916197
+          ],
+          "random_alarm_rate": 0.016,
+          "random_wilson95": [
+            0.008129155320203278,
+            0.03125147541771118
+          ],
+          "sections_per_window_mean": 3.9523809523809526
+        },
+        "25": {
+          "contiguous_windows": 27,
+          "contiguous_alarm_rate": 0.0,
+          "contiguous_wilson95": [
+            6.938893903907228e-18,
+            0.12455903714463581
+          ],
+          "random_alarm_rate": 0.016,
+          "random_wilson95": [
+            0.008129155320203278,
+            0.03125147541771118
+          ],
+          "sections_per_window_mean": 8.62962962962963
+        }
+      },
+      "delta_sweep": {
+        "0.05": {
+          "threshold": 0.04799999999999993,
+          "heldout_missed": 0.006520988489748545,
+          "heldout_precision": 0.45730032368121776,
+          "heldout_area": 2.0247532270311313,
+          "resplits": 200,
+          "resplit_share_above_alpha": 0.0,
+          "resplit_wilson95": [
+            0.0,
+            0.018846005918320894
+          ],
+          "resplit_mean_missed": 0.010377626452616417
+        },
+        "0.1": {
+          "threshold": 0.050999999999999934,
+          "heldout_missed": 0.006936335716952123,
+          "heldout_precision": 0.46630133563003984,
+          "heldout_area": 1.9852695520121488,
+          "resplits": 200,
+          "resplit_share_above_alpha": 0.0,
+          "resplit_wilson95": [
+            0.0,
+            0.018846005918320894
+          ],
+          "resplit_mean_missed": 0.0216732789964759
+        },
+        "0.2": {
+          "threshold": 0.07599999999999996,
+          "heldout_missed": 0.010725013526134398,
+          "heldout_precision": 0.5248092084356857,
+          "heldout_area": 1.7630504935459377,
+          "resplits": 200,
+          "resplit_share_above_alpha": 0.035,
+          "resplit_wilson95": [
+            0.017055324637357105,
+            0.07047146086668134
+          ],
+          "resplit_mean_missed": 0.030118634904521303
+        }
+      },
+      "section_rcps_all_sections": {
+        "n_salt_sections": 21,
+        "threshold": 0.0,
+        "calibration_section_mean_missed_at_threshold": 0.0
+      },
+      "depth_comparison": {
+        "by_offset": {
+          "0": {
+            "n_tiles": 6,
+            "n_salt_tiles": 0,
+            "model": {
+              "threshold": 0.050999999999999934,
+              "missed": null,
+              "precision": 0.0,
+              "area": null,
+              "predicted_share": 0.014414469401041666
+            },
+            "depth_prior": {
+              "threshold": 0.010000000000000009,
+              "missed": null,
+              "precision": 0.0,
+              "area": null,
+              "predicted_share": 0.0
+            }
+          },
+          "77": {
+            "n_tiles": 8,
+            "n_salt_tiles": 2,
+            "model": {
+              "threshold": 0.050999999999999934,
+              "missed": 0.0,
+              "precision": 0.08857606302861777,
+              "area": 5.890124264224983,
+              "predicted_share": 0.1316986083984375
+            },
+            "depth_prior": {
+              "threshold": 0.010000000000000009,
+              "missed": 0.2119076461892247,
+              "precision": 0.061934621710526314,
+              "area": 3.1811641595814257,
+              "predicted_share": 0.1484375
+            }
+          },
+          "154": {
+            "n_tiles": 37,
+            "n_salt_tiles": 34,
+            "model": {
+              "threshold": 0.050999999999999934,
+              "missed": 0.0073443554650081296,
+              "precision": 0.5012608928484494,
+              "area": 1.9277672371449759,
+              "predicted_share": 0.33884409311655406
+            },
+            "depth_prior": {
+              "threshold": 0.010000000000000009,
+              "missed": 0.0013235209071966833,
+              "precision": 0.18841740447343897,
+              "area": 4.862054685016998,
+              "predicted_share": 0.90625
+            }
+          }
+        },
+        "model_threshold": 0.050999999999999934,
+        "prior_threshold": 0.010000000000000009,
+        "within_depth_bin_pixel_auroc_mean": 0.9722201362273706,
+        "within_depth_bin_pixel_auroc_range": [
+          0.934223933632367,
+          0.9952300200929002
+        ],
+        "n_bins": 11
+      }
+    },
+    "K100_draw2": {
+      "sections": {
+        "finetune": 15,
+        "calibration": 18,
+        "heldout": 17,
+        "calibration_salt": 15,
+        "heldout_salt": 14
+      },
+      "tiles": {
+        "finetune": 49,
+        "calibration": 56,
+        "heldout": 50
+      },
+      "monitor_heldout": {
+        "10": {
+          "contiguous_windows": 41,
+          "contiguous_alarm_rate": 0.12195121951219512,
+          "contiguous_wilson95": [
+            0.053232579973408245,
+            0.25544507648844866
+          ],
+          "random_alarm_rate": 0.008,
+          "random_wilson95": [
+            0.0031152647975077885,
+            0.020387359836901122
+          ],
+          "sections_per_window_mean": 3.5609756097560976
+        },
+        "25": {
+          "contiguous_windows": 26,
+          "contiguous_alarm_rate": 0.0,
+          "contiguous_wilson95": [
+            0.0,
+            0.12873304380462175
+          ],
+          "random_alarm_rate": 0.0,
+          "random_wilson95": [
+            0.0,
+            0.007624618530903363
+          ],
+          "sections_per_window_mean": 7.153846153846154
+        }
+      },
+      "delta_sweep": {
+        "0.05": {
+          "threshold": 0.040999999999999925,
+          "heldout_missed": 0.002240136875150205,
+          "heldout_precision": 0.43018464130410033,
+          "heldout_area": 2.218687182293695,
+          "resplits": 200,
+          "resplit_share_above_alpha": 0.0,
+          "resplit_wilson95": [
+            0.0,
+            0.018846005918320894
+          ],
+          "resplit_mean_missed": 0.012162854990129191
+        },
+        "0.1": {
+          "threshold": 0.09399999999999997,
+          "heldout_missed": 0.007627821776918085,
+          "heldout_precision": 0.5310720320420552,
+          "heldout_area": 1.831219676478946,
+          "resplits": 200,
+          "resplit_share_above_alpha": 0.0,
+          "resplit_wilson95": [
+            0.0,
+            0.018846005918320894
+          ],
+          "resplit_mean_missed": 0.02117589443462453
+        },
+        "0.2": {
+          "threshold": 0.14400000000000002,
+          "heldout_missed": 0.015343542461486446,
+          "heldout_precision": 0.5947531282905999,
+          "heldout_area": 1.6240462233074082,
+          "resplits": 200,
+          "resplit_share_above_alpha": 0.01,
+          "resplit_wilson95": [
+            0.0027466006037749346,
+            0.03572248519617954
+          ],
+          "resplit_mean_missed": 0.032187505967603315
+        }
+      },
+      "section_rcps_all_sections": {
+        "n_salt_sections": 20,
+        "threshold": 0.0,
+        "calibration_section_mean_missed_at_threshold": 0.0
+      },
+      "depth_comparison": {
+        "by_offset": {
+          "0": {
+            "n_tiles": 6,
+            "n_salt_tiles": 0,
+            "model": {
+              "threshold": 0.09399999999999997,
+              "missed": null,
+              "precision": 0.0,
+              "area": null,
+              "predicted_share": 0.007558186848958333
+            },
+            "depth_prior": {
+              "threshold": 0.0,
+              "missed": null,
+              "precision": 0.0,
+              "area": null,
+              "predicted_share": 1.0
+            }
+          },
+          "77": {
+            "n_tiles": 9,
+            "n_salt_tiles": 4,
+            "model": {
+              "threshold": 0.09399999999999997,
+              "missed": 0.0,
+              "precision": 0.08177027256757523,
+              "area": 11.922383922383922,
+              "predicted_share": 0.11967637803819445
+            },
+            "depth_prior": {
+              "threshold": 0.0,
+              "missed": 0.0,
+              "precision": 0.009785970052083334,
+              "area": 45.41649341649342,
+              "predicted_share": 1.0
+            }
+          },
+          "154": {
+            "n_tiles": 35,
+            "n_salt_tiles": 31,
+            "model": {
+              "threshold": 0.09399999999999997,
+              "missed": 0.008612056844907515,
+              "precision": 0.5839597404990501,
+              "area": 1.6756043345373715,
+              "predicted_share": 0.27444719587053573
+            },
+            "depth_prior": {
+              "threshold": 0.0,
+              "missed": 0.0,
+              "precision": 0.1631801060267857,
+              "area": 5.427832517579669,
+              "predicted_share": 1.0
+            }
+          }
+        },
+        "model_threshold": 0.09399999999999997,
+        "prior_threshold": 0.0,
+        "within_depth_bin_pixel_auroc_mean": 0.9641714598907171,
+        "within_depth_bin_pixel_auroc_range": [
+          0.9029980346144493,
+          0.9951114173585511
+        ],
+        "n_bins": 11
+      }
+    }
+  },
+  "hb_min_units_zero_loss_alpha_0.10": {
+    "0.05": 29,
+    "0.1": 22,
+    "0.2": 16
+  },
+  "definitions": "Further CPU analyses (F3 after adaptation, RCPS confidence level, re-splits, workload). No GPU; reads cached outputs only.\n\nParts (run one at a time: python e51_cpu_checks.py <part>; each writes results/cpu_checks_<part>.json):\n  f3        from the e34 re-run per-tile outputs (results/cache/v2_mtl_cnaug_long/f3_blocked_tiles,\n            protocol P, K = 80 / 100, three draws each; the re-run reproduces the published\n            ranges, see results/f3_blocked_rerun_*.json):\n              monitor after adaptation (reference = calibration half, four statistics, KS,\n                  Bonferroni, level 0.01, as e34) on held-out batches of n = 10 / 25 consecutive\n                  tiles in survey order (volume, inline, lateral, depth) against random batches\n              sections per draw (fine-tune / calibration / held-out); RCPS at alpha 0.10 with\n                  delta 0.05 / 0.10 / 0.20: threshold, held-out missed salt and precision, and over\n                  R = 200 block resplits of the non-fine-tuning tiles the share above alpha (Wilson)\n              section-level RCPS with every test-volume inline section not used for fine-tuning\n                  as calibration: number of salt sections, threshold; minimum number of units the\n                  Hoeffding-Bentkus bound needs at zero loss\n              model vs image-blind depth prior (e38 construction) on held-out tiles by depth\n                  offset (0 / 77 / 154): missed salt, precision, area at each one's RCPS threshold;\n                  pixel AUROC of the model within 10-sample depth bins (the prior is constant within\n                  a bin, AUROC 0.5)\n  tgsdelta  on TGS: RCPS alpha 0.10 at delta 0.05 / 0.10 / 0.20, original protocol (validation ->\n            test) and clean protocol (calibration -> test); missed salt with 95% percentile\n            image-bootstrap interval, precision, mAP\n  resplits  clean protocol, models fixed: 1000 random re-splits of the 700 calibration + test images\n            into 300 calibration and 400 test; RCPS and CRC alpha 0.10: share of re-splits with test\n            missed salt above alpha (Wilson), threshold, missed salt, precision (2.5 / 50 / 97.5\n            percentiles); mAP on the first 200 re-splits\n  workload  per 1000 TGS test tiles at the certified threshold (original and clean):\n            tiles with predicted salt, false-salt pixels per tile and per flagged tile; referral of\n            the 10% most uncertain tiles (ensemble entropy): missed salt, false salt and mAP on the\n            accepted 90%; F3 after adaptation (K = 100) per held-out section\n  tgscontig on TGS: clean-protocol test tiles ordered by their TGS depth value; MMD monitor\n            (e42, reference = calibration part) on all windows of 50 consecutive tiles vs random\n            batches; surveys of 20 windows drawn at random starts (two-in-a-row rule)\n  f3counts  F3 tile counts per depth offset, salt and salt-free\nIntervals: Wilson 95% for rates, percentile bootstrap 95% for means.\n"
+}

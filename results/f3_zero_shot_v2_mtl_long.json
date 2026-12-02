@@ -1,0 +1,201 @@
+{
+  "set": "v2_mtl_long",
+  "members": [
+    "mtl_long_seed0",
+    "mtl_long_seed1",
+    "mtl_long_seed2"
+  ],
+  "n_f3_tiles": 588,
+  "n_f3_salt_tiles": 392,
+  "segmentation_calibration": {
+    "deterministic": {
+      "f3": {
+        "kaggle_map": 0.33180272108843534,
+        "iou_salt_tiles": 0.053660539382204164,
+        "ece_pct": 9.813885036641116,
+        "nll": 0.5038584909978145,
+        "brier": 0.1073536930483445,
+        "predicted_salt_share": 0.0116616592926233,
+        "true_salt_share": 0.1299146794948448,
+        "ece_pct_ts": 9.325105711536114,
+        "nll_ts": 0.45753925702265397
+      },
+      "tgs_test": {
+        "kaggle_map": 0.78625,
+        "iou_salt_tiles": 0.7475064292328789,
+        "ece_pct": 1.604267371438399,
+        "nll": 0.1269658197958396,
+        "brier": 0.037164327296283356,
+        "predicted_salt_share": 0.24582077026367188,
+        "true_salt_share": 0.26482330322265624,
+        "ece_pct_ts": 1.60538110314229,
+        "nll_ts": 0.1267387601336723
+      }
+    },
+    "ensemble": {
+      "f3": {
+        "kaggle_map": 0.33656462585034014,
+        "iou_salt_tiles": 0.023879335328514807,
+        "ece_pct": 10.283075639563325,
+        "nll": 0.4805597598820042,
+        "brier": 0.10930019027189117,
+        "predicted_salt_share": 0.0077542674784757655,
+        "true_salt_share": 0.1299146794948448,
+        "ece_pct_ts": 10.262088498823536,
+        "nll_ts": 0.47835471493648823
+      },
+      "tgs_test": {
+        "kaggle_map": 0.8055000000000001,
+        "iou_salt_tiles": 0.7622627596021951,
+        "ece_pct": 1.23120591115172,
+        "nll": 0.11071705812651748,
+        "brier": 0.032881171922558974,
+        "predicted_salt_share": 0.24411590576171874,
+        "true_salt_share": 0.26482330322265624,
+        "ece_pct_ts": 1.2618939928549253,
+        "nll_ts": 0.11076057553399364
+      }
+    }
+  },
+  "shift_detection_auroc": {
+    "maha": 0.5387925170068026,
+    "gda": 0.6976020408163265,
+    "knn": 0.5859247448979592,
+    "amplitude": 0.29602891156462585,
+    "edge_mean": 0.33200680272108846,
+    "ens_mi": 0.48798894557823125,
+    "det_entropy": 0.40842261904761906
+  },
+  "gate_flag_rate": {
+    "f3": {
+      "maha+amplitude": 0.10034013605442177,
+      "gda+amplitude": 0.015306122448979591,
+      "knn+amplitude": 0.0935374149659864
+    },
+    "tgs_test": {
+      "maha+amplitude": 0.125,
+      "gda+amplitude": 0.1125,
+      "knn+amplitude": 0.13
+    }
+  },
+  "conformal": {
+    "tgs_calibrated": {
+      "0.05": {
+        "crc": {
+          "threshold": 0.125,
+          "missed_salt_f3_all": 0.6418512139011137,
+          "missed_salt_f3_eval_volumes": 0.7269327816119547
+        },
+        "rcps": {
+          "threshold": 0.038000000000000034,
+          "missed_salt_f3_all": 0.36394792268890386,
+          "missed_salt_f3_eval_volumes": 0.44523649735066934
+        }
+      },
+      "0.1": {
+        "crc": {
+          "threshold": 0.29300000000000004,
+          "missed_salt_f3_all": 0.86830725150854,
+          "missed_salt_f3_eval_volumes": 0.9012775270284977
+        },
+        "rcps": {
+          "threshold": 0.16100000000000003,
+          "missed_salt_f3_all": 0.7121075075066472,
+          "missed_salt_f3_eval_volumes": 0.7928129758026929
+        }
+      },
+      "0.2": {
+        "crc": {
+          "threshold": 0.6,
+          "missed_salt_f3_all": 0.981160807788497,
+          "missed_salt_f3_eval_volumes": 0.9765903788150893
+        },
+        "rcps": {
+          "threshold": 0.469,
+          "missed_salt_f3_all": 0.957048248149718,
+          "missed_salt_f3_eval_volumes": 0.9598654431098093
+        }
+      }
+    },
+    "f3_recalibrated": {
+      "0.05": {
+        "crc": {
+          "threshold": 0.0010000000000000009,
+          "missed_salt_f3_eval_volumes": 0.08765310195615324,
+          "n_calibration_tiles": 194,
+          "n_eval_tiles": 198
+        },
+        "rcps": {
+          "threshold": 0.0,
+          "missed_salt_f3_eval_volumes": 0.0,
+          "n_calibration_tiles": 194,
+          "n_eval_tiles": 198
+        }
+      },
+      "0.1": {
+        "crc": {
+          "threshold": 0.0050000000000000044,
+          "missed_salt_f3_eval_volumes": 0.20577231347235925,
+          "n_calibration_tiles": 194,
+          "n_eval_tiles": 198
+        },
+        "rcps": {
+          "threshold": 0.0020000000000000018,
+          "missed_salt_f3_eval_volumes": 0.13256628286021246,
+          "n_calibration_tiles": 194,
+          "n_eval_tiles": 198
+        }
+      },
+      "0.2": {
+        "crc": {
+          "threshold": 0.018000000000000016,
+          "missed_salt_f3_eval_volumes": 0.3288375047784427,
+          "n_calibration_tiles": 194,
+          "n_eval_tiles": 198
+        },
+        "rcps": {
+          "threshold": 0.010000000000000009,
+          "missed_salt_f3_eval_volumes": 0.26531798934527323,
+          "n_calibration_tiles": 194,
+          "n_eval_tiles": 198
+        }
+      }
+    }
+  },
+  "referral": {
+    "ens_mi": {
+      "aurc": 0.34947090168800354,
+      "map_at_50": 0.5986394557823129,
+      "map_at_90": 0.3680529300567108
+    },
+    "ens_entropy": {
+      "aurc": 0.3310504543322461,
+      "map_at_50": 0.6462585034013606,
+      "map_at_90": 0.3680529300567108
+    },
+    "random": {
+      "aurc": 0.6735242256903063,
+      "map_at_50": 0.34387755102040807,
+      "map_at_90": 0.34499054820415864
+    }
+  },
+  "pixel_error_auroc_ens_entropy": {
+    "f3": 0.8515338438961841,
+    "tgs_test": 0.9399671138422625
+  },
+  "definitions": "Zero-shot transfer to a real survey: TGS-trained models on Netherlands F3 salt tiles (E7). GPU.\n\nTiles from e20_f3_prepare.py (Zechstein = salt; 101 x 101; one third salt-free), passed\nthrough the same validation transform as the TGS images. All models, calibrators,\nthresholds and gate statistics are fitted on TGS only, except the explicitly\nrecalibrated conformal threshold below.\n  segmentation      Kaggle mAP, IoU on salt tiles (single model = first member; ensemble)\n  calibration       ECE, NLL, Brier raw and with the TGS-validation temperature\n                    (results/calibration_<set>.json)\n  shift detection   image-level AUROC, TGS test (clean) vs F3, of the e17 scores (maha, gda,\n                    knn, amplitude, edge_mean, ens_mi, det_entropy), and the flag rate of the\n                    e17 gates (95th percentile of TGS validation scores)\n  conformal         missed-salt fraction on F3 salt tiles at the ensemble RCPS / CRC thresholds\n                    calibrated on TGS validation; then RCPS / CRC recalibrated on the tiles of\n                    the F3 benchmark's training volume and evaluated on its test1 + test2\n                    volumes (no spatial overlap with the calibration tiles)\n  referral          AURC and mAP of accepted tiles at 50% / 90% coverage, by ensemble MI,\n                    ensemble entropy and random order\n  pixel errors      error-detection AUROC of ensemble entropy, F3 vs TGS test\nLabels are the Zechstein interval, not traced salt boundaries: no boundary metrics.\n",
+  "provenance": {
+    "script": "eval\\e21_f3_zero_shot.py",
+    "timestamp_utc": "2026-10-31T05:28:22+00:00",
+    "git": {
+      "commit": "677c38c170db6723f5e76eb3850b84a5280938e8",
+      "dirty": true
+    },
+    "seed": 0,
+    "python": "3.13.0",
+    "torch": "2.6.0+cu124",
+    "cuda": "12.4",
+    "gpu": "NVIDIA GeForce RTX 4050 Laptop GPU",
+    "tiles": "data_external/f3_facies/tiles/f3_tiles.npz"
+  }
+}

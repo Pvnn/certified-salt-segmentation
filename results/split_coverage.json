@@ -1,0 +1,71 @@
+{
+  "original_split": {
+    "train": {
+      "n": 3240,
+      "counts": [
+        1283,
+        468,
+        746,
+        743
+      ],
+      "shares": [
+        0.396,
+        0.1444,
+        0.2302,
+        0.2293
+      ],
+      "mean_coverage": 0.24503150260020504
+    },
+    "validation": {
+      "n": 360,
+      "counts": [
+        144,
+        49,
+        74,
+        93
+      ],
+      "shares": [
+        0.4,
+        0.1361,
+        0.2056,
+        0.2583
+      ],
+      "mean_coverage": 0.2554548029060332
+    },
+    "test": {
+      "n": 400,
+      "counts": [
+        135,
+        59,
+        111,
+        95
+      ],
+      "shares": [
+        0.3375,
+        0.1475,
+        0.2775,
+        0.2375
+      ],
+      "mean_coverage": 0.26499411822370356
+    }
+  },
+  "classes": [
+    "0",
+    "(0,0.1]",
+    "(0.1,0.5]",
+    ">0.5"
+  ],
+  "provenance": {
+    "script": "eval\\e44_split_coverage.py",
+    "timestamp_utc": "2026-11-13T04:33:59+00:00",
+    "git": {
+      "commit": "677c38c170db6723f5e76eb3850b84a5280938e8",
+      "dirty": true
+    },
+    "seed": 42,
+    "python": "3.13.0",
+    "torch": "2.6.0+cu124",
+    "cuda": "12.4",
+    "gpu": "NVIDIA GeForce RTX 4050 Laptop GPU"
+  }
+}

@@ -1,0 +1,1887 @@
+{
+  "set": "v2_mtl_cnaug_long",
+  "members": [
+    "mtl_cnaug_long_seed0",
+    "mtl_cnaug_long_seed1",
+    "mtl_cnaug_long_seed2"
+  ],
+  "statistics": [
+    "maha",
+    "gda",
+    "knn",
+    "amplitude",
+    "ens_mi",
+    "ens_entropy",
+    "pred_share"
+  ],
+  "batch_sizes": [
+    10,
+    25,
+    50,
+    100
+  ],
+  "n_batches": 500,
+  "false_alarm_level": 0.01,
+  "rcps_alpha": 0.1,
+  "rcps_threshold": 0.21499999999999997,
+  "two_sided_gate_bounds_val": {
+    "q025": {
+      "maha": 4.666468620300293,
+      "gda": -2480.020263671875,
+      "knn": 1.1309981573504047e-06,
+      "amplitude": 0.1676587462425232
+    },
+    "q975": {
+      "maha": 11.379246711730957,
+      "gda": -2404.792724609375,
+      "knn": 1.592189073562622e-05,
+      "amplitude": 2.042015790939331
+    }
+  },
+  "conditions": [
+    {
+      "label": "clean TGS test",
+      "n_tiles": 400,
+      "monitor": {
+        "10": {
+          "alarm_rate": 0.014,
+          "statistic_rate": {
+            "maha": 0.002,
+            "gda": 0.002,
+            "knn": 0.004,
+            "amplitude": 0.004,
+            "ens_mi": 0.004,
+            "ens_entropy": 0.002,
+            "pred_share": 0.002
+          }
+        },
+        "25": {
+          "alarm_rate": 0.012,
+          "statistic_rate": {
+            "maha": 0.002,
+            "gda": 0.002,
+            "knn": 0.002,
+            "amplitude": 0.002,
+            "ens_mi": 0.006,
+            "ens_entropy": 0.0,
+            "pred_share": 0.0
+          }
+        },
+        "50": {
+          "alarm_rate": 0.032,
+          "statistic_rate": {
+            "maha": 0.004,
+            "gda": 0.008,
+            "knn": 0.004,
+            "amplitude": 0.002,
+            "ens_mi": 0.016,
+            "ens_entropy": 0.004,
+            "pred_share": 0.0
+          }
+        },
+        "100": {
+          "alarm_rate": 0.008,
+          "statistic_rate": {
+            "maha": 0.0,
+            "gda": 0.002,
+            "knn": 0.002,
+            "amplitude": 0.0,
+            "ens_mi": 0.006,
+            "ens_entropy": 0.0,
+            "pred_share": 0.0
+          }
+        }
+      },
+      "per_tile_two_sided_gate": {
+        "missed_salt_all": 0.07690040465434705,
+        "maha+amplitude": {
+          "flag_rate": 0.125,
+          "missed_salt_accepted": 0.07098163674043283
+        },
+        "gda+amplitude": {
+          "flag_rate": 0.1075,
+          "missed_salt_accepted": 0.07078761759748978
+        },
+        "knn+amplitude": {
+          "flag_rate": 0.1175,
+          "missed_salt_accepted": 0.0826661198669262
+        }
+      }
+    },
+    {
+      "label": "legacy_band",
+      "n_tiles": 400,
+      "monitor": {
+        "10": {
+          "alarm_rate": 1.0,
+          "statistic_rate": {
+            "maha": 0.06,
+            "gda": 0.074,
+            "knn": 0.03,
+            "amplitude": 1.0,
+            "ens_mi": 0.148,
+            "ens_entropy": 0.08,
+            "pred_share": 0.004
+          }
+        },
+        "25": {
+          "alarm_rate": 1.0,
+          "statistic_rate": {
+            "maha": 0.274,
+            "gda": 0.354,
+            "knn": 0.126,
+            "amplitude": 1.0,
+            "ens_mi": 0.678,
+            "ens_entropy": 0.384,
+            "pred_share": 0.01
+          }
+        },
+        "50": {
+          "alarm_rate": 1.0,
+          "statistic_rate": {
+            "maha": 0.686,
+            "gda": 0.774,
+            "knn": 0.34,
+            "amplitude": 1.0,
+            "ens_mi": 0.996,
+            "ens_entropy": 0.904,
+            "pred_share": 0.002
+          }
+        },
+        "100": {
+          "alarm_rate": 1.0,
+          "statistic_rate": {
+            "maha": 0.988,
+            "gda": 0.998,
+            "knn": 0.8,
+            "amplitude": 1.0,
+            "ens_mi": 1.0,
+            "ens_entropy": 1.0,
+            "pred_share": 0.004
+          }
+        }
+      },
+      "per_tile_two_sided_gate": {
+        "missed_salt_all": 0.07817785649341971,
+        "maha+amplitude": {
+          "flag_rate": 1.0,
+          "missed_salt_accepted": null
+        },
+        "gda+amplitude": {
+          "flag_rate": 1.0,
+          "missed_salt_accepted": null
+        },
+        "knn+amplitude": {
+          "flag_rate": 1.0,
+          "missed_salt_accepted": null
+        }
+      }
+    },
+    {
+      "label": "dead_traces",
+      "n_tiles": 400,
+      "monitor": {
+        "10": {
+          "alarm_rate": 1.0,
+          "statistic_rate": {
+            "maha": 0.022,
+            "gda": 0.02,
+            "knn": 0.014,
+            "amplitude": 1.0,
+            "ens_mi": 0.026,
+            "ens_entropy": 0.014,
+            "pred_share": 0.002
+          }
+        },
+        "25": {
+          "alarm_rate": 1.0,
+          "statistic_rate": {
+            "maha": 0.092,
+            "gda": 0.094,
+            "knn": 0.012,
+            "amplitude": 1.0,
+            "ens_mi": 0.168,
+            "ens_entropy": 0.074,
+            "pred_share": 0.0
+          }
+        },
+        "50": {
+          "alarm_rate": 1.0,
+          "statistic_rate": {
+            "maha": 0.322,
+            "gda": 0.27,
+            "knn": 0.052,
+            "amplitude": 1.0,
+            "ens_mi": 0.564,
+            "ens_entropy": 0.322,
+            "pred_share": 0.004
+          }
+        },
+        "100": {
+          "alarm_rate": 1.0,
+          "statistic_rate": {
+            "maha": 0.788,
+            "gda": 0.694,
+            "knn": 0.166,
+            "amplitude": 1.0,
+            "ens_mi": 0.958,
+            "ens_entropy": 0.73,
+            "pred_share": 0.0
+          }
+        }
+      },
+      "per_tile_two_sided_gate": {
+        "missed_salt_all": 0.06713205351597691,
+        "maha+amplitude": {
+          "flag_rate": 1.0,
+          "missed_salt_accepted": null
+        },
+        "gda+amplitude": {
+          "flag_rate": 1.0,
+          "missed_salt_accepted": null
+        },
+        "knn+amplitude": {
+          "flag_rate": 1.0,
+          "missed_salt_accepted": null
+        }
+      }
+    },
+    {
+      "label": "shadow_zone",
+      "n_tiles": 400,
+      "monitor": {
+        "10": {
+          "alarm_rate": 1.0,
+          "statistic_rate": {
+            "maha": 0.268,
+            "gda": 0.278,
+            "knn": 0.044,
+            "amplitude": 1.0,
+            "ens_mi": 0.056,
+            "ens_entropy": 0.018,
+            "pred_share": 0.0
+          }
+        },
+        "25": {
+          "alarm_rate": 1.0,
+          "statistic_rate": {
+            "maha": 0.798,
+            "gda": 0.832,
+            "knn": 0.408,
+            "amplitude": 1.0,
+            "ens_mi": 0.39,
+            "ens_entropy": 0.146,
+            "pred_share": 0.016
+          }
+        },
+        "50": {
+          "alarm_rate": 1.0,
+          "statistic_rate": {
+            "maha": 0.996,
+            "gda": 0.998,
+            "knn": 0.928,
+            "amplitude": 1.0,
+            "ens_mi": 0.854,
+            "ens_entropy": 0.386,
+            "pred_share": 0.114
+          }
+        },
+        "100": {
+          "alarm_rate": 1.0,
+          "statistic_rate": {
+            "maha": 1.0,
+            "gda": 1.0,
+            "knn": 1.0,
+            "amplitude": 1.0,
+            "ens_mi": 1.0,
+            "ens_entropy": 0.888,
+            "pred_share": 0.466
+          }
+        }
+      },
+      "per_tile_two_sided_gate": {
+        "missed_salt_all": 0.09825048434401126,
+        "maha+amplitude": {
+          "flag_rate": 0.3075,
+          "missed_salt_accepted": 0.09471641557737703
+        },
+        "gda+amplitude": {
+          "flag_rate": 0.3225,
+          "missed_salt_accepted": 0.07756040626624164
+        },
+        "knn+amplitude": {
+          "flag_rate": 0.2675,
+          "missed_salt_accepted": 0.11406393899340808
+        }
+      }
+    },
+    {
+      "label": "footprint",
+      "n_tiles": 400,
+      "monitor": {
+        "10": {
+          "alarm_rate": 0.98,
+          "statistic_rate": {
+            "maha": 0.066,
+            "gda": 0.078,
+            "knn": 0.022,
+            "amplitude": 0.98,
+            "ens_mi": 0.152,
+            "ens_entropy": 0.092,
+            "pred_share": 0.0
+          }
+        },
+        "25": {
+          "alarm_rate": 1.0,
+          "statistic_rate": {
+            "maha": 0.284,
+            "gda": 0.3,
+            "knn": 0.046,
+            "amplitude": 1.0,
+            "ens_mi": 0.572,
+            "ens_entropy": 0.38,
+            "pred_share": 0.0
+          }
+        },
+        "50": {
+          "alarm_rate": 1.0,
+          "statistic_rate": {
+            "maha": 0.696,
+            "gda": 0.694,
+            "knn": 0.132,
+            "amplitude": 1.0,
+            "ens_mi": 0.972,
+            "ens_entropy": 0.896,
+            "pred_share": 0.0
+          }
+        },
+        "100": {
+          "alarm_rate": 1.0,
+          "statistic_rate": {
+            "maha": 0.982,
+            "gda": 0.986,
+            "knn": 0.428,
+            "amplitude": 1.0,
+            "ens_mi": 1.0,
+            "ens_entropy": 1.0,
+            "pred_share": 0.0
+          }
+        }
+      },
+      "per_tile_two_sided_gate": {
+        "missed_salt_all": 0.11056995998091504,
+        "maha+amplitude": {
+          "flag_rate": 0.125,
+          "missed_salt_accepted": 0.121837221030096
+        },
+        "gda+amplitude": {
+          "flag_rate": 0.145,
+          "missed_salt_accepted": 0.11121138149743148
+        },
+        "knn+amplitude": {
+          "flag_rate": 0.12,
+          "missed_salt_accepted": 0.12784062754166456
+        }
+      }
+    },
+    {
+      "label": "coherent_noise",
+      "n_tiles": 400,
+      "monitor": {
+        "10": {
+          "alarm_rate": 0.994,
+          "statistic_rate": {
+            "maha": 0.988,
+            "gda": 0.978,
+            "knn": 0.26,
+            "amplitude": 0.64,
+            "ens_mi": 0.09,
+            "ens_entropy": 0.13,
+            "pred_share": 0.0
+          }
+        },
+        "25": {
+          "alarm_rate": 1.0,
+          "statistic_rate": {
+            "maha": 1.0,
+            "gda": 1.0,
+            "knn": 0.76,
+            "amplitude": 0.998,
+            "ens_mi": 0.386,
+            "ens_entropy": 0.564,
+            "pred_share": 0.0
+          }
+        },
+        "50": {
+          "alarm_rate": 1.0,
+          "statistic_rate": {
+            "maha": 1.0,
+            "gda": 1.0,
+            "knn": 0.996,
+            "amplitude": 1.0,
+            "ens_mi": 0.884,
+            "ens_entropy": 0.956,
+            "pred_share": 0.002
+          }
+        },
+        "100": {
+          "alarm_rate": 1.0,
+          "statistic_rate": {
+            "maha": 1.0,
+            "gda": 1.0,
+            "knn": 1.0,
+            "amplitude": 1.0,
+            "ens_mi": 1.0,
+            "ens_entropy": 1.0,
+            "pred_share": 0.0
+          }
+        }
+      },
+      "per_tile_two_sided_gate": {
+        "missed_salt_all": 0.14234113733654957,
+        "maha+amplitude": {
+          "flag_rate": 0.7375,
+          "missed_salt_accepted": 0.5430420656975041
+        },
+        "gda+amplitude": {
+          "flag_rate": 0.7525,
+          "missed_salt_accepted": 0.5458189731618591
+        },
+        "knn+amplitude": {
+          "flag_rate": 0.2575,
+          "missed_salt_accepted": 0.1957003391078146
+        }
+      }
+    },
+    {
+      "label": "random_noise",
+      "n_tiles": 400,
+      "monitor": {
+        "10": {
+          "alarm_rate": 0.832,
+          "statistic_rate": {
+            "maha": 0.0,
+            "gda": 0.026,
+            "knn": 0.046,
+            "amplitude": 0.522,
+            "ens_mi": 0.472,
+            "ens_entropy": 0.412,
+            "pred_share": 0.0
+          }
+        },
+        "25": {
+          "alarm_rate": 1.0,
+          "statistic_rate": {
+            "maha": 0.0,
+            "gda": 0.128,
+            "knn": 0.226,
+            "amplitude": 0.996,
+            "ens_mi": 0.964,
+            "ens_entropy": 0.93,
+            "pred_share": 0.626
+          }
+        },
+        "50": {
+          "alarm_rate": 1.0,
+          "statistic_rate": {
+            "maha": 0.0,
+            "gda": 0.376,
+            "knn": 0.608,
+            "amplitude": 1.0,
+            "ens_mi": 1.0,
+            "ens_entropy": 1.0,
+            "pred_share": 0.978
+          }
+        },
+        "100": {
+          "alarm_rate": 1.0,
+          "statistic_rate": {
+            "maha": 0.0,
+            "gda": 0.854,
+            "knn": 0.98,
+            "amplitude": 1.0,
+            "ens_mi": 1.0,
+            "ens_entropy": 1.0,
+            "pred_share": 1.0
+          }
+        }
+      },
+      "per_tile_two_sided_gate": {
+        "missed_salt_all": 0.5173366974422156,
+        "maha+amplitude": {
+          "flag_rate": 0.0775,
+          "missed_salt_accepted": 0.543187384965816
+        },
+        "gda+amplitude": {
+          "flag_rate": 0.1075,
+          "missed_salt_accepted": 0.5631076291075918
+        },
+        "knn+amplitude": {
+          "flag_rate": 0.06,
+          "missed_salt_accepted": 0.5339166376151182
+        }
+      }
+    },
+    {
+      "label": "coherent A=0.025 L=5",
+      "n_tiles": 400,
+      "amplitude": 0.025,
+      "wavelength_px": 5,
+      "monitor": {
+        "10": {
+          "alarm_rate": 0.172,
+          "statistic_rate": {
+            "maha": 0.092,
+            "gda": 0.112,
+            "knn": 0.018,
+            "amplitude": 0.004,
+            "ens_mi": 0.036,
+            "ens_entropy": 0.048,
+            "pred_share": 0.0
+          }
+        },
+        "25": {
+          "alarm_rate": 0.478,
+          "statistic_rate": {
+            "maha": 0.25,
+            "gda": 0.372,
+            "knn": 0.034,
+            "amplitude": 0.002,
+            "ens_mi": 0.172,
+            "ens_entropy": 0.194,
+            "pred_share": 0.002
+          }
+        },
+        "50": {
+          "alarm_rate": 0.918,
+          "statistic_rate": {
+            "maha": 0.736,
+            "gda": 0.834,
+            "knn": 0.168,
+            "amplitude": 0.0,
+            "ens_mi": 0.55,
+            "ens_entropy": 0.606,
+            "pred_share": 0.002
+          }
+        },
+        "100": {
+          "alarm_rate": 1.0,
+          "statistic_rate": {
+            "maha": 0.986,
+            "gda": 0.996,
+            "knn": 0.458,
+            "amplitude": 0.0,
+            "ens_mi": 0.924,
+            "ens_entropy": 0.966,
+            "pred_share": 0.0
+          }
+        }
+      },
+      "per_tile_two_sided_gate": {
+        "missed_salt_all": 0.14400581073359142,
+        "maha+amplitude": {
+          "flag_rate": 0.2825,
+          "missed_salt_accepted": 0.2026180222589654
+        },
+        "gda+amplitude": {
+          "flag_rate": 0.2975,
+          "missed_salt_accepted": 0.20070161320012012
+        },
+        "knn+amplitude": {
+          "flag_rate": 0.175,
+          "missed_salt_accepted": 0.17110969890852262
+        }
+      }
+    },
+    {
+      "label": "coherent A=0.05 L=5",
+      "n_tiles": 400,
+      "amplitude": 0.05,
+      "wavelength_px": 5,
+      "monitor": {
+        "10": {
+          "alarm_rate": 0.666,
+          "statistic_rate": {
+            "maha": 0.614,
+            "gda": 0.606,
+            "knn": 0.058,
+            "amplitude": 0.002,
+            "ens_mi": 0.082,
+            "ens_entropy": 0.088,
+            "pred_share": 0.0
+          }
+        },
+        "25": {
+          "alarm_rate": 0.986,
+          "statistic_rate": {
+            "maha": 0.974,
+            "gda": 0.976,
+            "knn": 0.248,
+            "amplitude": 0.002,
+            "ens_mi": 0.334,
+            "ens_entropy": 0.416,
+            "pred_share": 0.0
+          }
+        },
+        "50": {
+          "alarm_rate": 1.0,
+          "statistic_rate": {
+            "maha": 1.0,
+            "gda": 1.0,
+            "knn": 0.538,
+            "amplitude": 0.012,
+            "ens_mi": 0.842,
+            "ens_entropy": 0.866,
+            "pred_share": 0.0
+          }
+        },
+        "100": {
+          "alarm_rate": 1.0,
+          "statistic_rate": {
+            "maha": 1.0,
+            "gda": 1.0,
+            "knn": 0.962,
+            "amplitude": 0.026,
+            "ens_mi": 1.0,
+            "ens_entropy": 1.0,
+            "pred_share": 0.0
+          }
+        }
+      },
+      "per_tile_two_sided_gate": {
+        "missed_salt_all": 0.1272326465719706,
+        "maha+amplitude": {
+          "flag_rate": 0.4725,
+          "missed_salt_accepted": 0.23457000575843995
+        },
+        "gda+amplitude": {
+          "flag_rate": 0.53,
+          "missed_salt_accepted": 0.2742125867657033
+        },
+        "knn+amplitude": {
+          "flag_rate": 0.15,
+          "missed_salt_accepted": 0.14622603971851245
+        }
+      }
+    },
+    {
+      "label": "coherent A=0.1 L=5",
+      "n_tiles": 400,
+      "amplitude": 0.1,
+      "wavelength_px": 5,
+      "monitor": {
+        "10": {
+          "alarm_rate": 1.0,
+          "statistic_rate": {
+            "maha": 0.994,
+            "gda": 0.996,
+            "knn": 0.452,
+            "amplitude": 0.122,
+            "ens_mi": 0.186,
+            "ens_entropy": 0.328,
+            "pred_share": 0.0
+          }
+        },
+        "25": {
+          "alarm_rate": 1.0,
+          "statistic_rate": {
+            "maha": 1.0,
+            "gda": 1.0,
+            "knn": 0.922,
+            "amplitude": 0.53,
+            "ens_mi": 0.706,
+            "ens_entropy": 0.822,
+            "pred_share": 0.002
+          }
+        },
+        "50": {
+          "alarm_rate": 1.0,
+          "statistic_rate": {
+            "maha": 1.0,
+            "gda": 1.0,
+            "knn": 1.0,
+            "amplitude": 0.962,
+            "ens_mi": 1.0,
+            "ens_entropy": 0.998,
+            "pred_share": 0.004
+          }
+        },
+        "100": {
+          "alarm_rate": 1.0,
+          "statistic_rate": {
+            "maha": 1.0,
+            "gda": 1.0,
+            "knn": 1.0,
+            "amplitude": 1.0,
+            "ens_mi": 1.0,
+            "ens_entropy": 1.0,
+            "pred_share": 0.0
+          }
+        }
+      },
+      "per_tile_two_sided_gate": {
+        "missed_salt_all": 0.10888736078985287,
+        "maha+amplitude": {
+          "flag_rate": 0.795,
+          "missed_salt_accepted": 0.3572275245480296
+        },
+        "gda+amplitude": {
+          "flag_rate": 0.8275,
+          "missed_salt_accepted": 0.28225376340487784
+        },
+        "knn+amplitude": {
+          "flag_rate": 0.2775,
+          "missed_salt_accepted": 0.15252146931926147
+        }
+      }
+    },
+    {
+      "label": "coherent A=0.15 L=5",
+      "n_tiles": 400,
+      "amplitude": 0.15,
+      "wavelength_px": 5,
+      "monitor": {
+        "10": {
+          "alarm_rate": 1.0,
+          "statistic_rate": {
+            "maha": 1.0,
+            "gda": 1.0,
+            "knn": 0.832,
+            "amplitude": 0.768,
+            "ens_mi": 0.278,
+            "ens_entropy": 0.672,
+            "pred_share": 0.002
+          }
+        },
+        "25": {
+          "alarm_rate": 1.0,
+          "statistic_rate": {
+            "maha": 1.0,
+            "gda": 1.0,
+            "knn": 1.0,
+            "amplitude": 1.0,
+            "ens_mi": 0.814,
+            "ens_entropy": 0.99,
+            "pred_share": 0.002
+          }
+        },
+        "50": {
+          "alarm_rate": 1.0,
+          "statistic_rate": {
+            "maha": 1.0,
+            "gda": 1.0,
+            "knn": 1.0,
+            "amplitude": 1.0,
+            "ens_mi": 1.0,
+            "ens_entropy": 1.0,
+            "pred_share": 0.002
+          }
+        },
+        "100": {
+          "alarm_rate": 1.0,
+          "statistic_rate": {
+            "maha": 1.0,
+            "gda": 1.0,
+            "knn": 1.0,
+            "amplitude": 1.0,
+            "ens_mi": 1.0,
+            "ens_entropy": 1.0,
+            "pred_share": 0.002
+          }
+        }
+      },
+      "per_tile_two_sided_gate": {
+        "missed_salt_all": 0.10373768160516852,
+        "maha+amplitude": {
+          "flag_rate": 0.96,
+          "missed_salt_accepted": 1.0
+        },
+        "gda+amplitude": {
+          "flag_rate": 0.975,
+          "missed_salt_accepted": 1.0
+        },
+        "knn+amplitude": {
+          "flag_rate": 0.3775,
+          "missed_salt_accepted": 0.16954921650144314
+        }
+      }
+    },
+    {
+      "label": "coherent A=0.2 L=5",
+      "n_tiles": 400,
+      "amplitude": 0.2,
+      "wavelength_px": 5,
+      "monitor": {
+        "10": {
+          "alarm_rate": 1.0,
+          "statistic_rate": {
+            "maha": 1.0,
+            "gda": 1.0,
+            "knn": 0.94,
+            "amplitude": 1.0,
+            "ens_mi": 0.358,
+            "ens_entropy": 0.854,
+            "pred_share": 0.0
+          }
+        },
+        "25": {
+          "alarm_rate": 1.0,
+          "statistic_rate": {
+            "maha": 1.0,
+            "gda": 1.0,
+            "knn": 1.0,
+            "amplitude": 1.0,
+            "ens_mi": 0.928,
+            "ens_entropy": 1.0,
+            "pred_share": 0.004
+          }
+        },
+        "50": {
+          "alarm_rate": 1.0,
+          "statistic_rate": {
+            "maha": 1.0,
+            "gda": 1.0,
+            "knn": 1.0,
+            "amplitude": 1.0,
+            "ens_mi": 1.0,
+            "ens_entropy": 1.0,
+            "pred_share": 0.014
+          }
+        },
+        "100": {
+          "alarm_rate": 1.0,
+          "statistic_rate": {
+            "maha": 1.0,
+            "gda": 1.0,
+            "knn": 1.0,
+            "amplitude": 1.0,
+            "ens_mi": 1.0,
+            "ens_entropy": 1.0,
+            "pred_share": 0.056
+          }
+        }
+      },
+      "per_tile_two_sided_gate": {
+        "missed_salt_all": 0.10182517858394331,
+        "maha+amplitude": {
+          "flag_rate": 1.0,
+          "missed_salt_accepted": null
+        },
+        "gda+amplitude": {
+          "flag_rate": 0.9975,
+          "missed_salt_accepted": null
+        },
+        "knn+amplitude": {
+          "flag_rate": 0.575,
+          "missed_salt_accepted": 0.15873647007036115
+        }
+      }
+    },
+    {
+      "label": "coherent A=0.3 L=5",
+      "n_tiles": 400,
+      "amplitude": 0.3,
+      "wavelength_px": 5,
+      "monitor": {
+        "10": {
+          "alarm_rate": 1.0,
+          "statistic_rate": {
+            "maha": 1.0,
+            "gda": 1.0,
+            "knn": 1.0,
+            "amplitude": 1.0,
+            "ens_mi": 0.476,
+            "ens_entropy": 1.0,
+            "pred_share": 0.0
+          }
+        },
+        "25": {
+          "alarm_rate": 1.0,
+          "statistic_rate": {
+            "maha": 1.0,
+            "gda": 1.0,
+            "knn": 1.0,
+            "amplitude": 1.0,
+            "ens_mi": 0.97,
+            "ens_entropy": 1.0,
+            "pred_share": 0.614
+          }
+        },
+        "50": {
+          "alarm_rate": 1.0,
+          "statistic_rate": {
+            "maha": 1.0,
+            "gda": 1.0,
+            "knn": 1.0,
+            "amplitude": 1.0,
+            "ens_mi": 1.0,
+            "ens_entropy": 1.0,
+            "pred_share": 0.99
+          }
+        },
+        "100": {
+          "alarm_rate": 1.0,
+          "statistic_rate": {
+            "maha": 1.0,
+            "gda": 1.0,
+            "knn": 1.0,
+            "amplitude": 1.0,
+            "ens_mi": 1.0,
+            "ens_entropy": 1.0,
+            "pred_share": 1.0
+          }
+        }
+      },
+      "per_tile_two_sided_gate": {
+        "missed_salt_all": 0.2755131263467978,
+        "maha+amplitude": {
+          "flag_rate": 1.0,
+          "missed_salt_accepted": null
+        },
+        "gda+amplitude": {
+          "flag_rate": 1.0,
+          "missed_salt_accepted": null
+        },
+        "knn+amplitude": {
+          "flag_rate": 0.8825,
+          "missed_salt_accepted": 0.27513655213644206
+        }
+      }
+    },
+    {
+      "label": "coherent A=0.025 L=10",
+      "n_tiles": 400,
+      "amplitude": 0.025,
+      "wavelength_px": 10,
+      "monitor": {
+        "10": {
+          "alarm_rate": 0.046,
+          "statistic_rate": {
+            "maha": 0.02,
+            "gda": 0.036,
+            "knn": 0.012,
+            "amplitude": 0.002,
+            "ens_mi": 0.006,
+            "ens_entropy": 0.002,
+            "pred_share": 0.0
+          }
+        },
+        "25": {
+          "alarm_rate": 0.184,
+          "statistic_rate": {
+            "maha": 0.072,
+            "gda": 0.146,
+            "knn": 0.012,
+            "amplitude": 0.0,
+            "ens_mi": 0.04,
+            "ens_entropy": 0.022,
+            "pred_share": 0.0
+          }
+        },
+        "50": {
+          "alarm_rate": 0.458,
+          "statistic_rate": {
+            "maha": 0.218,
+            "gda": 0.426,
+            "knn": 0.032,
+            "amplitude": 0.0,
+            "ens_mi": 0.08,
+            "ens_entropy": 0.048,
+            "pred_share": 0.0
+          }
+        },
+        "100": {
+          "alarm_rate": 0.892,
+          "statistic_rate": {
+            "maha": 0.562,
+            "gda": 0.884,
+            "knn": 0.074,
+            "amplitude": 0.0,
+            "ens_mi": 0.214,
+            "ens_entropy": 0.128,
+            "pred_share": 0.0
+          }
+        }
+      },
+      "per_tile_two_sided_gate": {
+        "missed_salt_all": 0.14978911720258942,
+        "maha+amplitude": {
+          "flag_rate": 0.2325,
+          "missed_salt_accepted": 0.1774248513709776
+        },
+        "gda+amplitude": {
+          "flag_rate": 0.24,
+          "missed_salt_accepted": 0.18783455453551065
+        },
+        "knn+amplitude": {
+          "flag_rate": 0.1725,
+          "missed_salt_accepted": 0.18099022660556635
+        }
+      }
+    },
+    {
+      "label": "coherent A=0.05 L=10",
+      "n_tiles": 400,
+      "amplitude": 0.05,
+      "wavelength_px": 10,
+      "monitor": {
+        "10": {
+          "alarm_rate": 0.148,
+          "statistic_rate": {
+            "maha": 0.104,
+            "gda": 0.134,
+            "knn": 0.018,
+            "amplitude": 0.0,
+            "ens_mi": 0.012,
+            "ens_entropy": 0.006,
+            "pred_share": 0.002
+          }
+        },
+        "25": {
+          "alarm_rate": 0.44,
+          "statistic_rate": {
+            "maha": 0.328,
+            "gda": 0.402,
+            "knn": 0.03,
+            "amplitude": 0.006,
+            "ens_mi": 0.046,
+            "ens_entropy": 0.048,
+            "pred_share": 0.0
+          }
+        },
+        "50": {
+          "alarm_rate": 0.894,
+          "statistic_rate": {
+            "maha": 0.79,
+            "gda": 0.878,
+            "knn": 0.08,
+            "amplitude": 0.002,
+            "ens_mi": 0.114,
+            "ens_entropy": 0.116,
+            "pred_share": 0.0
+          }
+        },
+        "100": {
+          "alarm_rate": 1.0,
+          "statistic_rate": {
+            "maha": 1.0,
+            "gda": 1.0,
+            "knn": 0.288,
+            "amplitude": 0.004,
+            "ens_mi": 0.384,
+            "ens_entropy": 0.264,
+            "pred_share": 0.0
+          }
+        }
+      },
+      "per_tile_two_sided_gate": {
+        "missed_salt_all": 0.1540162926074466,
+        "maha+amplitude": {
+          "flag_rate": 0.2825,
+          "missed_salt_accepted": 0.2027186031958911
+        },
+        "gda+amplitude": {
+          "flag_rate": 0.2875,
+          "missed_salt_accepted": 0.20932561833433105
+        },
+        "knn+amplitude": {
+          "flag_rate": 0.17,
+          "missed_salt_accepted": 0.1902806671665101
+        }
+      }
+    },
+    {
+      "label": "coherent A=0.1 L=10",
+      "n_tiles": 400,
+      "amplitude": 0.1,
+      "wavelength_px": 10,
+      "monitor": {
+        "10": {
+          "alarm_rate": 0.74,
+          "statistic_rate": {
+            "maha": 0.686,
+            "gda": 0.632,
+            "knn": 0.084,
+            "amplitude": 0.048,
+            "ens_mi": 0.032,
+            "ens_entropy": 0.036,
+            "pred_share": 0.0
+          }
+        },
+        "25": {
+          "alarm_rate": 1.0,
+          "statistic_rate": {
+            "maha": 0.996,
+            "gda": 0.992,
+            "knn": 0.242,
+            "amplitude": 0.424,
+            "ens_mi": 0.14,
+            "ens_entropy": 0.158,
+            "pred_share": 0.0
+          }
+        },
+        "50": {
+          "alarm_rate": 1.0,
+          "statistic_rate": {
+            "maha": 1.0,
+            "gda": 1.0,
+            "knn": 0.662,
+            "amplitude": 0.908,
+            "ens_mi": 0.478,
+            "ens_entropy": 0.55,
+            "pred_share": 0.0
+          }
+        },
+        "100": {
+          "alarm_rate": 1.0,
+          "statistic_rate": {
+            "maha": 1.0,
+            "gda": 1.0,
+            "knn": 0.992,
+            "amplitude": 1.0,
+            "ens_mi": 0.922,
+            "ens_entropy": 0.948,
+            "pred_share": 0.0
+          }
+        }
+      },
+      "per_tile_two_sided_gate": {
+        "missed_salt_all": 0.15206402748939546,
+        "maha+amplitude": {
+          "flag_rate": 0.5175,
+          "missed_salt_accepted": 0.35176598814710613
+        },
+        "gda+amplitude": {
+          "flag_rate": 0.5175,
+          "missed_salt_accepted": 0.3363101001177099
+        },
+        "knn+amplitude": {
+          "flag_rate": 0.195,
+          "missed_salt_accepted": 0.19912985079815917
+        }
+      }
+    },
+    {
+      "label": "coherent A=0.15 L=10",
+      "n_tiles": 400,
+      "amplitude": 0.15,
+      "wavelength_px": 10,
+      "monitor": {
+        "10": {
+          "alarm_rate": 1.0,
+          "statistic_rate": {
+            "maha": 0.998,
+            "gda": 0.982,
+            "knn": 0.27,
+            "amplitude": 0.63,
+            "ens_mi": 0.066,
+            "ens_entropy": 0.11,
+            "pred_share": 0.0
+          }
+        },
+        "25": {
+          "alarm_rate": 1.0,
+          "statistic_rate": {
+            "maha": 1.0,
+            "gda": 1.0,
+            "knn": 0.676,
+            "amplitude": 1.0,
+            "ens_mi": 0.352,
+            "ens_entropy": 0.508,
+            "pred_share": 0.0
+          }
+        },
+        "50": {
+          "alarm_rate": 1.0,
+          "statistic_rate": {
+            "maha": 1.0,
+            "gda": 1.0,
+            "knn": 0.972,
+            "amplitude": 1.0,
+            "ens_mi": 0.886,
+            "ens_entropy": 0.926,
+            "pred_share": 0.0
+          }
+        },
+        "100": {
+          "alarm_rate": 1.0,
+          "statistic_rate": {
+            "maha": 1.0,
+            "gda": 1.0,
+            "knn": 1.0,
+            "amplitude": 1.0,
+            "ens_mi": 1.0,
+            "ens_entropy": 1.0,
+            "pred_share": 0.0
+          }
+        }
+      },
+      "per_tile_two_sided_gate": {
+        "missed_salt_all": 0.14495905868909273,
+        "maha+amplitude": {
+          "flag_rate": 0.73,
+          "missed_salt_accepted": 0.4416543730808286
+        },
+        "gda+amplitude": {
+          "flag_rate": 0.735,
+          "missed_salt_accepted": 0.43119816685869694
+        },
+        "knn+amplitude": {
+          "flag_rate": 0.255,
+          "missed_salt_accepted": 0.19873177325608385
+        }
+      }
+    },
+    {
+      "label": "coherent A=0.2 L=10",
+      "n_tiles": 400,
+      "amplitude": 0.2,
+      "wavelength_px": 10,
+      "monitor": {
+        "10": {
+          "alarm_rate": 1.0,
+          "statistic_rate": {
+            "maha": 1.0,
+            "gda": 1.0,
+            "knn": 0.608,
+            "amplitude": 0.998,
+            "ens_mi": 0.23,
+            "ens_entropy": 0.326,
+            "pred_share": 0.002
+          }
+        },
+        "25": {
+          "alarm_rate": 1.0,
+          "statistic_rate": {
+            "maha": 1.0,
+            "gda": 1.0,
+            "knn": 0.986,
+            "amplitude": 1.0,
+            "ens_mi": 0.78,
+            "ens_entropy": 0.824,
+            "pred_share": 0.0
+          }
+        },
+        "50": {
+          "alarm_rate": 1.0,
+          "statistic_rate": {
+            "maha": 1.0,
+            "gda": 1.0,
+            "knn": 1.0,
+            "amplitude": 1.0,
+            "ens_mi": 0.996,
+            "ens_entropy": 1.0,
+            "pred_share": 0.004
+          }
+        },
+        "100": {
+          "alarm_rate": 1.0,
+          "statistic_rate": {
+            "maha": 1.0,
+            "gda": 1.0,
+            "knn": 1.0,
+            "amplitude": 1.0,
+            "ens_mi": 1.0,
+            "ens_entropy": 1.0,
+            "pred_share": 0.008
+          }
+        }
+      },
+      "per_tile_two_sided_gate": {
+        "missed_salt_all": 0.16974661896823828,
+        "maha+amplitude": {
+          "flag_rate": 0.8875,
+          "missed_salt_accepted": 0.8817609489778032
+        },
+        "gda+amplitude": {
+          "flag_rate": 0.915,
+          "missed_salt_accepted": 0.7125909113573696
+        },
+        "knn+amplitude": {
+          "flag_rate": 0.3625,
+          "missed_salt_accepted": 0.2721309487024398
+        }
+      }
+    },
+    {
+      "label": "coherent A=0.3 L=10",
+      "n_tiles": 400,
+      "amplitude": 0.3,
+      "wavelength_px": 10,
+      "monitor": {
+        "10": {
+          "alarm_rate": 1.0,
+          "statistic_rate": {
+            "maha": 1.0,
+            "gda": 1.0,
+            "knn": 1.0,
+            "amplitude": 1.0,
+            "ens_mi": 0.948,
+            "ens_entropy": 0.924,
+            "pred_share": 0.0
+          }
+        },
+        "25": {
+          "alarm_rate": 1.0,
+          "statistic_rate": {
+            "maha": 1.0,
+            "gda": 1.0,
+            "knn": 1.0,
+            "amplitude": 1.0,
+            "ens_mi": 1.0,
+            "ens_entropy": 1.0,
+            "pred_share": 0.09
+          }
+        },
+        "50": {
+          "alarm_rate": 1.0,
+          "statistic_rate": {
+            "maha": 1.0,
+            "gda": 1.0,
+            "knn": 1.0,
+            "amplitude": 1.0,
+            "ens_mi": 1.0,
+            "ens_entropy": 1.0,
+            "pred_share": 0.418
+          }
+        },
+        "100": {
+          "alarm_rate": 1.0,
+          "statistic_rate": {
+            "maha": 1.0,
+            "gda": 1.0,
+            "knn": 1.0,
+            "amplitude": 1.0,
+            "ens_mi": 1.0,
+            "ens_entropy": 1.0,
+            "pred_share": 0.898
+          }
+        }
+      },
+      "per_tile_two_sided_gate": {
+        "missed_salt_all": 0.28138470996974496,
+        "maha+amplitude": {
+          "flag_rate": 1.0,
+          "missed_salt_accepted": null
+        },
+        "gda+amplitude": {
+          "flag_rate": 1.0,
+          "missed_salt_accepted": null
+        },
+        "knn+amplitude": {
+          "flag_rate": 0.755,
+          "missed_salt_accepted": 0.5228496376374202
+        }
+      }
+    },
+    {
+      "label": "coherent A=0.025 L=20",
+      "n_tiles": 400,
+      "amplitude": 0.025,
+      "wavelength_px": 20,
+      "monitor": {
+        "10": {
+          "alarm_rate": 0.008,
+          "statistic_rate": {
+            "maha": 0.004,
+            "gda": 0.002,
+            "knn": 0.002,
+            "amplitude": 0.0,
+            "ens_mi": 0.002,
+            "ens_entropy": 0.002,
+            "pred_share": 0.0
+          }
+        },
+        "25": {
+          "alarm_rate": 0.004,
+          "statistic_rate": {
+            "maha": 0.0,
+            "gda": 0.004,
+            "knn": 0.002,
+            "amplitude": 0.0,
+            "ens_mi": 0.0,
+            "ens_entropy": 0.0,
+            "pred_share": 0.0
+          }
+        },
+        "50": {
+          "alarm_rate": 0.01,
+          "statistic_rate": {
+            "maha": 0.0,
+            "gda": 0.004,
+            "knn": 0.0,
+            "amplitude": 0.0,
+            "ens_mi": 0.006,
+            "ens_entropy": 0.0,
+            "pred_share": 0.0
+          }
+        },
+        "100": {
+          "alarm_rate": 0.012,
+          "statistic_rate": {
+            "maha": 0.0,
+            "gda": 0.0,
+            "knn": 0.002,
+            "amplitude": 0.0,
+            "ens_mi": 0.01,
+            "ens_entropy": 0.0,
+            "pred_share": 0.0
+          }
+        }
+      },
+      "per_tile_two_sided_gate": {
+        "missed_salt_all": 0.08275515085541678,
+        "maha+amplitude": {
+          "flag_rate": 0.105,
+          "missed_salt_accepted": 0.0784624770420703
+        },
+        "gda+amplitude": {
+          "flag_rate": 0.0875,
+          "missed_salt_accepted": 0.07394530698964213
+        },
+        "knn+amplitude": {
+          "flag_rate": 0.095,
+          "missed_salt_accepted": 0.08585422235239283
+        }
+      }
+    },
+    {
+      "label": "coherent A=0.05 L=20",
+      "n_tiles": 400,
+      "amplitude": 0.05,
+      "wavelength_px": 20,
+      "monitor": {
+        "10": {
+          "alarm_rate": 0.012,
+          "statistic_rate": {
+            "maha": 0.004,
+            "gda": 0.0,
+            "knn": 0.004,
+            "amplitude": 0.0,
+            "ens_mi": 0.004,
+            "ens_entropy": 0.002,
+            "pred_share": 0.0
+          }
+        },
+        "25": {
+          "alarm_rate": 0.004,
+          "statistic_rate": {
+            "maha": 0.0,
+            "gda": 0.0,
+            "knn": 0.002,
+            "amplitude": 0.0,
+            "ens_mi": 0.002,
+            "ens_entropy": 0.0,
+            "pred_share": 0.0
+          }
+        },
+        "50": {
+          "alarm_rate": 0.018,
+          "statistic_rate": {
+            "maha": 0.002,
+            "gda": 0.004,
+            "knn": 0.012,
+            "amplitude": 0.002,
+            "ens_mi": 0.004,
+            "ens_entropy": 0.0,
+            "pred_share": 0.0
+          }
+        },
+        "100": {
+          "alarm_rate": 0.008,
+          "statistic_rate": {
+            "maha": 0.0,
+            "gda": 0.002,
+            "knn": 0.0,
+            "amplitude": 0.0,
+            "ens_mi": 0.006,
+            "ens_entropy": 0.0,
+            "pred_share": 0.0
+          }
+        }
+      },
+      "per_tile_two_sided_gate": {
+        "missed_salt_all": 0.08266179675194137,
+        "maha+amplitude": {
+          "flag_rate": 0.0925,
+          "missed_salt_accepted": 0.07767347314906281
+        },
+        "gda+amplitude": {
+          "flag_rate": 0.065,
+          "missed_salt_accepted": 0.07432511090915582
+        },
+        "knn+amplitude": {
+          "flag_rate": 0.07,
+          "missed_salt_accepted": 0.08227886021532567
+        }
+      }
+    },
+    {
+      "label": "coherent A=0.1 L=20",
+      "n_tiles": 400,
+      "amplitude": 0.1,
+      "wavelength_px": 20,
+      "monitor": {
+        "10": {
+          "alarm_rate": 0.036,
+          "statistic_rate": {
+            "maha": 0.004,
+            "gda": 0.002,
+            "knn": 0.0,
+            "amplitude": 0.028,
+            "ens_mi": 0.004,
+            "ens_entropy": 0.002,
+            "pred_share": 0.0
+          }
+        },
+        "25": {
+          "alarm_rate": 0.16,
+          "statistic_rate": {
+            "maha": 0.002,
+            "gda": 0.006,
+            "knn": 0.0,
+            "amplitude": 0.15,
+            "ens_mi": 0.004,
+            "ens_entropy": 0.002,
+            "pred_share": 0.0
+          }
+        },
+        "50": {
+          "alarm_rate": 0.642,
+          "statistic_rate": {
+            "maha": 0.002,
+            "gda": 0.016,
+            "knn": 0.0,
+            "amplitude": 0.63,
+            "ens_mi": 0.002,
+            "ens_entropy": 0.002,
+            "pred_share": 0.0
+          }
+        },
+        "100": {
+          "alarm_rate": 0.996,
+          "statistic_rate": {
+            "maha": 0.0,
+            "gda": 0.0,
+            "knn": 0.0,
+            "amplitude": 0.996,
+            "ens_mi": 0.002,
+            "ens_entropy": 0.002,
+            "pred_share": 0.0
+          }
+        }
+      },
+      "per_tile_two_sided_gate": {
+        "missed_salt_all": 0.0940393150396693,
+        "maha+amplitude": {
+          "flag_rate": 0.08,
+          "missed_salt_accepted": 0.09307419970233928
+        },
+        "gda+amplitude": {
+          "flag_rate": 0.07,
+          "missed_salt_accepted": 0.09271344699031471
+        },
+        "knn+amplitude": {
+          "flag_rate": 0.0675,
+          "missed_salt_accepted": 0.09434195221060639
+        }
+      }
+    },
+    {
+      "label": "coherent A=0.15 L=20",
+      "n_tiles": 400,
+      "amplitude": 0.15,
+      "wavelength_px": 20,
+      "monitor": {
+        "10": {
+          "alarm_rate": 0.284,
+          "statistic_rate": {
+            "maha": 0.018,
+            "gda": 0.02,
+            "knn": 0.002,
+            "amplitude": 0.258,
+            "ens_mi": 0.004,
+            "ens_entropy": 0.004,
+            "pred_share": 0.0
+          }
+        },
+        "25": {
+          "alarm_rate": 0.9,
+          "statistic_rate": {
+            "maha": 0.026,
+            "gda": 0.054,
+            "knn": 0.002,
+            "amplitude": 0.886,
+            "ens_mi": 0.02,
+            "ens_entropy": 0.018,
+            "pred_share": 0.0
+          }
+        },
+        "50": {
+          "alarm_rate": 1.0,
+          "statistic_rate": {
+            "maha": 0.066,
+            "gda": 0.136,
+            "knn": 0.004,
+            "amplitude": 1.0,
+            "ens_mi": 0.056,
+            "ens_entropy": 0.038,
+            "pred_share": 0.002
+          }
+        },
+        "100": {
+          "alarm_rate": 1.0,
+          "statistic_rate": {
+            "maha": 0.166,
+            "gda": 0.394,
+            "knn": 0.002,
+            "amplitude": 1.0,
+            "ens_mi": 0.17,
+            "ens_entropy": 0.1,
+            "pred_share": 0.0
+          }
+        }
+      },
+      "per_tile_two_sided_gate": {
+        "missed_salt_all": 0.10781525296140693,
+        "maha+amplitude": {
+          "flag_rate": 0.115,
+          "missed_salt_accepted": 0.11028059719110696
+        },
+        "gda+amplitude": {
+          "flag_rate": 0.1075,
+          "missed_salt_accepted": 0.11116647851241308
+        },
+        "knn+amplitude": {
+          "flag_rate": 0.085,
+          "missed_salt_accepted": 0.10897239489117118
+        }
+      }
+    },
+    {
+      "label": "coherent A=0.2 L=20",
+      "n_tiles": 400,
+      "amplitude": 0.2,
+      "wavelength_px": 20,
+      "monitor": {
+        "10": {
+          "alarm_rate": 0.724,
+          "statistic_rate": {
+            "maha": 0.058,
+            "gda": 0.058,
+            "knn": 0.004,
+            "amplitude": 0.694,
+            "ens_mi": 0.008,
+            "ens_entropy": 0.006,
+            "pred_share": 0.002
+          }
+        },
+        "25": {
+          "alarm_rate": 1.0,
+          "statistic_rate": {
+            "maha": 0.152,
+            "gda": 0.224,
+            "knn": 0.012,
+            "amplitude": 1.0,
+            "ens_mi": 0.07,
+            "ens_entropy": 0.07,
+            "pred_share": 0.0
+          }
+        },
+        "50": {
+          "alarm_rate": 1.0,
+          "statistic_rate": {
+            "maha": 0.482,
+            "gda": 0.564,
+            "knn": 0.01,
+            "amplitude": 1.0,
+            "ens_mi": 0.262,
+            "ens_entropy": 0.212,
+            "pred_share": 0.0
+          }
+        },
+        "100": {
+          "alarm_rate": 1.0,
+          "statistic_rate": {
+            "maha": 0.896,
+            "gda": 0.962,
+            "knn": 0.032,
+            "amplitude": 1.0,
+            "ens_mi": 0.694,
+            "ens_entropy": 0.65,
+            "pred_share": 0.0
+          }
+        }
+      },
+      "per_tile_two_sided_gate": {
+        "missed_salt_all": 0.10347492585654552,
+        "maha+amplitude": {
+          "flag_rate": 0.185,
+          "missed_salt_accepted": 0.11000123943236448
+        },
+        "gda+amplitude": {
+          "flag_rate": 0.2,
+          "missed_salt_accepted": 0.1150966881623965
+        },
+        "knn+amplitude": {
+          "flag_rate": 0.1225,
+          "missed_salt_accepted": 0.10098035628656682
+        }
+      }
+    },
+    {
+      "label": "coherent A=0.3 L=20",
+      "n_tiles": 400,
+      "amplitude": 0.3,
+      "wavelength_px": 20,
+      "monitor": {
+        "10": {
+          "alarm_rate": 1.0,
+          "statistic_rate": {
+            "maha": 0.512,
+            "gda": 0.388,
+            "knn": 0.04,
+            "amplitude": 1.0,
+            "ens_mi": 0.22,
+            "ens_entropy": 0.17,
+            "pred_share": 0.0
+          }
+        },
+        "25": {
+          "alarm_rate": 1.0,
+          "statistic_rate": {
+            "maha": 0.962,
+            "gda": 0.876,
+            "knn": 0.096,
+            "amplitude": 1.0,
+            "ens_mi": 0.778,
+            "ens_entropy": 0.684,
+            "pred_share": 0.0
+          }
+        },
+        "50": {
+          "alarm_rate": 1.0,
+          "statistic_rate": {
+            "maha": 1.0,
+            "gda": 1.0,
+            "knn": 0.312,
+            "amplitude": 1.0,
+            "ens_mi": 0.998,
+            "ens_entropy": 0.998,
+            "pred_share": 0.0
+          }
+        },
+        "100": {
+          "alarm_rate": 1.0,
+          "statistic_rate": {
+            "maha": 1.0,
+            "gda": 1.0,
+            "knn": 0.74,
+            "amplitude": 1.0,
+            "ens_mi": 1.0,
+            "ens_entropy": 1.0,
+            "pred_share": 0.0
+          }
+        }
+      },
+      "per_tile_two_sided_gate": {
+        "missed_salt_all": 0.15619179852939585,
+        "maha+amplitude": {
+          "flag_rate": 0.47,
+          "missed_salt_accepted": 0.23189478693864596
+        },
+        "gda+amplitude": {
+          "flag_rate": 0.49,
+          "missed_salt_accepted": 0.25004331744098646
+        },
+        "knn+amplitude": {
+          "flag_rate": 0.3525,
+          "missed_salt_accepted": 0.18804736710379666
+        }
+      }
+    },
+    {
+      "label": "F3 (all tiles)",
+      "n_tiles": 588,
+      "monitor": {
+        "10": {
+          "alarm_rate": 0.234,
+          "statistic_rate": {
+            "maha": 0.086,
+            "gda": 0.042,
+            "knn": 0.0,
+            "amplitude": 0.136,
+            "ens_mi": 0.014,
+            "ens_entropy": 0.0,
+            "pred_share": 0.0
+          }
+        },
+        "25": {
+          "alarm_rate": 1.0,
+          "statistic_rate": {
+            "maha": 0.292,
+            "gda": 0.126,
+            "knn": 0.0,
+            "amplitude": 0.468,
+            "ens_mi": 0.1,
+            "ens_entropy": 0.006,
+            "pred_share": 0.996
+          }
+        },
+        "50": {
+          "alarm_rate": 1.0,
+          "statistic_rate": {
+            "maha": 0.75,
+            "gda": 0.396,
+            "knn": 0.0,
+            "amplitude": 0.862,
+            "ens_mi": 0.344,
+            "ens_entropy": 0.002,
+            "pred_share": 1.0
+          }
+        },
+        "100": {
+          "alarm_rate": 1.0,
+          "statistic_rate": {
+            "maha": 0.99,
+            "gda": 0.822,
+            "knn": 0.026,
+            "amplitude": 0.998,
+            "ens_mi": 0.816,
+            "ens_entropy": 0.004,
+            "pred_share": 1.0
+          }
+        }
+      },
+      "per_tile_two_sided_gate": {
+        "missed_salt_all": 0.7726847954190593,
+        "maha+amplitude": {
+          "flag_rate": 0.15136054421768708,
+          "missed_salt_accepted": 0.7729102111794811
+        },
+        "gda+amplitude": {
+          "flag_rate": 0.16156462585034015,
+          "missed_salt_accepted": 0.771057362343058
+        },
+        "knn+amplitude": {
+          "flag_rate": 0.047619047619047616,
+          "missed_salt_accepted": 0.7738382932515433
+        }
+      }
+    }
+  ],
+  "definitions": "Survey-level shift monitor (framework item F9). GPU feature pass, then CPU.\n\nDesign fixed before any result. A per-tile gate (e17) misses\nshifts that make tiles look MORE typical; a survey is a batch of tiles, and a two-sample\ntest of the batch against clean reference tiles is two-sided and pools evidence.\n  reference   the 360 clean TGS validation tiles\n  statistics  per tile, label-free: maha, gda, knn (encoder feature, e17 densities fitted on\n              the clean training split), amplitude (column unevenness, e17), ens_mi,\n              ens_entropy (image means), pred_share (share of pixels with ensemble P >= 0.5)\n  test        two-sided two-sample Kolmogorov-Smirnov test per statistic (asymptotic p);\n              alarm if min p x 7 < 0.01 (Bonferroni)\n  batches     n = 10, 25, 50, 100 tiles without replacement, B = 500 per condition, seed 0\n  conditions  clean TGS test (false-alarm rate); the 6 e07 perturbations and the e17\n              coherent-noise sweep on the TGS test tiles, same seeds as e17 (power); F3, all\n              588 tiles (power)\nSecondary, per tile (exploratory, motivated by e17): two-sided gate, flag a tile if the\nfeature score or the amplitude score lies outside the central 95% of its validation scores;\nflag rate and ensemble RCPS (alpha 0.10) missed salt on the accepted salt tiles.\n",
+  "provenance": {
+    "script": "eval\\e27_survey_monitor.py",
+    "timestamp_utc": "2026-10-31T14:39:06+00:00",
+    "git": {
+      "commit": "677c38c170db6723f5e76eb3850b84a5280938e8",
+      "dirty": true
+    },
+    "seed": 0,
+    "python": "3.13.0",
+    "torch": "2.6.0+cu124",
+    "cuda": "12.4",
+    "gpu": "NVIDIA GeForce RTX 4050 Laptop GPU"
+  }
+}

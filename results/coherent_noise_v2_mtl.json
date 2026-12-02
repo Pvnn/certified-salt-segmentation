@@ -1,0 +1,575 @@
+{
+  "definitions": "Coherent-noise severity sweep: segmentation, calibration and uncertainty vs severity.\n\nDipping coherent noise is added to the raw grey-scale test image in [0, 1]:\n  raw' = clip(raw + A * sin(2 pi (x sin(dip) + y cos(dip)) / L + phase), 0, 1)\nwith dip ~ U(20, 60) degrees and phase ~ U(0, 2 pi) per image (seeded), amplitude\nA in AMPLITUDES and wavelength L in WAVELENGTHS (pixels). A = 0 is the clean image.\nFor each setting, on the test split:\n  * Kaggle mAP of the deterministic model and of the ensemble\n  * ECE and NLL of deterministic and ensemble probabilities, raw and after the\n    temperature fitted on clean validation data (calibration under shift)\n  * mean uncertainty over the image (bits): deterministic entropy, ensemble MI,\n    MC-dropout MI (T passes); and image-level detection AUROC vs the clean image\n",
+  "set": "v2_mtl",
+  "members": [
+    "mtl_seed0",
+    "mtl_seed1",
+    "mtl_seed2"
+  ],
+  "temperatures": {
+    "deterministic": 0.9217775860466253,
+    "ensemble": 0.7693624400446347
+  },
+  "rows": [
+    {
+      "amplitude": 0.0,
+      "wavelength_px": null,
+      "kaggle_map_det": 0.7767500000000002,
+      "kaggle_map_ens": 0.7955000000000001,
+      "det": {
+        "ece_raw_pct": 2.0682941217531714,
+        "nll_raw": 0.1331077761192379,
+        "ece_ts_pct": 1.3905089872933782,
+        "nll_ts": 0.1314699457643245
+      },
+      "ens": {
+        "ece_raw_pct": 2.4338200702645896,
+        "nll_raw": 0.12606876512137602,
+        "ece_ts_pct": 1.0398270327171464,
+        "nll_ts": 0.11858819269360275
+      },
+      "mean_uncertainty_bits": {
+        "det_entropy": 0.2287195771932602,
+        "ens_mi": 0.022016413509845734,
+        "mc_mi": 0.03654966503381729
+      },
+      "detection_auroc": {
+        "det_entropy": null,
+        "ens_mi": null,
+        "mc_mi": null
+      }
+    },
+    {
+      "amplitude": 0.025,
+      "wavelength_px": 5,
+      "kaggle_map_det": 0.40425,
+      "kaggle_map_ens": 0.4105,
+      "det": {
+        "ece_raw_pct": 14.350602538613662,
+        "nll_raw": 0.8563931073524583,
+        "ece_ts_pct": 14.60515092036651,
+        "nll_ts": 0.9078449331405882
+      },
+      "ens": {
+        "ece_raw_pct": 14.46250554104572,
+        "nll_raw": 0.8586442814421218,
+        "ece_ts_pct": 16.247656977594463,
+        "nll_ts": 1.0535612880988325
+      },
+      "mean_uncertainty_bits": {
+        "det_entropy": 0.3716517686843872,
+        "ens_mi": 0.04072748124599457,
+        "mc_mi": 0.022351043298840523
+      },
+      "detection_auroc": {
+        "det_entropy": 0.609925,
+        "ens_mi": 0.55096875,
+        "mc_mi": 0.4198
+      }
+    },
+    {
+      "amplitude": 0.05,
+      "wavelength_px": 5,
+      "kaggle_map_det": 0.34325000000000006,
+      "kaggle_map_ens": 0.34475,
+      "det": {
+        "ece_raw_pct": 19.47008071819897,
+        "nll_raw": 1.153873628622797,
+        "ece_ts_pct": 20.238021904736627,
+        "nll_ts": 1.2378370792246227
+      },
+      "ens": {
+        "ece_raw_pct": 21.383452749546773,
+        "nll_raw": 1.2856846080345958,
+        "ece_ts_pct": 22.98782384999191,
+        "nll_ts": 1.6359738443498224
+      },
+      "mean_uncertainty_bits": {
+        "det_entropy": 0.24819210171699524,
+        "ens_mi": 0.02331944927573204,
+        "mc_mi": 0.022590884938836098
+      },
+      "detection_auroc": {
+        "det_entropy": 0.486,
+        "ens_mi": 0.388375,
+        "mc_mi": 0.40628125
+      }
+    },
+    {
+      "amplitude": 0.1,
+      "wavelength_px": 5,
+      "kaggle_map_det": 0.341,
+      "kaggle_map_ens": 0.3375,
+      "det": {
+        "ece_raw_pct": 24.849409397611467,
+        "nll_raw": 1.6194181716249523,
+        "ece_ts_pct": 25.11614567422526,
+        "nll_ts": 1.7522185146681317
+      },
+      "ens": {
+        "ece_raw_pct": 25.409890866542234,
+        "nll_raw": 1.792467229806754,
+        "ece_ts_pct": 26.016160155882616,
+        "nll_ts": 2.32015307849751
+      },
+      "mean_uncertainty_bits": {
+        "det_entropy": 0.08606821298599243,
+        "ens_mi": 0.005603722296655178,
+        "mc_mi": 0.017359798774123192
+      },
+      "detection_auroc": {
+        "det_entropy": 0.2569125,
+        "ens_mi": 0.17769999999999997,
+        "mc_mi": 0.33531249999999996
+      }
+    },
+    {
+      "amplitude": 0.15,
+      "wavelength_px": 5,
+      "kaggle_map_det": 0.3375,
+      "kaggle_map_ens": 0.3375,
+      "det": {
+        "ece_raw_pct": 25.931478641251193,
+        "nll_raw": 1.9782915125959448,
+        "ece_ts_pct": 26.06662862104419,
+        "nll_ts": 2.144289632666613
+      },
+      "ens": {
+        "ece_raw_pct": 26.02516357992614,
+        "nll_raw": 2.050307739281038,
+        "ece_ts_pct": 26.32942084992039,
+        "nll_ts": 2.660444911543394
+      },
+      "mean_uncertainty_bits": {
+        "det_entropy": 0.03611629083752632,
+        "ens_mi": 0.0028495227452367544,
+        "mc_mi": 0.017135154455900192
+      },
+      "detection_auroc": {
+        "det_entropy": 0.13254375,
+        "ens_mi": 0.09891249999999999,
+        "mc_mi": 0.282175
+      }
+    },
+    {
+      "amplitude": 0.2,
+      "wavelength_px": 5,
+      "kaggle_map_det": 0.3375,
+      "kaggle_map_ens": 0.3375,
+      "det": {
+        "ece_raw_pct": 26.197208961231265,
+        "nll_raw": 2.164292901689139,
+        "ece_ts_pct": 26.27487764868437,
+        "nll_ts": 2.3468674201278628
+      },
+      "ens": {
+        "ece_raw_pct": 26.173691482034968,
+        "nll_raw": 2.1518536106243977,
+        "ece_ts_pct": 26.38645214825825,
+        "nll_ts": 2.793815016969414
+      },
+      "mean_uncertainty_bits": {
+        "det_entropy": 0.021350298076868057,
+        "ens_mi": 0.0020833443850278854,
+        "mc_mi": 0.013852565549314022
+      },
+      "detection_auroc": {
+        "det_entropy": 0.09088125000000001,
+        "ens_mi": 0.07075,
+        "mc_mi": 0.237675
+      }
+    },
+    {
+      "amplitude": 0.3,
+      "wavelength_px": 5,
+      "kaggle_map_det": 0.3375,
+      "kaggle_map_ens": 0.3375,
+      "det": {
+        "ece_raw_pct": 26.343743584496632,
+        "nll_raw": 2.3726262342651716,
+        "ece_ts_pct": 26.38699045471929,
+        "nll_ts": 2.5734062920357053
+      },
+      "ens": {
+        "ece_raw_pct": 26.272496046366623,
+        "nll_raw": 2.275634462017663,
+        "ece_ts_pct": 26.420963701017385,
+        "nll_ts": 2.955634178176739
+      },
+      "mean_uncertainty_bits": {
+        "det_entropy": 0.011252183467149734,
+        "ens_mi": 0.0015911051305010915,
+        "mc_mi": 0.009889442473649979
+      },
+      "detection_auroc": {
+        "det_entropy": 0.058012500000000015,
+        "ens_mi": 0.04978124999999999,
+        "mc_mi": 0.18071874999999998
+      }
+    },
+    {
+      "amplitude": 0.025,
+      "wavelength_px": 10,
+      "kaggle_map_det": 0.48650000000000004,
+      "kaggle_map_ens": 0.498,
+      "det": {
+        "ece_raw_pct": 11.843291001194904,
+        "nll_raw": 0.7667142383845262,
+        "ece_ts_pct": 12.325757583142472,
+        "nll_ts": 0.8148083522197638
+      },
+      "ens": {
+        "ece_raw_pct": 12.639552795597064,
+        "nll_raw": 0.6135373705005489,
+        "ece_ts_pct": 14.264577714098023,
+        "nll_ts": 0.7371491883247956
+      },
+      "mean_uncertainty_bits": {
+        "det_entropy": 0.2985001802444458,
+        "ens_mi": 0.038022350519895554,
+        "mc_mi": 0.022127849981188774
+      },
+      "detection_auroc": {
+        "det_entropy": 0.574475,
+        "ens_mi": 0.56293125,
+        "mc_mi": 0.40903749999999994
+      }
+    },
+    {
+      "amplitude": 0.05,
+      "wavelength_px": 10,
+      "kaggle_map_det": 0.38575,
+      "kaggle_map_ens": 0.37475,
+      "det": {
+        "ece_raw_pct": 17.67955073327153,
+        "nll_raw": 1.1200510376581598,
+        "ece_ts_pct": 18.29527344232836,
+        "nll_ts": 1.2001067550329148
+      },
+      "ens": {
+        "ece_raw_pct": 19.058107803930064,
+        "nll_raw": 1.083796032170651,
+        "ece_ts_pct": 20.787212453427276,
+        "nll_ts": 1.3646334236206201
+      },
+      "mean_uncertainty_bits": {
+        "det_entropy": 0.2651905119419098,
+        "ens_mi": 0.0228655394166708,
+        "mc_mi": 0.020443404093384743
+      },
+      "detection_auroc": {
+        "det_entropy": 0.52059375,
+        "ens_mi": 0.44971249999999996,
+        "mc_mi": 0.39575625
+      }
+    },
+    {
+      "amplitude": 0.1,
+      "wavelength_px": 10,
+      "kaggle_map_det": 0.34025000000000005,
+      "kaggle_map_ens": 0.34049999999999997,
+      "det": {
+        "ece_raw_pct": 22.12270285251697,
+        "nll_raw": 1.4391569288221506,
+        "ece_ts_pct": 22.720173155984135,
+        "nll_ts": 1.5505993007882741
+      },
+      "ens": {
+        "ece_raw_pct": 23.492307069659763,
+        "nll_raw": 1.5216854947443375,
+        "ece_ts_pct": 24.848159130754308,
+        "nll_ts": 1.953652790839405
+      },
+      "mean_uncertainty_bits": {
+        "det_entropy": 0.192621111869812,
+        "ens_mi": 0.0122785409912467,
+        "mc_mi": 0.021362515166401863
+      },
+      "detection_auroc": {
+        "det_entropy": 0.42925624999999995,
+        "ens_mi": 0.32885625,
+        "mc_mi": 0.38368749999999996
+      }
+    },
+    {
+      "amplitude": 0.15,
+      "wavelength_px": 10,
+      "kaggle_map_det": 0.33925,
+      "kaggle_map_ens": 0.3375,
+      "det": {
+        "ece_raw_pct": 23.728356918670816,
+        "nll_raw": 1.6770596035232048,
+        "ece_ts_pct": 24.228402509304132,
+        "nll_ts": 1.8117719593265695
+      },
+      "ens": {
+        "ece_raw_pct": 24.75496488811212,
+        "nll_raw": 1.7356233011985154,
+        "ece_ts_pct": 25.711689124442067,
+        "nll_ts": 2.240208081770689
+      },
+      "mean_uncertainty_bits": {
+        "det_entropy": 0.13907289505004883,
+        "ens_mi": 0.008394040167331696,
+        "mc_mi": 0.02100062556564808
+      },
+      "detection_auroc": {
+        "det_entropy": 0.34179375,
+        "ens_mi": 0.26905625,
+        "mc_mi": 0.365
+      }
+    },
+    {
+      "amplitude": 0.2,
+      "wavelength_px": 10,
+      "kaggle_map_det": 0.3375,
+      "kaggle_map_ens": 0.3375,
+      "det": {
+        "ece_raw_pct": 24.599288367516017,
+        "nll_raw": 1.821789940326056,
+        "ece_ts_pct": 24.963782079460906,
+        "nll_ts": 1.97084517611797
+      },
+      "ens": {
+        "ece_raw_pct": 25.221302801733493,
+        "nll_raw": 1.8405855757779062,
+        "ece_ts_pct": 25.968226083805245,
+        "nll_ts": 2.380473110570936
+      },
+      "mean_uncertainty_bits": {
+        "det_entropy": 0.1025419607758522,
+        "ens_mi": 0.007200303021818399,
+        "mc_mi": 0.019401662051677704
+      },
+      "detection_auroc": {
+        "det_entropy": 0.2782875,
+        "ens_mi": 0.23488749999999997,
+        "mc_mi": 0.3425875
+      }
+    },
+    {
+      "amplitude": 0.3,
+      "wavelength_px": 10,
+      "kaggle_map_det": 0.3375,
+      "kaggle_map_ens": 0.3375,
+      "det": {
+        "ece_raw_pct": 25.507191665213274,
+        "nll_raw": 2.0661389917309463,
+        "ece_ts_pct": 25.727196890574195,
+        "nll_ts": 2.2383127428418925
+      },
+      "ens": {
+        "ece_raw_pct": 25.523000663092134,
+        "nll_raw": 1.910383549224225,
+        "ece_ts_pct": 26.124520875161572,
+        "nll_ts": 2.473965646439005
+      },
+      "mean_uncertainty_bits": {
+        "det_entropy": 0.059584733098745346,
+        "ens_mi": 0.0062487488612532616,
+        "mc_mi": 0.01778595708310604
+      },
+      "detection_auroc": {
+        "det_entropy": 0.18801875,
+        "ens_mi": 0.19865,
+        "mc_mi": 0.30328125
+      }
+    },
+    {
+      "amplitude": 0.025,
+      "wavelength_px": 20,
+      "kaggle_map_det": 0.7702500000000001,
+      "kaggle_map_ens": 0.7925,
+      "det": {
+        "ece_raw_pct": 2.4174629618088423,
+        "nll_raw": 0.1378302322026431,
+        "ece_ts_pct": 1.9496910639863327,
+        "nll_ts": 0.13618524996658923
+      },
+      "ens": {
+        "ece_raw_pct": 2.3738366547893066,
+        "nll_raw": 0.12785503881972587,
+        "ece_ts_pct": 0.9783363783263573,
+        "nll_ts": 0.11994388212804416
+      },
+      "mean_uncertainty_bits": {
+        "det_entropy": 0.2357587069272995,
+        "ens_mi": 0.022911619395017624,
+        "mc_mi": 0.034363195300102234
+      },
+      "detection_auroc": {
+        "det_entropy": 0.5086875,
+        "ens_mi": 0.5035062499999999,
+        "mc_mi": 0.49519375
+      }
+    },
+    {
+      "amplitude": 0.05,
+      "wavelength_px": 20,
+      "kaggle_map_det": 0.7742500000000001,
+      "kaggle_map_ens": 0.79025,
+      "det": {
+        "ece_raw_pct": 2.2006521589871526,
+        "nll_raw": 0.13651006404290114,
+        "ece_ts_pct": 1.5251237277741114,
+        "nll_ts": 0.134107740811307
+      },
+      "ens": {
+        "ece_raw_pct": 3.1455892595074455,
+        "nll_raw": 0.12950159329836478,
+        "ece_ts_pct": 1.8408778360120854,
+        "nll_ts": 0.11982845074881339
+      },
+      "mean_uncertainty_bits": {
+        "det_entropy": 0.2473991960287094,
+        "ens_mi": 0.023711394518613815,
+        "mc_mi": 0.033177491277456284
+      },
+      "detection_auroc": {
+        "det_entropy": 0.53210625,
+        "ens_mi": 0.51635625,
+        "mc_mi": 0.4847625
+      }
+    },
+    {
+      "amplitude": 0.1,
+      "wavelength_px": 20,
+      "kaggle_map_det": 0.7295,
+      "kaggle_map_ens": 0.73725,
+      "det": {
+        "ece_raw_pct": 3.2330951637634984,
+        "nll_raw": 0.1838503371615925,
+        "ece_ts_pct": 3.2940204271780944,
+        "nll_ts": 0.18286561701627232
+      },
+      "ens": {
+        "ece_raw_pct": 4.57440038485462,
+        "nll_raw": 0.16923527904104027,
+        "ece_ts_pct": 4.058308358569868,
+        "nll_ts": 0.16222285014847082
+      },
+      "mean_uncertainty_bits": {
+        "det_entropy": 0.29214680194854736,
+        "ens_mi": 0.030670806765556335,
+        "mc_mi": 0.026018738746643066
+      },
+      "detection_auroc": {
+        "det_entropy": 0.5738812499999999,
+        "ens_mi": 0.57625,
+        "mc_mi": 0.45228124999999997
+      }
+    },
+    {
+      "amplitude": 0.15,
+      "wavelength_px": 20,
+      "kaggle_map_det": 0.6,
+      "kaggle_map_ens": 0.60125,
+      "det": {
+        "ece_raw_pct": 9.462075346259036,
+        "nll_raw": 0.33966912780115166,
+        "ece_ts_pct": 9.698797449706614,
+        "nll_ts": 0.35166488148562336
+      },
+      "ens": {
+        "ece_raw_pct": 9.440250014094472,
+        "nll_raw": 0.2847346592775482,
+        "ece_ts_pct": 10.469331454387598,
+        "nll_ts": 0.3087777720269072
+      },
+      "mean_uncertainty_bits": {
+        "det_entropy": 0.2954777777194977,
+        "ens_mi": 0.035928934812545776,
+        "mc_mi": 0.022345859557390213
+      },
+      "detection_auroc": {
+        "det_entropy": 0.56985,
+        "ens_mi": 0.5935437499999999,
+        "mc_mi": 0.40441875000000005
+      }
+    },
+    {
+      "amplitude": 0.2,
+      "wavelength_px": 20,
+      "kaggle_map_det": 0.495,
+      "kaggle_map_ens": 0.46725,
+      "det": {
+        "ece_raw_pct": 14.726602947771795,
+        "nll_raw": 0.6291460685637752,
+        "ece_ts_pct": 15.080680441074259,
+        "nll_ts": 0.6679442777154196
+      },
+      "ens": {
+        "ece_raw_pct": 15.043762405919844,
+        "nll_raw": 0.45871844630866965,
+        "ece_ts_pct": 16.546561621097826,
+        "nll_ts": 0.5416323987529172
+      },
+      "mean_uncertainty_bits": {
+        "det_entropy": 0.25715380907058716,
+        "ens_mi": 0.036553122103214264,
+        "mc_mi": 0.018988842144608498
+      },
+      "detection_auroc": {
+        "det_entropy": 0.53528125,
+        "ens_mi": 0.57973125,
+        "mc_mi": 0.369925
+      }
+    },
+    {
+      "amplitude": 0.3,
+      "wavelength_px": 20,
+      "kaggle_map_det": 0.38475000000000004,
+      "kaggle_map_ens": 0.36300000000000004,
+      "det": {
+        "ece_raw_pct": 20.909164721420375,
+        "nll_raw": 1.153330713015399,
+        "ece_ts_pct": 21.234230444442545,
+        "nll_ts": 1.2422383156708798
+      },
+      "ens": {
+        "ece_raw_pct": 21.361686228827697,
+        "nll_raw": 0.7842202087798487,
+        "ece_ts_pct": 22.764434754587683,
+        "nll_ts": 0.9866604737643607
+      },
+      "mean_uncertainty_bits": {
+        "det_entropy": 0.15827955305576324,
+        "ens_mi": 0.022536225616931915,
+        "mc_mi": 0.018197061493992805
+      },
+      "detection_auroc": {
+        "det_entropy": 0.410475,
+        "ens_mi": 0.5013624999999999,
+        "mc_mi": 0.32874375
+      }
+    }
+  ],
+  "provenance": {
+    "script": "eval\\e10_coherent_noise.py",
+    "timestamp_utc": "2026-10-29T16:44:37+00:00",
+    "git": {
+      "commit": "677c38c170db6723f5e76eb3850b84a5280938e8",
+      "dirty": true
+    },
+    "seed": 0,
+    "python": "3.13.0",
+    "torch": "2.6.0+cu124",
+    "cuda": "12.4",
+    "gpu": "NVIDIA GeForce RTX 4050 Laptop GPU",
+    "mc_passes": 10,
+    "amplitudes": [
+      0.0,
+      0.025,
+      0.05,
+      0.1,
+      0.15,
+      0.2,
+      0.3
+    ],
+    "wavelengths_px": [
+      5,
+      10,
+      20
+    ]
+  }
+}

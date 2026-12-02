@@ -1,0 +1,94 @@
+{
+  "clean_test_n": 400,
+  "in_original_test": 41,
+  "in_original_validation": 26,
+  "in_either": 67,
+  "clean_calibration_in_original_test": 23,
+  "clean_calibration_in_original_validation": 24,
+  "clean_rcps_threshold_refit": 0.10699999999999998,
+  "rcps_clean_test": {
+    "all": {
+      "n_images": 400,
+      "n_salt_images": 244,
+      "missed_salt": [
+        0.03246716396140222,
+        0.014469630438514056,
+        0.05266388305831491
+      ],
+      "share_images_above_alpha": 0.045081967213114756,
+      "precision": 0.7212294418980857,
+      "map": 0.57075,
+      "empty_with_predicted_salt": 0.4551282051282051
+    },
+    "without_original_test": {
+      "n_images": 359,
+      "n_salt_images": 216,
+      "missed_salt": [
+        0.02371113854472681,
+        0.008596223924085104,
+        0.042031935827499825
+      ],
+      "share_images_above_alpha": 0.037037037037037035,
+      "precision": 0.7228688794369336,
+      "map": 0.5707520891364902,
+      "empty_with_predicted_salt": 0.46853146853146854
+    },
+    "without_original_test_or_validation": {
+      "n_images": 333,
+      "n_salt_images": 199,
+      "missed_salt": [
+        0.02253190728534023,
+        0.007310998145697308,
+        0.04233671384495289
+      ],
+      "share_images_above_alpha": 0.035175879396984924,
+      "precision": 0.7145417550592703,
+      "map": 0.5678678678678679,
+      "empty_with_predicted_salt": 0.4701492537313433
+    }
+  },
+  "monitor_clean_false_alarms_n50": {
+    "all": {
+      "pool_tiles": 400,
+      "alarms": 2,
+      "rate": 0.002,
+      "wilson95": [
+        0.000548632102457155,
+        0.007262958889587807
+      ]
+    },
+    "without_original_test": {
+      "pool_tiles": 359,
+      "alarms": 5,
+      "rate": 0.005,
+      "wilson95": [
+        0.0021375039957652504,
+        0.011651125604761368
+      ]
+    },
+    "without_original_test_or_validation": {
+      "pool_tiles": 333,
+      "alarms": 5,
+      "rate": 0.005,
+      "wilson95": [
+        0.0021375039957652504,
+        0.011651125604761368
+      ]
+    }
+  },
+  "definitions": "Further CPU analyses (test-image overlap, per-image and per-body missed salt, F3 distance, ensemble size, native resolution, trace statistics). Cached outputs only.\n\nParts (python e55_cpu_checks3.py <part>; each writes results/cpu_checks3_<part>.json):\n  overlap  replays the original split (train_test_split on train.csv order, seed 42: test 0.1,\n           then validation 0.1 of the rest) and the clean split (CLEAN_SPLIT seed, coverage-\n           stratified). Counts clean-test images that were in the original test or validation part\n           (both informed design choices). Then, with the clean RCPS threshold refitted on the\n           unchanged calibration part, missed salt, precision and mAP on the clean test part with\n           and without those images, and the fixed MMD monitor's clean false-alarm rate on 1000\n           batches of 50 drawn only from the non-overlapping clean-test tiles.\n  tails    distribution of per-image missed salt over test images with salt, at the original\n           (0.215, original test) and clean (0.107, clean test) RCPS thresholds: mean, median,\n           75/90/95th percentiles, max, share above alpha.\n  bodies   salt bodies = 8-connected components of the true mask (128 x 128 cache). A body is\n           found if at least one of its pixels is predicted at the threshold, and covered if at\n           least half are. Recall overall and by body size (pixels: < 100, 100-999, >= 1000),\n           original (0.215) and clean (0.107) protocols, 95% percentile intervals from 2000\n           resamples of images.\n  f3dist   F3 held-out tiles of the six K = 80 / 100 draws (e34 re-run per-tile outputs).\n           Distance of each held-out tile's inline section to the nearest labelled (fine-tune or\n           calibration) section of the same volume, in inlines. Missed salt of held-out salt tiles\n           at each draw's renewed RCPS threshold (alpha 0.10, delta 0.1), by distance bin.\n           Three draws per K: descriptive only.\n",
+  "runtime_min": 0.69,
+  "provenance": {
+    "script": "eval\\e55_review3_cpu.py",
+    "timestamp_utc": "2026-12-02T08:00:52+00:00",
+    "git": {
+      "commit": "677c38c170db6723f5e76eb3850b84a5280938e8",
+      "dirty": true
+    },
+    "seed": 55,
+    "python": "3.13.0",
+    "torch": "2.6.0+cu124",
+    "cuda": "12.4",
+    "gpu": "NVIDIA GeForce RTX 4050 Laptop GPU"
+  }
+}

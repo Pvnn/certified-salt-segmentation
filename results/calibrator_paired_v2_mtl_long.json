@@ -1,0 +1,163 @@
+{
+  "set": "v2_mtl_long",
+  "n_boot": 2000,
+  "regimes": {
+    "deterministic": {
+      "uncalibrated": {
+        "ece_pct": 1.6053181088083666,
+        "band_ece_pct": 7.036528459014196,
+        "e02_ece_pct": 1.6053181088087187
+      },
+      "temperature": {
+        "ece_pct": 1.6060398377542442,
+        "e02_ece_pct": 1.6060398377570033,
+        "band_ece_pct": 6.996874393980181,
+        "delta_ece_pct": 0.0007217289458776727,
+        "delta_ece_ci95": [
+          -0.41177615929112454,
+          0.5355005570783958
+        ],
+        "delta_band_ece_pct": -0.03965406503401575,
+        "delta_band_ece_ci95": [
+          -0.16640789503792397,
+          0.23245596806632912
+        ]
+      },
+      "platt": {
+        "ece_pct": 1.426195266986638,
+        "e02_ece_pct": 1.426195266987277,
+        "band_ece_pct": 5.249247506977193,
+        "delta_ece_pct": -0.1791228418217286,
+        "delta_ece_ci95": [
+          -0.5513076389904851,
+          0.5737705392641799
+        ],
+        "delta_band_ece_pct": -1.7872809520370034,
+        "delta_band_ece_ci95": [
+          -2.1573025411215245,
+          -0.37620790334345794
+        ]
+      },
+      "vector": {
+        "ece_pct": 1.2460520049737704,
+        "e02_ece_pct": 1.2460520049690313,
+        "band_ece_pct": 5.959595222642354,
+        "delta_ece_pct": -0.35926610383459606,
+        "delta_ece_ci95": [
+          -0.7640398825947894,
+          0.3933374473260073
+        ],
+        "delta_band_ece_pct": -1.0769332363718422,
+        "delta_band_ece_ci95": [
+          -1.2311689138030426,
+          -0.8739808791712387
+        ]
+      }
+    },
+    "mc_dropout": {
+      "uncalibrated": {
+        "ece_pct": 2.378271202519217,
+        "band_ece_pct": 7.560043933195139,
+        "e02_ece_pct": 2.378271202519218
+      },
+      "temperature": {
+        "ece_pct": 1.9259316755190639,
+        "e02_ece_pct": 1.925931675518771,
+        "band_ece_pct": 7.527540767549768,
+        "delta_ece_pct": -0.45233952700015345,
+        "delta_ece_ci95": [
+          -1.308453021452366,
+          0.19041357038535625
+        ],
+        "delta_band_ece_pct": -0.032503165645371423,
+        "delta_band_ece_ci95": [
+          -0.2091496401557275,
+          0.24801359917058802
+        ]
+      },
+      "platt": {
+        "ece_pct": 1.5371464821357168,
+        "e02_ece_pct": 1.5371464821355734,
+        "band_ece_pct": 5.852610003839509,
+        "delta_ece_pct": -0.8411247203835005,
+        "delta_ece_ci95": [
+          -1.457587043617272,
+          -0.13036962020102358
+        ],
+        "delta_band_ece_pct": -1.7074339293556298,
+        "delta_band_ece_ci95": [
+          -2.9164945123967434,
+          -0.1397645559175378
+        ]
+      },
+      "vector": {
+        "ece_pct": 1.070601592190132,
+        "e02_ece_pct": 1.0706015921901453,
+        "band_ece_pct": 6.318186360120137,
+        "delta_ece_pct": -1.3076696103290855,
+        "delta_ece_ci95": [
+          -1.7630109075686797,
+          -0.5591759631283673
+        ],
+        "delta_band_ece_pct": -1.2418575730750017,
+        "delta_band_ece_ci95": [
+          -2.3510547351215165,
+          0.044242085296385396
+        ]
+      }
+    },
+    "ensemble": {
+      "uncalibrated": {
+        "ece_pct": 1.2303700199040242,
+        "band_ece_pct": 6.683190810619839,
+        "e02_ece_pct": 1.2303700199043164
+      },
+      "temperature": {
+        "ece_pct": 1.2614096367420047,
+        "e02_ece_pct": 1.261409636742516,
+        "band_ece_pct": 6.678522296166689,
+        "delta_ece_pct": 0.031039616837980413,
+        "delta_ece_ci95": [
+          -0.0269945800974879,
+          0.07214781880190908
+        ],
+        "delta_band_ece_pct": -0.004668514453150252,
+        "delta_band_ece_ci95": [
+          -0.011551521590350798,
+          0.005625571043282539
+        ]
+      },
+      "platt": {
+        "ece_pct": 1.287080910484346,
+        "e02_ece_pct": 1.2870809104842407,
+        "band_ece_pct": 4.340781030099645,
+        "delta_ece_pct": 0.056710890580321735,
+        "delta_ece_ci95": [
+          -0.4878733556737183,
+          0.4263793148494868
+        ],
+        "delta_band_ece_pct": -2.3424097805201938,
+        "delta_band_ece_ci95": [
+          -2.9355738987849436,
+          -1.1420359453491802
+        ]
+      },
+      "vector": {
+        "ece_pct": 1.3158564406204516,
+        "e02_ece_pct": 1.3158564406206152,
+        "band_ece_pct": 4.324939575778443,
+        "delta_ece_pct": 0.0854864207164274,
+        "delta_ece_ci95": [
+          -0.46662993350358595,
+          0.4484311467608049
+        ],
+        "delta_band_ece_pct": -2.3582512348413958,
+        "delta_band_ece_ci95": [
+          -2.977256749710103,
+          -1.0890675917510373
+        ]
+      }
+    }
+  },
+  "definitions": "Paired bootstrap differences for the post-hoc calibrators. CPU.\n\nUses the calibrator parameters already fitted on validation by e02 (results/calibration_<set>.json;\nnothing is refitted) and the cached test probabilities. For each regime (single model = first\nmember, MC-dropout mean, ensemble) and calibrator (temperature, Platt, vector), the change in\nclass-1 ECE and in band ECE (pixels within 5 px of the true boundary) relative to the\nuncalibrated probabilities, with a 95% percentile interval from 2000 paired bootstrap\nresamples of test images (the same images for both). The point values are checked against\ne02 (Table S1). Output: results/calibrator_paired_<set>.json\n"
+}

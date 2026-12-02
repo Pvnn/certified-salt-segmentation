@@ -1,0 +1,126 @@
+{
+  "set": "v2_mtl_cnaug_long",
+  "members": [
+    "mtl_cnaug_long_seed0",
+    "mtl_cnaug_long_seed1",
+    "mtl_cnaug_long_seed2"
+  ],
+  "mc_passes": 30,
+  "by_distance": [
+    {
+      "distance_px": "[0,2)",
+      "pixel_share": 0.019688262939453124,
+      "error_rate": 0.371180122298088,
+      "mc_absz": 1.361037015914917,
+      "mc_zstd": 0.553837239742279,
+      "mc_mi": 0.028662770986557007,
+      "mc_alea": 0.749859631061554,
+      "ens_absz": 1.3027536869049072,
+      "ens_zstd": 0.49702325463294983,
+      "ens_mi": 0.029125185683369637,
+      "det_H": 0.7460683584213257
+    },
+    {
+      "distance_px": "[2,5)",
+      "pixel_share": 0.034644775390625,
+      "error_rate": 0.17728850287163947,
+      "mc_absz": 2.1800003051757812,
+      "mc_zstd": 0.8897286057472229,
+      "mc_mi": 0.04499618709087372,
+      "mc_alea": 0.5879812836647034,
+      "ens_absz": 2.176196575164795,
+      "ens_zstd": 0.6268415451049805,
+      "ens_mi": 0.026514535769820213,
+      "det_H": 0.5627511143684387
+    },
+    {
+      "distance_px": "[5,10)",
+      "pixel_share": 0.055430908203125,
+      "error_rate": 0.08941784668237573,
+      "mc_absz": 3.8501482009887695,
+      "mc_zstd": 1.5741961002349854,
+      "mc_mi": 0.06084250658750534,
+      "mc_alea": 0.3849289119243622,
+      "ens_absz": 3.861888885498047,
+      "ens_zstd": 0.9969057440757751,
+      "ens_mi": 0.021164467558264732,
+      "det_H": 0.33278173208236694
+    },
+    {
+      "distance_px": "[10,20)",
+      "pixel_share": 0.09657516479492187,
+      "error_rate": 0.06668983986791276,
+      "mc_absz": 5.700221061706543,
+      "mc_zstd": 2.3099606037139893,
+      "mc_mi": 0.06706678122282028,
+      "mc_alea": 0.26136085391044617,
+      "ens_absz": 5.551797866821289,
+      "ens_zstd": 1.430641531944275,
+      "ens_mi": 0.016913609579205513,
+      "det_H": 0.199313685297966
+    },
+    {
+      "distance_px": "[20,inf)",
+      "pixel_share": 0.456160888671875,
+      "error_rate": 0.0406714041430395,
+      "mc_absz": 7.645809173583984,
+      "mc_zstd": 2.973259925842285,
+      "mc_mi": 0.05929172411561012,
+      "mc_alea": 0.16082893311977386,
+      "ens_absz": 6.8734025955200195,
+      "ens_zstd": 1.495171070098877,
+      "ens_mi": 0.011305801570415497,
+      "det_H": 0.10428492724895477
+    },
+    {
+      "distance_px": "no boundary",
+      "pixel_share": 0.3375,
+      "error_rate": 0.020197211371527777,
+      "mc_absz": 7.238041400909424,
+      "mc_zstd": 2.149784564971924,
+      "mc_mi": 0.015689486637711525,
+      "mc_alea": 0.1406741738319397,
+      "ens_absz": 6.472568035125732,
+      "ens_zstd": 1.2804951667785645,
+      "ens_mi": 0.01251127477735281,
+      "det_H": 0.11781492084264755
+    }
+  ],
+  "error_auroc": {
+    "mc_mi": 0.4771830845608581,
+    "mc_zstd": 0.10059625539066167,
+    "mc_alea": 0.8827906939917107,
+    "ens_mi": 0.8466074468552434,
+    "ens_zstd": 0.25578982112163373,
+    "det_H": 0.8989667794662418
+  },
+  "spearman_spread_vs_absz": {
+    "mc_zstd_vs_absz": 0.8782215687019402,
+    "ens_zstd_vs_absz": 0.6123001454946522
+  },
+  "mean_mi_by_prediction": {
+    "mc_pred0_error": 0.02394077181816101,
+    "mc_pred0_correct": 0.01774774119257927,
+    "mc_pred1_error": 0.03280290961265564,
+    "mc_pred1_correct": 0.13029725849628448,
+    "ens_pred0_error": 0.04593709483742714,
+    "ens_pred0_correct": 0.010249060578644276,
+    "ens_pred1_error": 0.07114991545677185,
+    "ens_pred1_correct": 0.015511550009250641
+  },
+  "definitions": "Why MC-dropout mutual information fails to rank errors (tracker item A2a). CPU only, from the cache.\n\nThe MC-dropout site is a single Dropout2d before a linear (3x3 conv) mask head, so each pass\nrescales a random half of the head's input channels. The logit spread across passes then\ngrows with the logit's magnitude (multiplicative noise): it is small at the boundary, where\n|z| is small and errors concentrate, and large deep inside confidently predicted regions.\nA deep ensemble's member disagreement does not have to follow |z|.\n\nReported for one model set, test split, all pixels:\n  * per bin of distance to the ground-truth boundary (images with salt and background) and\n    for images without a boundary: pixel share, error rate (mean-prediction threshold 0.5),\n    mean |mean z| and std of z across MC passes, MC MI and aleatoric (bits), ensemble MI\n    and std of z across members, single-model entropy\n  * Spearman correlation of z-spread with |mean z|, for MC passes and ensemble members\n  * pixel-error AUROC of each score (fixed seeded subsample of pixels)\nFigure: figures/clean[/<set>]/Fig_MC_Mechanism.png\n",
+  "provenance": {
+    "script": "eval\\e12_mc_mechanism.py",
+    "timestamp_utc": "2026-10-30T15:10:12+00:00",
+    "git": {
+      "commit": "677c38c170db6723f5e76eb3850b84a5280938e8",
+      "dirty": true
+    },
+    "seed": 0,
+    "python": "3.13.0",
+    "torch": "2.6.0+cu124",
+    "cuda": "12.4",
+    "gpu": "NVIDIA GeForce RTX 4050 Laptop GPU",
+    "n_subsample": 400000
+  }
+}

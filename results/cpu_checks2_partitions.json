@@ -1,0 +1,23 @@
+{
+  "n_partitions": 100,
+  "batch_false_alarm": {
+    "quantiles": [
+      0.0,
+      0.006,
+      0.026099999999999967
+    ],
+    "mean": 0.007780000000000001,
+    "max": 0.074
+  },
+  "survey_two_in_a_row_false_alarm": {
+    "quantiles": [
+      0.0,
+      0.0,
+      0.01
+    ],
+    "mean": 0.00165,
+    "max": 0.035,
+    "share_partitions_zero": 0.82
+  },
+  "definitions": "Further CPU analyses (monitor partitions, F3 after adaptation, boundary misses, AUROC intervals, near-duplicates, interpreter effort). Cached outputs only.\n\nParts (python e54_cpu_checks2.py <part>; each writes results/cpu_checks2_<part>.json):\n  partitions clean-protocol monitor over 100 random partitions of the 700 clean calibration + test tiles\n         into a 300-tile reference and a 400-tile pool (statistics from e48's cache, unshifted):\n         per partition the false-alarm rate on 500 batches of 50 and the two-in-a-row alarm rate on\n         200 surveys of 20 batches; spread over partitions (2.5 / 50 / 97.5 percentiles)\n  f3     from the e34 re-run per-tile outputs (K = 100, three draws):\n           model vs image-blind depth prior (e38 construction) at each one's RCPS alpha 0.10\n               threshold on held-out tiles: precision and predicted-over-true area, difference with a\n               95% percentile interval from 2000 bootstrap resamples of held-out sections\n           held-out sections with at least one tile carrying predicted salt at the renewed threshold\n               (sections an interpreter opens) vs all held-out sections (no model), and the share of\n               salt-bearing sections among them\n           monitor after adaptation (four statistics, KS, Bonferroni, 0.01, as e34) with the\n               calibration half as reference vs all labelled tiles (fine-tune + calibration) as\n               reference: false alarms on 500 random held-out batches (n = 10, 25) and alarm rate on\n               500 batches of TGS test tiles (n = 25, 50)\n  boundary missed salt at the certified threshold split into boundary band (salt pixels within 5 px of\n         the true boundary) and interior, original (0.215) and clean (0.107) protocols\n  auroc_ci error-detection AUROC with a 95% percentile interval over 1000 image-bootstrap resamples, same\n         seeded pixel subsample as e05 (analysis model v2_mtl_long), for every row of Table 3\n  duplicates nearest-neighbour similarity of each TGS test image to the training images (Pearson correlation\n         of the 101 x 101 grey images): share of test images with r >= 0.95 / 0.99 to some training image\n  effort interpreter effort model and monitor break-even (pure arithmetic from stated counts)\n"
+}

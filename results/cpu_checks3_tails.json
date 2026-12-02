@@ -1,0 +1,45 @@
+{
+  "original": {
+    "threshold": 0.215,
+    "n_salt_images": 265,
+    "mean": 0.07689623517460108,
+    "quantiles": {
+      "0.5": 0.000847816871555744,
+      "0.75": 0.01193225558121632,
+      "0.9": 0.1455751322398542,
+      "0.95": 0.9634439634439603
+    },
+    "max": 1.0,
+    "share_above_alpha": 0.1169811320754717,
+    "share_fully_missed": 0.052830188679245285
+  },
+  "clean": {
+    "threshold": 0.107,
+    "n_salt_images": 244,
+    "mean": 0.03246716396140222,
+    "quantiles": {
+      "0.5": 0.0,
+      "0.75": 0.0003416111835828811,
+      "0.9": 0.013835145153900635,
+      "0.95": 0.04730835020522157
+    },
+    "max": 1.0,
+    "share_above_alpha": 0.045081967213114756,
+    "share_fully_missed": 0.020491803278688523
+  },
+  "definitions": "Further CPU analyses (test-image overlap, per-image and per-body missed salt, F3 distance, ensemble size, native resolution, trace statistics). Cached outputs only.\n\nParts (python e55_cpu_checks3.py <part>; each writes results/cpu_checks3_<part>.json):\n  overlap  replays the original split (train_test_split on train.csv order, seed 42: test 0.1,\n           then validation 0.1 of the rest) and the clean split (CLEAN_SPLIT seed, coverage-\n           stratified). Counts clean-test images that were in the original test or validation part\n           (both informed design choices). Then, with the clean RCPS threshold refitted on the\n           unchanged calibration part, missed salt, precision and mAP on the clean test part with\n           and without those images, and the fixed MMD monitor's clean false-alarm rate on 1000\n           batches of 50 drawn only from the non-overlapping clean-test tiles.\n  tails    distribution of per-image missed salt over test images with salt, at the original\n           (0.215, original test) and clean (0.107, clean test) RCPS thresholds: mean, median,\n           75/90/95th percentiles, max, share above alpha.\n  bodies   salt bodies = 8-connected components of the true mask (128 x 128 cache). A body is\n           found if at least one of its pixels is predicted at the threshold, and covered if at\n           least half are. Recall overall and by body size (pixels: < 100, 100-999, >= 1000),\n           original (0.215) and clean (0.107) protocols, 95% percentile intervals from 2000\n           resamples of images.\n  f3dist   F3 held-out tiles of the six K = 80 / 100 draws (e34 re-run per-tile outputs).\n           Distance of each held-out tile's inline section to the nearest labelled (fine-tune or\n           calibration) section of the same volume, in inlines. Missed salt of held-out salt tiles\n           at each draw's renewed RCPS threshold (alpha 0.10, delta 0.1), by distance bin.\n           Three draws per K: descriptive only.\n",
+  "runtime_min": 0.01,
+  "provenance": {
+    "script": "eval\\e55_review3_cpu.py",
+    "timestamp_utc": "2026-12-02T07:59:16+00:00",
+    "git": {
+      "commit": "677c38c170db6723f5e76eb3850b84a5280938e8",
+      "dirty": true
+    },
+    "seed": 55,
+    "python": "3.13.0",
+    "torch": "2.6.0+cu124",
+    "cuda": "12.4",
+    "gpu": "NVIDIA GeForce RTX 4050 Laptop GPU"
+  }
+}

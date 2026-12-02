@@ -1,0 +1,185 @@
+{
+  "set": "v2_mtl_svls_long",
+  "members": [
+    "mtl_svls_long_seed0",
+    "mtl_svls_long_seed1",
+    "mtl_svls_long_seed2"
+  ],
+  "n_test": 400,
+  "full_coverage_map": {
+    "deterministic": 0.7735000000000001,
+    "ensemble": 0.802,
+    "mc_dropout": 0.774
+  },
+  "scores": {
+    "det_entropy": {
+      "regime": "deterministic",
+      "aurc": 0.10315178864970526,
+      "e_aurc": 0.0706999226433396,
+      "accepted_map_at_coverage": {
+        "0.5": 0.907,
+        "0.7": 0.8821428571428571,
+        "0.8": 0.8603124999999999,
+        "0.9": 0.825,
+        "1.0": 0.7734999999999999
+      },
+      "val_90pct_threshold": {
+        "test_coverage": 0.9075,
+        "test_accepted_map": 0.8225895316804408,
+        "test_referred_map": 0.2918918918918919
+      },
+      "delta_aurc_vs_ens_entropy": 0.009856270092292202,
+      "delta_aurc_vs_ens_entropy_ci95": [
+        0.0010873229213491293,
+        0.019040899084355984
+      ]
+    },
+    "ens_entropy": {
+      "regime": "ensemble",
+      "aurc": 0.09329551855741305,
+      "e_aurc": 0.06802546778480714,
+      "accepted_map_at_coverage": {
+        "0.5": 0.9085,
+        "0.7": 0.8892857142857142,
+        "0.8": 0.8659374999999998,
+        "0.9": 0.8347222222222221,
+        "1.0": 0.8019999999999998
+      },
+      "val_90pct_threshold": {
+        "test_coverage": 0.905,
+        "test_accepted_map": 0.8328729281767956,
+        "test_referred_map": 0.5078947368421053
+      },
+      "delta_aurc_vs_ens_entropy": 0.0,
+      "delta_aurc_vs_ens_entropy_ci95": [
+        0.0,
+        0.0
+      ]
+    },
+    "ens_mi": {
+      "regime": "ensemble",
+      "aurc": 0.08305253328421594,
+      "e_aurc": 0.05778248251161003,
+      "accepted_map_at_coverage": {
+        "0.5": 0.9405,
+        "0.7": 0.8839285714285714,
+        "0.8": 0.8690624999999998,
+        "0.9": 0.8266666666666665,
+        "1.0": 0.8019999999999998
+      },
+      "val_90pct_threshold": {
+        "test_coverage": 0.89,
+        "test_accepted_map": 0.8292134831460675,
+        "test_referred_map": 0.5818181818181818
+      },
+      "delta_aurc_vs_ens_entropy": -0.010242985273197114,
+      "delta_aurc_vs_ens_entropy_ci95": [
+        -0.019584212645227448,
+        -0.001148064856317937
+      ]
+    },
+    "mc_entropy": {
+      "regime": "mc_dropout",
+      "aurc": 0.12431730483040163,
+      "e_aurc": 0.09196616585368622,
+      "accepted_map_at_coverage": {
+        "0.5": 0.865,
+        "0.7": 0.8592857142857142,
+        "0.8": 0.8474999999999998,
+        "0.9": 0.8283333333333331,
+        "1.0": 0.7739999999999998
+      },
+      "val_90pct_threshold": {
+        "test_coverage": 0.9075,
+        "test_accepted_map": 0.8234159779614325,
+        "test_referred_map": 0.2891891891891891
+      },
+      "delta_aurc_vs_ens_entropy": 0.031021786272988572,
+      "delta_aurc_vs_ens_entropy_ci95": [
+        0.01755318660864312,
+        0.04639771689920819
+      ]
+    },
+    "mc_mi": {
+      "regime": "mc_dropout",
+      "aurc": 0.2686478827156222,
+      "e_aurc": 0.23629674373890677,
+      "accepted_map_at_coverage": {
+        "0.5": 0.7044999999999999,
+        "0.7": 0.7192857142857144,
+        "0.8": 0.7346875000000002,
+        "0.9": 0.7525000000000003,
+        "1.0": 0.7740000000000002
+      },
+      "val_90pct_threshold": {
+        "test_coverage": 0.895,
+        "test_accepted_map": 0.7511173184357541,
+        "test_referred_map": 0.969047619047619
+      },
+      "delta_aurc_vs_ens_entropy": 0.17535236415820912,
+      "delta_aurc_vs_ens_entropy_ci95": [
+        0.1314873072641461,
+        0.22495059341250778
+      ]
+    },
+    "head_disagreement": {
+      "regime": "deterministic",
+      "aurc": 0.22394939999131275,
+      "e_aurc": 0.1914975339849471,
+      "accepted_map_at_coverage": {
+        "0.5": 0.783,
+        "0.7": 0.8267857142857142,
+        "0.8": 0.8268749999999998,
+        "0.9": 0.8163888888888887,
+        "1.0": 0.7734999999999999
+      },
+      "val_90pct_threshold": {
+        "test_coverage": 0.8725,
+        "test_accepted_map": 0.8209169054441261,
+        "test_referred_map": 0.4490196078431373
+      },
+      "delta_aurc_vs_ens_entropy": 0.1306538814338997,
+      "delta_aurc_vs_ens_entropy_ci95": [
+        0.06341407736554523,
+        0.15147670488353326
+      ]
+    },
+    "random": {
+      "regime": "ensemble",
+      "aurc": 0.20402111805778186,
+      "e_aurc": 0.17875106728517595,
+      "accepted_map_at_coverage": {
+        "0.5": 0.7809999999999999,
+        "0.7": 0.789642857142857,
+        "0.8": 0.7987499999999998,
+        "0.9": 0.8058333333333332,
+        "1.0": 0.8019999999999999
+      },
+      "val_90pct_threshold": {
+        "test_coverage": 0.8625,
+        "test_accepted_map": 0.8028985507246377,
+        "test_referred_map": 0.7963636363636364
+      },
+      "delta_aurc_vs_ens_entropy": 0.11072559950036881,
+      "delta_aurc_vs_ens_entropy_ci95": [
+        0.07073803796777485,
+        0.1515419602380997
+      ]
+    }
+  },
+  "definitions": "Selective prediction: refer the least certain images to an interpreter (framework item F2). CPU, cache only.\n\nEach test image gets a risk, 1 - its Kaggle precision score (IoU thresholds 0.5:0.95, an\nempty prediction on an empty image scores 1), for the mask of the regime that produced the\nuncertainty. Images are accepted in order of increasing image-level uncertainty; the\nselective risk at coverage c is the mean risk of the accepted fraction c (so 1 - risk is the\nmAP of the accepted images).\nImage-level scores (pixel mean over the image unless stated):\n  det_entropy        predictive entropy of the single model\n  ens_entropy        entropy of the ensemble mean\n  ens_mi             ensemble mutual information\n  mc_entropy         entropy of the MC-dropout mean (T passes)\n  mc_mi              MC-dropout mutual information\n  head_disagreement  share of pixels where the mask head (p >= 0.5) and the sign of the signed\n                     distance head disagree (single model; no sampling needed)\n  random             uniform random order (reference)\nReported: AURC (area under the risk-coverage curve), E-AURC (AURC minus that of the oracle\norder for the same predictions), mAP of accepted images at coverage 0.5 / 0.7 / 0.8 / 0.9,\npaired image-bootstrap CI of the AURC difference against ens_entropy, and an operating\npoint: the uncertainty threshold that keeps 90% of validation images, applied to test\n(realised coverage and accepted mAP).\n",
+  "provenance": {
+    "script": "eval\\e15_selective.py",
+    "timestamp_utc": "2026-10-31T04:19:50+00:00",
+    "git": {
+      "commit": "677c38c170db6723f5e76eb3850b84a5280938e8",
+      "dirty": true
+    },
+    "seed": 0,
+    "python": "3.13.0",
+    "torch": "2.6.0+cu124",
+    "cuda": "12.4",
+    "gpu": "NVIDIA GeForce RTX 4050 Laptop GPU",
+    "n_boot": 1000
+  }
+}

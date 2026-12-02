@@ -1,0 +1,295 @@
+{
+  "distance_unit": "inlines",
+  "bins": [
+    "10",
+    "20",
+    "30-40",
+    "50-80",
+    ">=90"
+  ],
+  "draws": {
+    "K80_draw0": {
+      "threshold": 0.07599999999999996,
+      "heldout_salt_tiles": 53,
+      "by_distance": {
+        "10": {
+          "salt_tiles": 44,
+          "sections": 13,
+          "missed_salt": 0.030880751170277998
+        },
+        "20": {
+          "salt_tiles": 4,
+          "sections": 2,
+          "missed_salt": 0.0
+        },
+        "30-40": {
+          "salt_tiles": 0,
+          "sections": 0,
+          "missed_salt": null
+        },
+        "50-80": {
+          "salt_tiles": 2,
+          "sections": 2,
+          "missed_salt": 0.0
+        },
+        ">=90": {
+          "salt_tiles": 3,
+          "sections": 2,
+          "missed_salt": 0.026830557758392812
+        }
+      },
+      "distance_values": [
+        10,
+        20,
+        40,
+        70,
+        80,
+        90,
+        100
+      ]
+    },
+    "K80_draw1": {
+      "threshold": 0.007000000000000006,
+      "heldout_salt_tiles": 56,
+      "by_distance": {
+        "10": {
+          "salt_tiles": 42,
+          "sections": 15,
+          "missed_salt": 5.413716191342385e-05
+        },
+        "20": {
+          "salt_tiles": 14,
+          "sections": 4,
+          "missed_salt": 0.0005796534434923848
+        },
+        "30-40": {
+          "salt_tiles": 0,
+          "sections": 0,
+          "missed_salt": null
+        },
+        "50-80": {
+          "salt_tiles": 0,
+          "sections": 0,
+          "missed_salt": null
+        },
+        ">=90": {
+          "salt_tiles": 0,
+          "sections": 0,
+          "missed_salt": null
+        }
+      },
+      "distance_values": [
+        10,
+        20,
+        40,
+        70
+      ]
+    },
+    "K80_draw2": {
+      "threshold": 0.07799999999999996,
+      "heldout_salt_tiles": 49,
+      "by_distance": {
+        "10": {
+          "salt_tiles": 38,
+          "sections": 13,
+          "missed_salt": 0.042894596928459136
+        },
+        "20": {
+          "salt_tiles": 6,
+          "sections": 1,
+          "missed_salt": 0.1010848186721296
+        },
+        "30-40": {
+          "salt_tiles": 5,
+          "sections": 1,
+          "missed_salt": 0.0
+        },
+        "50-80": {
+          "salt_tiles": 0,
+          "sections": 0,
+          "missed_salt": null
+        },
+        ">=90": {
+          "salt_tiles": 0,
+          "sections": 0,
+          "missed_salt": null
+        }
+      },
+      "distance_values": [
+        10,
+        20,
+        30,
+        40,
+        50
+      ]
+    },
+    "K100_draw0": {
+      "threshold": 0.05699999999999994,
+      "heldout_salt_tiles": 34,
+      "by_distance": {
+        "10": {
+          "salt_tiles": 32,
+          "sections": 11,
+          "missed_salt": 0.0001852426247587538
+        },
+        "20": {
+          "salt_tiles": 2,
+          "sections": 1,
+          "missed_salt": 0.0
+        },
+        "30-40": {
+          "salt_tiles": 0,
+          "sections": 0,
+          "missed_salt": null
+        },
+        "50-80": {
+          "salt_tiles": 0,
+          "sections": 0,
+          "missed_salt": null
+        },
+        ">=90": {
+          "salt_tiles": 0,
+          "sections": 0,
+          "missed_salt": null
+        }
+      },
+      "distance_values": [
+        10,
+        20
+      ]
+    },
+    "K100_draw1": {
+      "threshold": 0.050999999999999934,
+      "heldout_salt_tiles": 36,
+      "by_distance": {
+        "10": {
+          "salt_tiles": 33,
+          "sections": 12,
+          "missed_salt": 0.007566911691220496
+        },
+        "20": {
+          "salt_tiles": 3,
+          "sections": 2,
+          "missed_salt": 0.0
+        },
+        "30-40": {
+          "salt_tiles": 0,
+          "sections": 0,
+          "missed_salt": null
+        },
+        "50-80": {
+          "salt_tiles": 0,
+          "sections": 0,
+          "missed_salt": null
+        },
+        ">=90": {
+          "salt_tiles": 0,
+          "sections": 0,
+          "missed_salt": null
+        }
+      },
+      "distance_values": [
+        10,
+        20,
+        40
+      ]
+    },
+    "K100_draw2": {
+      "threshold": 0.09399999999999997,
+      "heldout_salt_tiles": 35,
+      "by_distance": {
+        "10": {
+          "salt_tiles": 35,
+          "sections": 11,
+          "missed_salt": 0.007627821776918085
+        },
+        "20": {
+          "salt_tiles": 0,
+          "sections": 0,
+          "missed_salt": null
+        },
+        "30-40": {
+          "salt_tiles": 0,
+          "sections": 0,
+          "missed_salt": null
+        },
+        "50-80": {
+          "salt_tiles": 0,
+          "sections": 0,
+          "missed_salt": null
+        },
+        ">=90": {
+          "salt_tiles": 0,
+          "sections": 0,
+          "missed_salt": null
+        }
+      },
+      "distance_values": [
+        10,
+        20,
+        70
+      ]
+    }
+  },
+  "pooled_over_draws": {
+    "K80": {
+      "10": {
+        "salt_tiles": 124,
+        "missed_salt": 0.024121141093339054
+      },
+      "20": {
+        "salt_tiles": 24,
+        "missed_salt": 0.02560933584340296
+      },
+      "30-40": {
+        "salt_tiles": 5,
+        "missed_salt": 0.0
+      },
+      "50-80": {
+        "salt_tiles": 2,
+        "missed_salt": 0.0
+      },
+      ">=90": {
+        "salt_tiles": 3,
+        "missed_salt": 0.026830557758392812
+      }
+    },
+    "K100": {
+      "10": {
+        "salt_tiles": 100,
+        "missed_salt": 0.005226096119946895
+      },
+      "20": {
+        "salt_tiles": 5,
+        "missed_salt": 0.0
+      },
+      "30-40": {
+        "salt_tiles": 0,
+        "missed_salt": null
+      },
+      "50-80": {
+        "salt_tiles": 0,
+        "missed_salt": null
+      },
+      ">=90": {
+        "salt_tiles": 0,
+        "missed_salt": null
+      }
+    }
+  },
+  "definitions": "Further CPU analyses (test-image overlap, per-image and per-body missed salt, F3 distance, ensemble size, native resolution, trace statistics). Cached outputs only.\n\nParts (python e55_cpu_checks3.py <part>; each writes results/cpu_checks3_<part>.json):\n  overlap  replays the original split (train_test_split on train.csv order, seed 42: test 0.1,\n           then validation 0.1 of the rest) and the clean split (CLEAN_SPLIT seed, coverage-\n           stratified). Counts clean-test images that were in the original test or validation part\n           (both informed design choices). Then, with the clean RCPS threshold refitted on the\n           unchanged calibration part, missed salt, precision and mAP on the clean test part with\n           and without those images, and the fixed MMD monitor's clean false-alarm rate on 1000\n           batches of 50 drawn only from the non-overlapping clean-test tiles.\n  tails    distribution of per-image missed salt over test images with salt, at the original\n           (0.215, original test) and clean (0.107, clean test) RCPS thresholds: mean, median,\n           75/90/95th percentiles, max, share above alpha.\n  bodies   salt bodies = 8-connected components of the true mask (128 x 128 cache). A body is\n           found if at least one of its pixels is predicted at the threshold, and covered if at\n           least half are. Recall overall and by body size (pixels: < 100, 100-999, >= 1000),\n           original (0.215) and clean (0.107) protocols, 95% percentile intervals from 2000\n           resamples of images.\n  f3dist   F3 held-out tiles of the six K = 80 / 100 draws (e34 re-run per-tile outputs).\n           Distance of each held-out tile's inline section to the nearest labelled (fine-tune or\n           calibration) section of the same volume, in inlines. Missed salt of held-out salt tiles\n           at each draw's renewed RCPS threshold (alpha 0.10, delta 0.1), by distance bin.\n           Three draws per K: descriptive only.\n",
+  "runtime_min": 0.02,
+  "provenance": {
+    "script": "eval\\e55_review3_cpu.py",
+    "timestamp_utc": "2026-12-02T07:59:31+00:00",
+    "git": {
+      "commit": "677c38c170db6723f5e76eb3850b84a5280938e8",
+      "dirty": true
+    },
+    "seed": 55,
+    "python": "3.13.0",
+    "torch": "2.6.0+cu124",
+    "cuda": "12.4",
+    "gpu": "NVIDIA GeForce RTX 4050 Laptop GPU"
+  }
+}
