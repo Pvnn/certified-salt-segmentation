@@ -16,8 +16,12 @@ checkpoints/
 *.pt
 *.zip
 
-# Logs (Ignore log files but keep the directory if needed)
-logs/*.log
+# Logs
+logs/
+*.log
+
+# Cached per-pixel predictions (regenerate with eval/e01_cache_predictions.py)
+results/cache/
 
 # IDE & OS
 .vscode/
@@ -31,7 +35,9 @@ lightning_logs/
 tb_logs/
 runs/
 
-# Manuscript specific artifacts
-drafts/
-logs/
+# External datasets (re-downloadable; see README)
+data_external/
 
+# Documents
+*.pdf
+*.docx
