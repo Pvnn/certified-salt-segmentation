@@ -148,7 +148,19 @@ class SaltFormer(SegmentationModel):
         classes: int = 2,
         activation: Optional[Union[str, callable]] = None,
         aux_params: Optional[dict] = {"classes":2},
+        head_dropout: float = 0.0,
+        inplace_ds_dropout: bool = True,
     ):
+        """
+        head_dropout: Dropout2d probability applied to the final decoder feature
+            before the mask, edge and DTM heads. This is the documented MC-dropout
+            site for retrained (v2) models.
+        inplace_ds_dropout: legacy behaviour. When True, the deep-supervision
+            Dropout2d of logit_pixel1 runs in place on the final decoder feature,
+            so the heads see its dropout mask as a side effect. Kept True so the
+            original checkpoints behave exactly as they were trained; v2 sets it
+            False and uses head_dropout instead.
+        """
         super().__init__()
 
         self.encoder = get_encoder(
@@ -175,31 +187,31 @@ class SaltFormer(SegmentationModel):
         #deep supervision
         num_filters=32
         self.logit_pixel5 = nn.Sequential(
-            nn.Dropout2d(p=0.5, inplace=True),
+            nn.Dropout2d(p=0.5, inplace=inplace_ds_dropout),
             nn.Conv2d(decoder_channels[0], num_filters, kernel_size=3, padding=1),
             nn.BatchNorm2d(num_filters),
             nn.Conv2d(num_filters, 1, kernel_size=1),
         )
         self.logit_pixel4 = nn.Sequential(
-            nn.Dropout2d(p=0.5, inplace=True),
+            nn.Dropout2d(p=0.5, inplace=inplace_ds_dropout),
             nn.Conv2d(decoder_channels[1], num_filters, kernel_size=3, padding=1),
             nn.BatchNorm2d(num_filters),
             nn.Conv2d(num_filters, 1, kernel_size=1),
         )
         self.logit_pixel3 = nn.Sequential(
-            nn.Dropout2d(p=0.5, inplace=True),
+            nn.Dropout2d(p=0.5, inplace=inplace_ds_dropout),
             nn.Conv2d(decoder_channels[2], num_filters, kernel_size=3, padding=1),
             nn.BatchNorm2d(num_filters),
             nn.Conv2d(num_filters, 1, kernel_size=1),
         )
         self.logit_pixel2 = nn.Sequential(
-            nn.Dropout2d(p=0.5, inplace=True),
+            nn.Dropout2d(p=0.5, inplace=inplace_ds_dropout),
             nn.Conv2d(decoder_channels[3], num_filters, kernel_size=3, padding=1),
             nn.BatchNorm2d(num_filters),
             nn.Conv2d(num_filters, 1, kernel_size=1),
         )
         self.logit_pixel1 = nn.Sequential(
-            nn.Dropout2d(p=0.5, inplace=True),
+            nn.Dropout2d(p=0.5, inplace=inplace_ds_dropout),
             nn.Conv2d(decoder_channels[4], num_filters, kernel_size=3, padding=1),
             nn.BatchNorm2d(num_filters),
             nn.Conv2d(num_filters, 1, kernel_size=1),
@@ -224,6 +236,7 @@ class SaltFormer(SegmentationModel):
             in_channels=decoder_channels[-1],
             out_channels=1
         )
+        self.head_dropout = nn.Dropout2d(p=head_dropout) if head_dropout > 0 else nn.Identity()
 
         self.name = "SaltFormer-{}".format(encoder_name)
         self.initialize()
@@ -260,9 +273,10 @@ class SaltFormer(SegmentationModel):
             self.logit_pixel5(u5),
         )
         #mtl
-        masks = self.segmentation_head(decoder_output[-1])
-        edge = self.classification_head(decoder_output[-1])
-        sdm = self.regression_head(decoder_output[-1])
+        head_in = self.head_dropout(decoder_output[-1])
+        masks = self.segmentation_head(head_in)
+        edge = self.classification_head(head_in)
+        sdm = self.regression_head(head_in)
 
         return masks, edge, sdm, logit_pixel, logit_image
 

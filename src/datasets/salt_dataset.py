@@ -7,12 +7,32 @@ from torchvision.transforms import Compose
 
 
 class SaltDataset(Dataset):
-    def __init__(self, items, img_height, img_width, transforms=t.ToTensor()):
+    def __init__(self, items, img_height, img_width, transforms=t.ToTensor(), dtm_mode='interior'):
+        """dtm_mode: 'interior' (legacy) = normalised distance inside salt, 0 at the
+        boundary and everywhere outside; 'signed' = normalised signed distance in
+        [-1, 1], positive inside salt, negative outside, 0 on the boundary."""
         super(SaltDataset, self).__init__()
         self.data = items
         self.img_height = img_height
         self.img_width = img_width
         self.transforms = transforms
+        if dtm_mode not in ('interior', 'signed'):
+            raise ValueError(f'Unknown dtm_mode: {dtm_mode}')
+        self.dtm_mode = dtm_mode
+
+    @staticmethod
+    def _compute_signed_dtm(img_gt):
+        posmask = img_gt.astype(bool)
+        if not posmask.any():
+            return -np.ones(img_gt.shape)
+        if posmask.all():
+            return np.ones(img_gt.shape)
+        posdis = distance(posmask)
+        negdis = distance(~posmask)
+        sdm = posdis / posdis.max() - negdis / negdis.max()
+        boundary = segmentation.find_boundaries(posmask, mode='inner')
+        sdm[boundary] = 0
+        return sdm
 
     def _rle2mask(self, rle):
         # position,length
@@ -61,7 +81,10 @@ class SaltDataset(Dataset):
         data = copy.deepcopy(self.data[idx])
         data = self.transforms(data)
         data['edge'] = segmentation.find_boundaries(data['mask'],mode='inner')
-        data['sdm'] = self._compute_dtm(data['mask'])
+        if self.dtm_mode == 'signed':
+            data['sdm'] = self._compute_signed_dtm(data['mask'])
+        else:
+            data['sdm'] = self._compute_dtm(data['mask'])
         return data
 
     def __len__(self):

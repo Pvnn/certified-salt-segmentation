@@ -14,6 +14,22 @@ from src.nets.saltformer import SaltFormer  # SaltDDN import removed — module 
 from src.utils import create_lr_scheduler,labels_one_hot
 from src.utils.metric import KIoU
 
+def svls_targets(mask, sigma=1.0):
+    """Spatially varying label smoothing (Islam and Glocker, IPMI 2021) for a binary mask:
+    the label map convolved with the SVLS kernel (replicate padding), so targets are soft
+    only next to the boundary and stay 0/1 elsewhere. Kernel as in the authors' code
+    (github.com/mobarakol/SVLS, get_svls_filter_3d), in 2D: a normalised 3x3 Gaussian whose
+    centre weight is replaced by the sum of the neighbour weights, renormalised, so the
+    pixel's own label keeps half the weight."""
+    r = torch.arange(-1, 2, dtype=torch.float32, device=mask.device)
+    g = torch.exp(-(r[:, None] ** 2 + r[None, :] ** 2) / (2 * sigma ** 2))
+    g = g / g.sum()
+    g[1, 1] = 1 - g[1, 1]
+    k = (g / g.sum()).view(1, 1, 3, 3)
+    m = F.pad(mask.float().unsqueeze(1), (1, 1, 1, 1), mode='replicate')
+    return F.conv2d(m, k).squeeze(1)
+
+
 def symmetric_lovasz(outputs, targets):
     return (lovasz_hinge(outputs, targets) + lovasz_hinge(-outputs, 1 - targets)) / 2
 
@@ -85,8 +101,25 @@ class MultiTaskModule(pl.LightningModule):
 
         truth_image = (salt_truth.sum(dim=(1, 2)) > 0).float()
         loss0 = deep_supervised_criterion(salt_pred, logit_pixel, logit_image, salt_truth, truth_image)
-        salt_target = labels_one_hot(salt_pred, salt_truth)
-        loss1 = self.hparams.loss_hparams['epsilon']*self.loss_masks(salt_pred, salt_target.float())+self.hparams.loss_hparams['mu']*symmetric_lovasz(salt_pred.squeeze(1), salt_target)
+        mask_loss = self.hparams.loss_hparams.get('mask_loss', 'legacy')
+        if mask_loss == 'legacy':
+            # Original formulation. With activation=softmax2d these terms receive
+            # probabilities in place of logits.
+            salt_target = labels_one_hot(salt_pred, salt_truth)
+            loss1 = self.hparams.loss_hparams['epsilon']*self.loss_masks(salt_pred, salt_target.float())+self.hparams.loss_hparams['mu']*symmetric_lovasz(salt_pred.squeeze(1), salt_target)
+        else:
+            # v2: the head outputs raw 2-class logits; z = l1 - l0 is the binary logit,
+            # so BCE on z equals 2-class cross-entropy.
+            z = salt_pred[:, 1] - salt_pred[:, 0]
+            ce_target = salt_truth.float()
+            if self.hparams.loss_hparams.get('label_smoothing') == 'svls':
+                # soft targets for the CE term only; the Lovasz term keeps the hard mask
+                ce_target = svls_targets(salt_truth, self.hparams.loss_hparams.get('svls_sigma', 1.0))
+            loss1 = F.binary_cross_entropy_with_logits(z, ce_target)
+            if mask_loss == 'ce_lovasz':
+                loss1 = loss1 + self.hparams.loss_hparams.get('lovasz_weight', 0.5) * symmetric_lovasz(z, salt_truth.float())
+            elif mask_loss != 'ce':
+                raise ValueError(f'Unknown mask_loss: {mask_loss}')
 
         edge_target = labels_one_hot(edge_pred, edge_truth)
         # print(edge_target.shape)
@@ -96,8 +129,16 @@ class MultiTaskModule(pl.LightningModule):
         optimizer_idx=0
         if(optimizer_idx == 0):
             #loss =0.01*loss0+ 0.2*loss1 + loss2 + 0.8*loss3 #0.6*loss1 + 0.3*loss2+0.1*loss3#,loss2,loss3#
-            loss = self.awloss(0.05*loss0,0.1*loss1,loss2,loss3)
+            if mask_loss == 'legacy':
+                loss = self.awloss(0.05*loss0,0.1*loss1,loss2,loss3)
+            elif self.hparams.loss_hparams.get('aux_tasks', True):
+                # deep supervision + image classifier, mask, edge and DTM under AWL
+                loss = self.awloss(0.05*loss0,loss1,loss2,loss3)
+            else:
+                # mask loss only: edge, DTM and deep-supervision heads receive no gradient
+                loss = loss1
             self.log('train_total_loss', loss, on_step=True, on_epoch=True, sync_dist=True)
+            self.log('train_mask_loss', loss1, on_step=False, on_epoch=True, sync_dist=True)
 
             #salt_pred_numpy = salt_pred.cpu().detach().numpy()
 
@@ -187,7 +228,8 @@ class MultiTaskModule(pl.LightningModule):
             optimizer, self.hparams.lr_scheduler_name, **self.hparams.lr_scheduler_hparams)
         lr_scheduler = scheduler
         if self.hparams.lr_scheduler_name == 'plateau':
-            lr_scheduler = {"scheduler": scheduler, "monitor": "train_total_loss",}
+            monitor = self.hparams.lr_scheduler_hparams.get('lr_scheduler_monitor', 'train_total_loss')
+            lr_scheduler = {"scheduler": scheduler, "monitor": monitor,}
         # scheduler = optim.lr_scheduler.MultiStepLR(
         #     optimizer, milestones=[20, 40, 80], gamma=0.1)
         #

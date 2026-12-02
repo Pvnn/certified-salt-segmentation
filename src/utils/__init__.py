@@ -94,7 +94,8 @@ def create_lr_scheduler(optimizer, lr_scheduler, **kwargs):
     if lr_scheduler == 'plateau':
         patience = kwargs.get('lr_scheduler_patience', 10) // kwargs.get('validation_interval', 1)
         factor = kwargs.get('lr_scheduler_gamma', 0.1)
-        lr_scheduler = optim.lr_scheduler.ReduceLROnPlateau(optimizer, patience=patience, factor=factor, eps=0)
+        mode = kwargs.get('lr_scheduler_mode', 'min')  # 'max' when the monitored metric is val_mAP
+        lr_scheduler = optim.lr_scheduler.ReduceLROnPlateau(optimizer, mode=mode, patience=patience, factor=factor, eps=0)
     elif lr_scheduler == 'step':
         step_size = kwargs['lr_scheduler_step_size']
         gamma = kwargs.get('lr_scheduler_gamma', 0.1)

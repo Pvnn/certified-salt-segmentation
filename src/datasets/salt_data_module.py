@@ -14,6 +14,14 @@ import torchvision.transforms as T
 from src.transforms.unet_transforms import *
 from .salt_dataset import SaltDataset
 import pytorch_lightning as pl
+import os
+import numpy as np
+
+# Clean evaluation protocol (opt-in, SALT_SPLIT=clean or split_protocol='clean'): the 4000
+# labelled TGS images split into four disjoint parts, stratified by salt-coverage class
+# (0, (0, 0.1], (0.1, 0.5], > 0.5), with a seed of its own (the default split uses 42).
+CLEAN_SPLIT = {'seed': 20261112,
+               'sizes': {'train': 3000, 'model_selection': 300, 'calibration': 300, 'test': 400}}
 
 
 class SaltDataModule(pl.LightningDataModule):
@@ -25,8 +33,29 @@ class SaltDataModule(pl.LightningDataModule):
         , data_dir: str = "path/to/dir"
         , splits: Sequence = [.8, .1, .1]
         , stratify: str = None
-        , batch_size: int = 32):
+        , batch_size: int = 32
+        , dtm_mode: str = 'interior'
+        , shuffle_train: bool = False
+        , coherent_noise_aug: float = 0.0
+        , split_protocol: Optional[str] = None):
+        # dtm_mode / shuffle_train default to the legacy behaviour; v2 training sets
+        # dtm_mode='signed' and shuffle_train=True.
+        # split_protocol: None -> environment variable SALT_SPLIT, else 'default'.
+        #   'default'  the legacy split (random_state=42, `splits`), used by every existing result
+        #   'clean'    four disjoint parts, see CLEAN_SPLIT below; datasets = [train,
+        #              model_selection, test, calibration], so the validation loader (early
+        #              stopping / checkpointing) is the model-selection part and the test loader
+        #              is the test part; the calibration part is exposed as calib_dataloader().
         super().__init__()
+        if split_protocol is None:
+            split_protocol = os.environ.get('SALT_SPLIT', 'default') or 'default'
+        if split_protocol not in ('default', 'clean'):
+            raise ValueError(f'unknown split_protocol {split_protocol!r}')
+        self.split_protocol = split_protocol
+        self.dtm_mode = dtm_mode
+        self.shuffle_train = shuffle_train
+        # probability of applying CoherentNoise to a training image (0 = off, legacy)
+        self.coherent_noise_aug = coherent_noise_aug
         self.data_dir = data_dir
         self.splits = splits
         self.stratify = stratify
@@ -51,7 +80,9 @@ class SaltDataModule(pl.LightningDataModule):
                                 T.RandomApply([HorizontalFlip()]),
                                 geometric_transform,
                                 brightness_transform,
-                                ResizeToNxN(self.img_size),HWCtoCHW(),CHWNormalize(self.mean,self.std)])
+                                ResizeToNxN(self.img_size),
+                                T.RandomApply([CoherentNoise()], p=self.coherent_noise_aug),
+                                HWCtoCHW(),CHWNormalize(self.mean,self.std)])
         self.valid_transform = T.Compose([PrepareImageAndMask(),
                                 ResizeToNxN(self.img_size),HWCtoCHW(),CHWNormalize(self.mean,self.std)])
 
@@ -82,6 +113,10 @@ class SaltDataModule(pl.LightningDataModule):
             mask[mask>0]=255
             data = {'input':img,'mask':mask,'z':item[2]}
             all_data.append(data)
+        self.image_ids = [Path(item[0]).stem for item in lines]
+        if self.split_protocol == 'clean':
+            self._clean_split(all_data)
+            return
         # split
         stratify=None
         if self.stratify == 'coverage':
@@ -104,6 +139,29 @@ class SaltDataModule(pl.LightningDataModule):
             train_ds,valid_ds = train_test_split(
                 train_ds, test_size=valid_size,random_state=42,stratify=stratify)
             self.datasets=[train_ds, valid_ds, test_ds]
+    @staticmethod
+    def clean_coverage_class(mask):
+        """Coverage class for the clean split: 0 empty, 1 (0, 0.1], 2 (0.1, 0.5], 3 > 0.5."""
+        cov = float((np.asarray(mask) > 0).mean())
+        return 0 if cov == 0 else (1 if cov <= 0.1 else (2 if cov <= 0.5 else 3))
+
+    def _clean_split(self, all_data):
+        """Disjoint train / model-selection / calibration / test parts, stratified by coverage class."""
+        sizes, seed = CLEAN_SPLIT['sizes'], CLEAN_SPLIT['seed']
+        if len(all_data) != sum(sizes.values()):
+            raise ValueError(f"clean split expects {sum(sizes.values())} images, found {len(all_data)}")
+        idx = np.arange(len(all_data))
+        cls = np.array([self.clean_coverage_class(d['mask']) for d in all_data])
+        rest, test = train_test_split(idx, test_size=sizes['test'], random_state=seed, stratify=cls)
+        rest, calib = train_test_split(rest, test_size=sizes['calibration'], random_state=seed, stratify=cls[rest])
+        train, sel = train_test_split(rest, test_size=sizes['model_selection'], random_state=seed,
+                                      stratify=cls[rest])
+        parts = {'train': train, 'model_selection': sel, 'calibration': calib, 'test': test}
+        self.split_indices = {k: np.sort(v) for k, v in parts.items()}
+        self.split_coverage_counts = {k: np.bincount(cls[v], minlength=4).tolist() for k, v in parts.items()}
+        pick = lambda k: [all_data[i] for i in self.split_indices[k]]
+        self.datasets = [pick('train'), pick('model_selection'), pick('test'), pick('calibration')]
+
     def depth_to_class(self, val):
         dc = val['z']/100
         for i in range(0,11):
@@ -132,24 +190,34 @@ class SaltDataModule(pl.LightningDataModule):
     def setup(self, stage: Optional[str] = None):
         if stage == "fit" or stage is None:
             self.train_dataset = SaltDataset(
-                self.datasets[0], self.orig_img_size, self.orig_img_size, self.train_transform)
+                self.datasets[0], self.orig_img_size, self.orig_img_size, self.train_transform, self.dtm_mode)
             self.valid_dataset = SaltDataset(
-                self.datasets[1], self.orig_img_size, self.orig_img_size, self.valid_transform)
+                self.datasets[1], self.orig_img_size, self.orig_img_size, self.valid_transform, self.dtm_mode)
+            if self.split_protocol == 'clean':
+                self.calib_dataset = SaltDataset(
+                    self.datasets[3], self.orig_img_size, self.orig_img_size, self.valid_transform, self.dtm_mode)
         if stage == "test":
             i = 2 if len(self.splits) > 2 else 1
             self.test_dataset = SaltDataset(
-                self.datasets[i], self.orig_img_size, self.orig_img_size, self.valid_transform)
+                self.datasets[i], self.orig_img_size, self.orig_img_size, self.valid_transform, self.dtm_mode)
 
     def train_dataloader(self, num_workers: int = 0):
         # num_workers=0 for Windows compatibility (avoids OpenBLAS OOM with multiprocessing)
         # Set to 4+ on Linux/RTX 4000 Ada for faster data loading
-        return DataLoader(self.train_dataset, batch_size=self.batch_size, num_workers=num_workers, pin_memory=True)
+        return DataLoader(self.train_dataset, batch_size=self.batch_size, shuffle=self.shuffle_train,
+                          num_workers=num_workers, pin_memory=True)
 
     def val_dataloader(self, num_workers: int = 0):
         return DataLoader(self.valid_dataset, batch_size=self.batch_size, num_workers=num_workers, pin_memory=True)
 
     def test_dataloader(self, num_workers: int = 0):
         return DataLoader(self.test_dataset, batch_size=self.batch_size, num_workers=num_workers, pin_memory=True)
+
+    def calib_dataloader(self, num_workers: int = 0):
+        """Calibration part of the clean split (thresholds and monitor reference only)."""
+        if self.split_protocol != 'clean':
+            raise RuntimeError('calib_dataloader exists only for the clean split')
+        return DataLoader(self.calib_dataset, batch_size=self.batch_size, num_workers=num_workers, pin_memory=True)
 
     def teardown(self, stage: str):
         pass

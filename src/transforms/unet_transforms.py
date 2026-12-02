@@ -98,6 +98,31 @@ class HorizontalFlip(object):
         return data
 
 
+class CoherentNoise(object):
+    """Additive dipping coherent noise on the [0, 1] image (applied after resizing).
+
+    raw' = clip(raw + A sin(2 pi (x sin(dip) + y cos(dip)) / L + phase), 0, 1) with
+    A ~ U(min_amp, max_amp), L ~ U(min_wavelength, max_wavelength) px, dip ~ U(0, 180) deg.
+    The ranges are wider than the evaluation sweep in eval/e10_coherent_noise.py
+    (dip 20-60 deg, L in {5, 10, 20}, A up to 0.3) but do not reach its largest amplitude.
+    """
+
+    def __init__(self, min_amp=0.02, max_amp=0.2, min_wavelength=4, max_wavelength=30):
+        self.min_amp, self.max_amp = min_amp, max_amp
+        self.min_wavelength, self.max_wavelength = min_wavelength, max_wavelength
+
+    def __call__(self, data):
+        img = data['input']
+        h, w = img.shape[:2]
+        yy, xx = np.mgrid[0:h, 0:w]
+        dip = np.deg2rad(np.random.uniform(0, 180))
+        wavelength = np.random.uniform(self.min_wavelength, self.max_wavelength)
+        noise = np.random.uniform(self.min_amp, self.max_amp) * np.sin(
+            2 * np.pi * (xx * np.sin(dip) + yy * np.cos(dip)) / wavelength + np.random.uniform(0, 2 * np.pi))
+        data['input'] = np.clip(img + noise[..., None], 0, 1).astype(img.dtype)
+        return data
+
+
 class BrightnessShift(object):
     """Brightness shift."""
 
