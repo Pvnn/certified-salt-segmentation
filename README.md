@@ -35,6 +35,8 @@ Tested on Windows with Python 3.13, PyTorch 2.6 (CUDA 12.4), PyTorch Lightning 2
 segmentation-models-pytorch 0.3.3 and one NVIDIA RTX 4050 Laptop GPU (6 GB).
 
 ```powershell
+git clone https://github.com/Pvnn/certified-salt-segmentation.git
+cd certified-salt-segmentation
 python -m venv env
 .\env\Scripts\pip install -r requirements.txt
 ```
