@@ -57,31 +57,49 @@ def main():
     ap.add_argument('--set', default='legacy', help="'legacy' or 'v2_<variant>', e.g. v2_mtl")
     ap.add_argument('--mc-passes', type=int, default=30)
     ap.add_argument('--seed', type=int, default=0)
+    ap.add_argument('--splits', default='val,test',
+                    help="comma-separated: val, test, calibration (clean protocol's calibration part)")
+    ap.add_argument('--keys', default=None,
+                    help='comma-separated array names to write (default all); existing files are never '
+                         'overwritten when --keys is given')
+    ap.add_argument('--manifest-name', default='cache_manifest', help='result file base name')
     args = ap.parse_args()
+    keys = None if args.keys is None else set(args.keys.split(','))
 
     members = model_set(args.set)
     out_dir = cache_dir(args.set)
     os.makedirs(out_dir, exist_ok=True)
     dm = data_module(batch_size=16)
     models = {name: load_model(name) for name in members}
-    loaders = {'val': dm.val_dataloader(num_workers=0), 'test': dm.test_dataloader(num_workers=0)}
+    make = {'val': lambda: dm.val_dataloader(num_workers=0), 'test': lambda: dm.test_dataloader(num_workers=0),
+            'calibration': lambda: dm.calib_dataloader(num_workers=0)}
+    loaders = {s: make[s]() for s in args.splits.split(',')}
 
     manifest = {'set': args.set, 'members': members, 'primary': members[0], 'splits': {}}
     for split, loader in loaders.items():
         arrays = run_split(loader, models, args.mc_passes, args.seed)
+        if keys is not None:
+            ref = os.path.join(out_dir, f'{split}_mask.npy')
+            if os.path.exists(ref):     # same images in the same order as the existing cache
+                assert np.array_equal(np.load(ref), arrays['mask']), f'{split}: mask order differs from cache'
+            arrays = {k: v for k, v in arrays.items() if k in keys}
+            for k in arrays:
+                assert not os.path.exists(os.path.join(out_dir, f'{split}_{k}.npy')), f'{split}_{k} exists'
         for key, arr in arrays.items():
             np.save(os.path.join(out_dir, f'{split}_{key}.npy'), arr)
         manifest['splits'][split] = {k: list(v.shape) for k, v in arrays.items()}
         print(split, manifest['splits'][split])
-    with open(os.path.join(out_dir, 'members.json'), 'w') as f:
-        json.dump(members, f)
+    if keys is None:
+        with open(os.path.join(out_dir, 'members.json'), 'w') as f:
+            json.dump(members, f)
 
     manifest['provenance'] = provenance(__file__, args.seed, {
         'mc_passes': args.mc_passes,
         'checkpoints': {k: {'path': os.path.basename(checkpoint_path(k)), 'sha256': file_sha256(checkpoint_path(k))}
                         for k in members},
     })
-    write_json(manifest, result_file('cache_manifest', args.set))
+    manifest['splits_requested'], manifest['keys'] = args.splits, args.keys
+    write_json(manifest, result_file(args.manifest_name, args.set))
 
 
 if __name__ == '__main__':

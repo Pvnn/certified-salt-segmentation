@@ -76,12 +76,20 @@ def main():
     ap.add_argument('--set', default='v2_mtl_long')
     ap.add_argument('--seed', type=int, default=0)
     ap.add_argument('--smoke', action='store_true', help='tiny subsets, no output file')
+    ap.add_argument('--fit-split', default='val',
+                    help="part that fits the gate thresholds: val (original) or calibration (clean protocol)")
     args = ap.parse_args()
+    from common import check_fit_split, fit_loader
+    check_fit_split(args.fit_split)
     seed_everything(args.seed)
     rng = np.random.default_rng(args.seed)
     members = cached_members(args.set)
-    cal = json.load(open(os.path.join(RESULTS_DIR, result_file('calibration', args.set))))
-    temps = {r: cal['regimes'][r]['calibrators']['temperature']['theta'][0] for r in ('deterministic', 'ensemble')}
+    cal_path = os.path.join(RESULTS_DIR, result_file('calibration', args.set))
+    if os.path.exists(cal_path):
+        cal = json.load(open(cal_path))
+        temps = {r: cal['regimes'][r]['calibrators']['temperature']['theta'][0] for r in ('deterministic', 'ensemble')}
+    else:   # no post-hoc calibrator fitted for this set (clean protocol): the *_ts entries equal the raw ones
+        temps = {'deterministic': 1.0, 'ensemble': 1.0}
     conf = json.load(open(os.path.join(RESULTS_DIR, result_file('conformal', args.set))))['regimes']['ensemble']
 
     dm = data_module(batch_size=16)
@@ -90,7 +98,7 @@ def main():
     items = [train_ds[i] for i in tqdm(tr_idx, desc='TGS train')]
     train = np.stack([np.asarray(it['input']) for it in items])
     train_cls = np.array([int(np.asarray(it['mask']).sum() > 0) for it in items])
-    val = torch.cat([b['input'] for b in dm.val_dataloader()]).numpy()
+    val = torch.cat([b['input'] for b in fit_loader(dm, args.fit_split)]).numpy()
     batches = list(dm.test_dataloader())
     tgs = torch.cat([b['input'] for b in batches]).numpy()
     y_tgs = torch.cat([b['mask'] for b in batches]).numpy() > 0
@@ -107,7 +115,8 @@ def main():
     gates = lambda s: {f'{g}+amplitude': (s[g] > q95[g]) | (s['amplitude'] > q95['amplitude'])
                        for g in ('maha', 'gda', 'knn')}
 
-    out = {'set': args.set, 'members': members, 'n_f3_tiles': int(len(x_f3)),
+    out = {'set': args.set, 'members': members, 'fit_split': args.fit_split, 'temperatures': temps,
+           'temperature_fitted': os.path.exists(cal_path), 'n_f3_tiles': int(len(x_f3)),
            'n_f3_salt_tiles': int(y_f3.reshape(len(y_f3), -1).any(1).sum()), 'segmentation_calibration': {}}
     z_f3, z_tgs = run_f3['z'], run_tgs['z']
     p_f3, p_tgs = sigmoid(z_f3).mean(0), sigmoid(z_tgs).mean(0)

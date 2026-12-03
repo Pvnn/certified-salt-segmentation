@@ -44,6 +44,17 @@ from src.datasets.salt_dataset import SaltDataset
 from src.utils.metric import indiv_scores
 
 SHIFTS = ('coherent_A0.3_L10', 'random_noise')
+# band-limited noise of e48 (clean-protocol family): 'band_A<amp>_L<wavelength>'; selectable with --shifts
+BAND = lambda name: (float(name.split('_')[1][1:]), float(name.split('_')[2][1:]))
+
+
+def band_field(h, w, wl, rng):
+    """Unit-std band-limited Gaussian field, the e48 band_noise filter (radial band [1/(wl*sqrt2), sqrt2/wl])."""
+    fy, fx = np.meshgrid(np.fft.fftfreq(h), np.fft.fftfreq(w), indexing='ij')
+    fr = np.hypot(fy, fx)
+    keep = (fr >= 1 / (wl * np.sqrt(2))) & (fr <= np.sqrt(2) / wl)
+    z = np.real(np.fft.ifft2(np.fft.fft2(rng.normal(size=(h, w))) * keep))
+    return z / (z.std() + 1e-12)
 KS, DRAWS, R = (50, 100), (0, 1, 2), 200
 SEED = 47
 
@@ -54,6 +65,10 @@ def shift_tensor(x, shift, seed):
     rng = np.random.default_rng(seed)
     if shift == 'coherent_A0.3_L10':
         return add_coherent_noise(x, 0.3, 10, rng)
+    if shift.startswith('band_'):
+        from e48_clean_monitor import band_noise
+        amp, wl = BAND(shift)
+        return band_noise(x, amp, wl, rng).astype(np.float32)
     return np.stack([perturb(xi, 'random_noise', rng)[0] for xi in x]).astype(np.float32)
 
 
@@ -72,6 +87,9 @@ class ShiftOnTheFly:
             dip = np.deg2rad(np.random.uniform(20, 60))
             raw = raw + 0.3 * np.sin(2 * np.pi * (xx * np.sin(dip) + yy * np.cos(dip)) / 10
                                      + np.random.uniform(0, 2 * np.pi))
+        elif self.shift.startswith('band_'):
+            amp, wl = BAND(self.shift)
+            raw = raw + amp * band_field(h, w, wl, np.random.default_rng(np.random.randint(2 ** 31)))
         else:
             raw = raw + np.random.normal(0, 0.1, raw.shape)
         raw = np.clip(raw, 0, 1).astype(img.dtype)
@@ -141,9 +159,14 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument('--set', default='v2_mtl_cnaug_long')
     ap.add_argument('--smoke', action='store_true', help='one shift, K and draw, 5 steps, R = 5, no output file')
+    ap.add_argument('--n-draws', type=int, default=len(DRAWS), help='draws 0..n-1 (0-2 reproduce the 3-draw run)')
+    ap.add_argument('--out-name', default='tgs_shift_adapt', help='result file base name')
+    ap.add_argument('--shifts', default=','.join(SHIFTS),
+                    help="comma-separated shifts: coherent_A0.3_L10, random_noise, band_A<amp>_L<wl>")
     args = ap.parse_args()
     global R
-    shifts, ks, draws = (SHIFTS[:1], KS[-1:], DRAWS[:1]) if args.smoke else (SHIFTS, KS, DRAWS)
+    sel = tuple(args.shifts.split(','))
+    shifts, ks, draws = (sel[:1], KS[-1:], DRAWS[:1]) if args.smoke else (sel, KS, tuple(range(args.n_draws)))
     if args.smoke:
         e28.STEPS, R = 5, 5
     seed_everything(0)
@@ -227,9 +250,9 @@ def main():
             sh['K'][str(K)] = rows
         out['shifts'][shift] = sh
     out['definitions'] = __doc__
-    out['provenance'] = provenance(__file__, SEED, {'R': R, 'steps': e28.STEPS})
+    out['provenance'] = provenance(__file__, SEED, {'R': R, 'steps': e28.STEPS, 'draws': list(draws)})
     if not args.smoke:
-        write_json(out, result_file('tgs_shift_adapt', args.set))
+        write_json(out, result_file(args.out_name, args.set))
 
 
 if __name__ == '__main__':

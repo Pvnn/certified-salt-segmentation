@@ -19,6 +19,10 @@ computed at 128 x 128 with e34's scoring, on the salt tiles of the shown section
 held-out tiles of the draw (the latter equal results/f3_blocked_rerun_<set>.json to 1e-4;
 the cache stores float16 probabilities).
 Output: figures/<set>/Fig_F3_EndToEnd.{svg,pdf,png}.
+Clean protocol (--set v2_mtl_cnaug_long_clean --results f3_blocked_10draws --tiles f3_blocked_tiles_10):
+the TGS threshold in (d) is the clean RCPS threshold of results/conformal_<set>.json, and the monitor in
+(a) is e48's (reference = clean calibration part; F3 statistics from e58); rates of record from
+results/clean_monitor_<set>.json and results/clean_f3_monitor_<set>.json.
 """
 import argparse
 import json
@@ -100,10 +104,17 @@ def section_axes(ax, x0, x1, y0, y1, title, show_y, show_x):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument('--set', default='v2_mtl_cnaug_long')
+    ap.add_argument('--results', default='f3_blocked_rerun', help='e34 result file base name')
+    ap.add_argument('--tiles', default='f3_blocked_tiles', help='e34 --save-tiles directory (in the cache)')
     args = ap.parse_args()
+    global TGS_THR
+    clean = args.set.endswith('_clean')
+    if clean:
+        TGS_THR = json.load(open(os.path.join(ROOT, 'results', f'conformal_{args.set}.json')))[
+            'regimes']['ensemble']['rcps']['0.1']['probability_threshold']
     cdir = cache_dir(args.set)
-    tdir = os.path.join(cdir, 'f3_blocked_tiles')
-    res = json.load(open(os.path.join(ROOT, 'results', f'f3_blocked_rerun_{args.set}.json')))['protocol_P'][K]
+    tdir = os.path.join(cdir, args.tiles)
+    res = json.load(open(os.path.join(ROOT, 'results', f'{args.results}_{args.set}.json')))['protocol_P'][K]
     T = np.load(os.path.join(ROOT, 'data_external', 'f3_facies', 'tiles', 'f3_tiles.npz'))
     vol, ori, sec = T['volume'], T['orientation'], T['section']
     lat, dep = T['lateral'].astype(int), T['depth'].astype(int)
@@ -141,7 +152,13 @@ def main():
               f" | held-out missed {s_all['missed_salt']:.3f} prec {s_all['salt_precision']:.2f}", flush=True)
 
     # ------------------------------------------------ monitor (a)
-    conds = e42.load(os.path.join(cdir, 'monitor_extended_stats.npz'))
+    if clean:
+        r3 = e42.load(os.path.join(cdir, 'clean_monitor_r3_stats.npz'))
+        f3s = e42.load(os.path.join(cdir, 'clean_f3_monitor_stats.npz'))
+        conds = {'reference (validation)': r3['reference (calibration)'], 'clean TGS test': r3['clean test'],
+                 'F3 (all tiles)': f3s['F3 (all tiles)']}
+    else:
+        conds = e42.load(os.path.join(cdir, 'monitor_extended_stats.npz'))
     mmd = e42.MMD7(e42.matrix(conds['reference (validation)']))
     rng = np.random.default_rng(e42.SEED)
     pv = {}
@@ -151,8 +168,12 @@ def main():
         print(f'  {name}: alarm rate {np.mean(pv[name] < e42.LEVEL):.3f}', flush=True)
 
     # rates of record: e42's own batches (1000 clean, 500 F3); the dots above are an illustration
-    mon = json.load(open(os.path.join(ROOT, 'results', f'mmd_monitor_final_{args.set}.json')))
-    cl, f3 = mon['per_batch']['clean'], mon['f3']['random_all_588']
+    if clean:
+        cl = json.load(open(os.path.join(ROOT, 'results', f'clean_monitor_{args.set}.json')))['clean']
+        f3 = json.load(open(os.path.join(ROOT, 'results', f'clean_f3_monitor_{args.set}.json')))['f3']['random_all_588']
+    else:
+        mon = json.load(open(os.path.join(ROOT, 'results', f'mmd_monitor_final_{args.set}.json')))
+        cl, f3 = mon['per_batch']['clean'], mon['f3']['random_all_588']
     rate_txt = {'clean TGS test': f"false alarms: {cl['alarms']} of {cl['n_batches']:,} batches",
                 'F3 (all tiles)': f"alarms: {round(f3['alarm_rate'] * f3['n_batches'])} of {f3['n_batches']} batches"}
 

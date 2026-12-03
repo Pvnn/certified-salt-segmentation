@@ -84,17 +84,20 @@ def main():
     ap.add_argument('--set', default='v2_mtl_long')
     ap.add_argument('--seed', type=int, default=0)
     ap.add_argument('--n-boot', type=int, default=1000)
+    ap.add_argument('--fit-split', default='val', help='val (original) or calibration (clean protocol)')
     args = ap.parse_args()
+    from common import check_fit_split
+    check_fit_split(args.fit_split)
     seed_everything(args.seed)
     rng = np.random.default_rng(args.seed)
 
-    s_val, _ = image_scores('val', args.set)
+    s_val, _ = image_scores(args.fit_split, args.set)
     s_test, risk = image_scores('test', args.set)
     n = len(risk['ensemble'])
     s_test['random'] = rng.random(n)
     s_val['random'] = rng.random(len(s_val['det_entropy']))
 
-    out = {'set': args.set, 'members': cached_members(args.set), 'n_test': n,
+    out = {'set': args.set, 'members': cached_members(args.set), 'fit_split': args.fit_split, 'n_test': n,
            'full_coverage_map': {k: float(1 - v.mean()) for k, v in risk.items()}, 'scores': {}}
     ref = 'ens_entropy'
     boot_idx = [rng.integers(0, n, n) for _ in range(args.n_boot)]

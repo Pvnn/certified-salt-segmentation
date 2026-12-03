@@ -43,6 +43,14 @@ def certify(P, Y, cal, held, salt):
 
 
 def main():
+    import argparse
+    ap = argparse.ArgumentParser()
+    ap.add_argument('--n-draws', type=int, default=len(e34.DRAWS),
+                    help='label draws per K (draws 0..n-1; 0-2 reproduce the 3-draw run)')
+    ap.add_argument('--out-name', default='f3_depth_baseline')
+    ap.add_argument('--set', default='v2_mtl_cnaug_long', help='only names the result file (the prior is model-free)')
+    args = ap.parse_args()
+    draws = tuple(range(args.n_draws))
     d = np.load(TILES)
     vol, depth = d['volume'], d['depth']
     Y = d['masks'] > 0
@@ -55,7 +63,7 @@ def main():
                                     for z in np.unique(depth)}, 'P': {}, 'T': {}}
     for K in e34.KS_P:
         out['P'][str(K)] = []
-        for r in e34.DRAWS:
+        for r in draws:
             rng = np.random.default_rng([r, K, 34])
             lab = e34.take_blocks(ev, block, rng, salt, K)
             ft, cal = e34.halve(lab, block, salt, rng)
@@ -67,7 +75,7 @@ def main():
             print('P', K, r, {m: {k: round(v, 3) for k, v in x.items() if k in ('threshold', 'missed_salt', 'salt_precision', 'kaggle_map', 'empty_images_with_predicted_salt', 'predicted_area_over_gt_area')} for m, x in res.items()}, flush=True)
     for K in e34.KS_T:
         out['T'][str(K)] = []
-        for r in e34.DRAWS:
+        for r in draws:
             rng = np.random.default_rng([r, K, 43])
             lab = pool if K >= len(pool) else e34.take_blocks(pool, block, rng, salt, K)
             ft, cal = e34.halve(lab, block, salt, rng)
@@ -77,8 +85,8 @@ def main():
             out['T'][str(K)].append(res)
             print('T', K, r, {m: {k: round(v, 3) for k, v in x.items() if k in ('threshold', 'missed_salt', 'salt_precision', 'kaggle_map', 'empty_images_with_predicted_salt', 'predicted_area_over_gt_area')} for m, x in res.items()}, flush=True)
     out['definitions'] = __doc__
-    out['provenance'] = provenance(__file__, 0, {'tiles': TILES})
-    write_json(out, result_file('f3_depth_baseline', 'v2_mtl_cnaug_long'))
+    out['provenance'] = provenance(__file__, 0, {'tiles': TILES, 'draws': list(draws)})
+    write_json(out, result_file(args.out_name, args.set))
 
 
 if __name__ == '__main__':

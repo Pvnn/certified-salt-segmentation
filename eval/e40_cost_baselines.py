@@ -22,6 +22,9 @@ per 1000 tiles if every tile with predicted salt is checked, false-salt pixels p
 The depth of each tile is not in the cache; the split of SaltDataModule (train_test_split,
 random_state 42, no stratification, splits .8/.1/.1) is replayed on the image ids and checked
 against the cached masks.
+Clean protocol (--fit-split calibration): every rule is fitted on the 300 calibration images and
+evaluated on the 400 clean test images; the clean split is replayed with e55.splits() and checked
+against the cached masks in the same way.
 """
 import argparse
 import csv
@@ -60,7 +63,7 @@ def load_mask(split, set_name):
     return np.load(os.path.join(cache_dir(set_name), f'{split}_mask.npy')).astype(bool)
 
 
-def split_depths(y_val, y_test):
+def split_depths(y_val, y_test, fit_split='val'):
     """Replay SaltDataModule._load_data's split on ids; return depths aligned with the cache."""
     data = os.path.join(ROOT, 'data')
     with open(os.path.join(data, 'train.csv')) as f:
@@ -68,8 +71,13 @@ def split_depths(y_val, y_test):
     depths = pd.read_csv(os.path.join(data, 'depths.csv')).set_index('id')['z']
     z = np.array([int(depths.get(i, 0)) for i in ids])
     idx = np.arange(len(ids))
-    train_idx, test_idx = train_test_split(idx, test_size=0.1, random_state=42)
-    _, val_idx = train_test_split(train_idx, test_size=0.1, random_state=42)
+    if fit_split == 'calibration':
+        from e55_cpu_checks3 import splits
+        sp = splits()
+        val_idx, test_idx = sp['clean_cal'], sp['clean_test']
+    else:
+        train_idx, test_idx = train_test_split(idx, test_size=0.1, random_state=42)
+        _, val_idx = train_test_split(train_idx, test_size=0.1, random_state=42)
     check = {}
     for name, sel, y in (('val', val_idx, y_val), ('test', test_idx, y_test)):
         assert len(sel) == len(y), (name, len(sel), len(y))
@@ -120,9 +128,9 @@ def fixed_lambda(losses, alpha):
 
 
 # ---------------------------------------------------------------- rules
-def model_rules(set_name, rng, n_boot):
-    y_val, y_test = load_mask('val', set_name), load_mask('test', set_name)
-    p_val = ensemble_prob('val', set_name)
+def model_rules(set_name, rng, n_boot, fit_split='val'):
+    y_val, y_test = load_mask(fit_split, set_name), load_mask('test', set_name)
+    p_val = ensemble_prob(fit_split, set_name)
     sv = y_val.reshape(len(y_val), -1).any(1)
     Lv = loss_curves(p_val[sv], y_val[sv])
     m_val05 = p_val >= 0.5
@@ -130,7 +138,7 @@ def model_rules(set_name, rng, n_boot):
     dil_val = {r: float(per_image_missed(dilate(m_val05, r), y_val).mean()) for r in RADII}
     del m_val05
     p_test = ensemble_prob('test', set_name)
-    out = {'set': set_name, 'members': cached_members(set_name), 'n_val': int(len(y_val)),
+    out = {'set': set_name, 'members': cached_members(set_name), 'fit_split': fit_split, 'n_val': int(len(y_val)),
            'n_test': int(len(y_test)), 'n_val_salt': int(sv.sum()),
            'n_test_salt': int(y_test.reshape(len(y_test), -1).any(1).sum()), 'rules': {}}
     R = out['rules']
@@ -257,20 +265,23 @@ def main():
     ap.add_argument('--sets', nargs='+', default=['v2_mtl_cnaug_long', 'v2_mtl_long'])
     ap.add_argument('--seed', type=int, default=0)
     ap.add_argument('--n-boot', type=int, default=1000)
+    ap.add_argument('--fit-split', default='val', help='val (original) or calibration (clean protocol)')
     args = ap.parse_args()
+    from common import check_fit_split
+    check_fit_split(args.fit_split)
     seed_everything(args.seed)
     rng = np.random.default_rng(args.seed)
 
-    results = {'alphas': ALPHAS, 'delta': DELTA, 'radii': RADII, 'n_depth_bins': N_DEPTH_BINS,
+    results = {'fit_split': args.fit_split, 'alphas': ALPHAS, 'delta': DELTA, 'radii': RADII, 'n_depth_bins': N_DEPTH_BINS,
                'model_sets': {}, 'depth_prior': {}}
     for i, s in enumerate(args.sets):
         if not os.path.isdir(cache_dir(s)):
             print(f'skip {s}: no cache')
             continue
-        res, y_val, y_test = model_rules(s, rng, args.n_boot)
+        res, y_val, y_test = model_rules(s, rng, args.n_boot, args.fit_split)
         results['model_sets'][s] = res
         if i == 0:   # the depth prior is model-free; computed once, on the first (deployed) set's split
-            z_val, z_test, check = split_depths(y_val, y_test)
+            z_val, z_test, check = split_depths(y_val, y_test, args.fit_split)
             results['split_replay_check'] = check
             results['depth_prior'][s] = depth_rules(y_val, y_test, z_val, z_test, rng, args.n_boot)
         del y_val, y_test
@@ -281,7 +292,8 @@ def main():
     results['definitions'] = __doc__
     results['provenance'] = provenance(__file__, args.seed, {'n_boot': args.n_boot, 'grid': len(GRID)})
     write_json(results, result_file('cost_baselines', args.sets[0]))
-    path = os.path.join(ROOT, 'results', 'cost_baselines_summary.md')
+    path = os.path.join(ROOT, 'results', 'cost_baselines_summary.md' if args.fit_split == 'val'
+                        else f'cost_baselines_summary_{args.sets[0]}.md')
     with open(path, 'w') as f:
         f.write(summary_md(results))
     print(f'Wrote {path}')

@@ -210,11 +210,13 @@ def main():
     ap.add_argument('--save-tiles', default=None, help='directory for per-draw per-tile outputs (protocol P)')
     ap.add_argument('--only-p', action='store_true', help='skip protocol T')
     ap.add_argument('--out-name', default='f3_blocked', help='result file base name')
+    ap.add_argument('--n-draws', type=int, default=len(DRAWS),
+                    help='label draws per K (draws 0..n-1; draws 0-2 reproduce the 3-draw run)')
     args = ap.parse_args()
     if args.save_tiles:
         os.makedirs(args.save_tiles, exist_ok=True)
     global R, MON_B
-    ks_p, ks_t, draws = (KS_P[:1], KS_T[:1], DRAWS[:1]) if args.smoke else (KS_P, KS_T, DRAWS)
+    ks_p, ks_t, draws = (KS_P[:1], KS_T[:1], DRAWS[:1]) if args.smoke else (KS_P, KS_T, tuple(range(args.n_draws)))
     if args.smoke:
         e28.STEPS, R, MON_B = 5, 5, 20
     seed_everything(0)
@@ -342,7 +344,7 @@ def main():
         out['protocol_T'][str(K)] = rows
 
     out['definitions'] = __doc__
-    out['provenance'] = provenance(__file__, 0, {'tiles': TILES, 'R': R})
+    out['provenance'] = provenance(__file__, 0, {'tiles': TILES, 'R': R, 'draws': list(draws)})
     if not args.smoke:
         write_json(out, result_file(args.out_name, args.set))
 

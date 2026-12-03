@@ -130,7 +130,11 @@ def main():
     ap.add_argument('--set', default='v2_mtl_long')
     ap.add_argument('--seed', type=int, default=0)
     ap.add_argument('--smoke', action='store_true', help='tiny subsets, one sweep setting, no output file')
+    ap.add_argument('--fit-split', default='val',
+                    help="part that fits the gate thresholds: val (original) or calibration (clean protocol)")
     args = ap.parse_args()
+    from common import check_fit_split, fit_loader
+    check_fit_split(args.fit_split)
     seed_everything(args.seed)
     members = cached_members(args.set)
     with open(os.path.join(RESULTS_DIR, result_file('conformal', args.set))) as f:
@@ -142,7 +146,7 @@ def main():
     items = [train_ds[i] for i in tqdm(idx, desc='train images')]
     train = np.stack([np.asarray(it['input']) for it in items])
     train_cls = np.array([int(np.asarray(it['mask']).sum() > 0) for it in items])
-    val = torch.cat([b['input'] for b in dm.val_dataloader()]).numpy()
+    val = torch.cat([b['input'] for b in fit_loader(dm, args.fit_split)]).numpy()
     batches = list(dm.test_dataloader())
     test = torch.cat([b['input'] for b in batches]).numpy()
     y = torch.cat([b['mask'] for b in batches]).numpy().astype(bool)
@@ -182,7 +186,7 @@ def main():
 
     miss0 = loss_curves(p_clean[salt], y[salt])[:, int(round((1 - thr) * 1000))]
     out = {'set': args.set, 'members': members, 'rcps_alpha': float(ALPHA), 'rcps_threshold': thr,
-           'gate_thresholds_val_q95': gate_thr, 'clean': {'missed_salt_all': float(miss0.mean()), 'gates': {}},
+           'gate_thresholds_val_q95': gate_thr, 'fit_split': args.fit_split, 'clean': {'missed_salt_all': float(miss0.mean()), 'gates': {}},
            'perturbations': [], 'coherent_sweep': []}
     for name, g in gates(s_clean).items():
         out['clean']['gates'][name] = {'false_alarm_rate': float(g.mean()),

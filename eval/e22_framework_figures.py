@@ -73,7 +73,7 @@ def selective(set_name, out_dir, seed):
     rng = np.random.default_rng(seed)
     r = risk['ensemble']
     rand = np.mean([rc_curve(rng.random(n), r) for _ in range(200)], 0)
-    ax.plot(cov, 1 - rand, color=MUTED, lw=1.2, ls='--', label='Random order')
+    ax.plot(cov, 1 - rand, color=MUTED, lw=1.2, ls='--', label='Random order (ensemble)')
     ax.plot(cov, 1 - rc_curve(r, r), color=MUTED, lw=1, ls=':', label='Oracle (ensemble)')
     for key, regime, ls, label in show:
         ax.plot(cov, 1 - rc_curve(s[key], risk[REGIME[key]]), ls, color=COLOR[regime], label=label)

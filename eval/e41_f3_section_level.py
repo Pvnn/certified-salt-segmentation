@@ -191,14 +191,24 @@ def main():
     ap.add_argument('--set', default='v2_mtl_cnaug_long')
     ap.add_argument('--dry-run', action='store_true', help='CPU split logic with stand-in probabilities')
     ap.add_argument('--smoke', action='store_true', help='GPU, 5 steps, one draw, R = 5, no output')
+    ap.add_argument('--n-draws', type=int, default=len(DRAWS), help='draws 0..n-1 (0-2 reproduce the 3-draw run)')
+    ap.add_argument('--buffers', default=','.join(str(b) for b in BUFFERS),
+                    help='contiguous hold-out buffers in inlines, comma-separated')
+    ap.add_argument('--out-name', default='f3_section_level', help='result file base name (and stats npz)')
+    ap.add_argument('--e34-name', default='f3_blocked', help='e34 result file compared by draw (same run only)')
+    ap.add_argument('--save-tiles', default=None,
+                    help='directory for per-run ensemble probabilities on all 588 tiles (float16)')
     args = ap.parse_args()
+    buffers = tuple(int(b) for b in args.buffers.split(','))
+    if args.save_tiles:
+        os.makedirs(args.save_tiles, exist_ok=True)
     d = np.load(TILES)
     vol, ori, sec_no = d['volume'], d['orientation'], d['section']
     block, ov = footprints()
     salt = d['masks'].reshape(len(vol), -1).any(1)
     section = np.array([f'{v}:{o}:{s}' for v, o, s in zip(vol, ori, sec_no)])
     ev = np.flatnonzero((vol != 'train') & (ori == 'inline'))
-    draws = DRAWS[:1] if args.smoke else DRAWS
+    draws = DRAWS[:1] if args.smoke else tuple(range(args.n_draws))
 
     if args.dry_run:
         R = 20
@@ -227,6 +237,9 @@ def main():
         del base
         torch.cuda.empty_cache()
         p0 = sigmoid(z0).mean(0)
+        if args.save_tiles:
+            np.savez_compressed(os.path.join(args.save_tiles, 'zero_shot.npz'), p=p0.astype(np.float16),
+                                y=y_all.astype(np.uint8))
         stats = {'amplitude_f3': amplitude_score(x_all).astype(np.float32),
                  'amplitude_tgs_test': amplitude_score(x_tgs).astype(np.float32)}
         for k, v in tile_stats(z0).items():
@@ -246,6 +259,8 @@ def main():
             for k, v in tile_stats(zt).items():
                 stats[f'{key}|tgs_test|{k}'] = v
             p = sigmoid(z).mean(0)
+            if args.save_tiles:
+                np.savez_compressed(os.path.join(args.save_tiles, f'{key}.npz'), p=p.astype(np.float16))
             del z, zt
             return p
 
@@ -256,7 +271,7 @@ def main():
            'n_eval_inline_salt_sections': int(len(np.unique(section[ev][salt[ev]]))),
            'protocol_P_section_level': [], 'contiguous_holdout': {}}
     e34_path = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), 'results',
-                            f'f3_blocked_{args.set}.json')
+                            f'{args.e34_name}_{args.set}.json')
     e34 = json.load(open(e34_path))['protocol_P'].get(str(K_P)) if os.path.exists(e34_path) else None
 
     # ------------------------------------------------ (1) section-level conformal, protocol P
@@ -282,7 +297,7 @@ def main():
                'resplits_finetuned': section_resplits(p, y_all, pool2, info['n_calibration_salt_sections'], block,
                                                       salt, ov, L, npix, section, np.random.default_rng([r, K_P, 41])),
                'e34_tile_level_rcps_0.1_heldout_missed': (e34[r]['finetuned']['heldout']['rcps_0.1']['missed_salt']
-                                                          if e34 and not args.dry_run else None)}
+                                                          if e34 and r < len(e34) and not args.dry_run else None)}
         row['minutes'] = (time.time() - t0) / 60
         out['protocol_P_section_level'].append(row)
         h = row['finetuned_heldout']
@@ -298,7 +313,7 @@ def main():
               f" | {row['minutes']:.1f} min", flush=True)
 
     # ------------------------------------------------ (2) contiguous hold-out
-    for buf in BUFFERS:
+    for buf in buffers:
         blk, pool, geo = contiguous_split(vol, ori, sec_no, buf)
         lab_all = purge(pool, blk, ov)
         assert len(lab_all) == len(pool), 'a labelled-pool tile overlaps the block'
@@ -347,13 +362,14 @@ def main():
     from common import cache_dir, provenance, result_file, write_json
     for k, v in roles.items():
         stats[f'{k}|role'] = v
-    np.savez_compressed(os.path.join(cache_dir(args.set), 'f3_section_level_stats.npz'), volume=vol,
+    np.savez_compressed(os.path.join(cache_dir(args.set), f'{args.out_name}_stats.npz'), volume=vol,
                         orientation=ori, section=sec_no, section_id=section, salt=salt,
                         **{k.replace('|', '__'): v for k, v in stats.items()})
-    out['stats_npz'] = os.path.join(cache_dir(args.set), 'f3_section_level_stats.npz')
+    out['stats_npz'] = os.path.join(cache_dir(args.set), f'{args.out_name}_stats.npz')
     out['steps'] = e28.STEPS
-    out['provenance'] = provenance(__file__, 0, {'tiles': TILES, 'R': R})
-    write_json(out, result_file('f3_section_level', args.set))
+    out['provenance'] = provenance(__file__, 0, {'tiles': TILES, 'R': R, 'draws': list(draws),
+                                                 'buffers': list(buffers)})
+    write_json(out, result_file(args.out_name, args.set))
 
 
 if __name__ == '__main__':

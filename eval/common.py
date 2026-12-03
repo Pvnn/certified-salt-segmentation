@@ -202,6 +202,21 @@ def data_module(batch_size=16, split=None):
     return dm
 
 
+def check_fit_split(fit_split):
+    """'val' (original protocol) or 'calibration' (clean protocol). Under SALT_SPLIT=clean the
+    validation loader is the model-selection part, which must not fit thresholds or references."""
+    if fit_split not in ('val', 'calibration'):
+        raise SystemExit(f'unknown fit split {fit_split!r}')
+    if fit_split == 'val' and os.environ.get('SALT_SPLIT', 'default') == 'clean':
+        raise SystemExit('SALT_SPLIT=clean: pass --fit-split calibration (val is the model-selection part)')
+    return fit_split
+
+
+def fit_loader(dm, fit_split):
+    """Loader of the part that fits thresholds, gates and monitor references."""
+    return dm.calib_dataloader() if check_fit_split(fit_split) == 'calibration' else dm.val_dataloader()
+
+
 def head_logit(masks, probabilities=True):
     """Binary logit z = l1 - l0 from the 2-channel head output.
 

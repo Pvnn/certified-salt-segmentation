@@ -87,13 +87,15 @@ def main():
     ap.add_argument('--deployed', default='v2_mtl_cnaug_long')
     ap.add_argument('--analysis', default='v2_mtl_long')
     ap.add_argument('--seed', type=int, default=0)
+    ap.add_argument('--tgs-only', action='store_true',
+                    help='only Fig_Qualitative_TGS (the shift figure compares the analysis model)')
     args = ap.parse_args()
     seed_everything(args.seed)
     out_dir = os.path.join(ROOT, 'figures', args.deployed)
     os.makedirs(out_dir, exist_ok=True)
 
     dep = [load_model(m) for m in cached_members(args.deployed)]
-    ana = [load_model(m) for m in cached_members(args.analysis)]
+    ana = None if args.tgs_only else [load_model(m) for m in cached_members(args.analysis)]
     conf = json.load(open(os.path.join(RESULTS_DIR, result_file('conformal', args.deployed))))
     thr = conf['regimes']['ensemble']['rcps']['0.1']['probability_threshold']
 
@@ -148,6 +150,8 @@ def main():
     colorbar(fig, axes[-1, 5], ims[5], 'relative to tile maximum', [0, 0.5, 1])
     fig.savefig(os.path.join(out_dir, 'Fig_Qualitative_TGS.png'), dpi=300)
     plt.close(fig)
+    if args.tgs_only:
+        return
     print('TGS tiles', [int(i) for i in picks], 'IoU', [round(float(iou(pbar[i], y[i])), 3) for i in picks],
           'thr', round(thr, 3))
 
