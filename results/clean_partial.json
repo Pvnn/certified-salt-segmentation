@@ -1,0 +1,561 @@
+{
+  "set": "v2_mtl_cnaug_long_clean",
+  "threshold": 0.107,
+  "n": 50,
+  "level": 0.01,
+  "batches": 500,
+  "fractions": [
+    0.1,
+    0.2,
+    0.3,
+    0.5
+  ],
+  "conditions": [
+    {
+      "label": "random_noise",
+      "full_share_missed": 0.3117373145994593,
+      "full_share_alarm": 1.0,
+      "mixed": {
+        "0.1": {
+          "alarm_rate": 0.0,
+          "alarm_wilson95": [
+            0.0,
+            0.007624618530903363
+          ],
+          "missed_salt": 0.06071104340841535,
+          "missed_ci95": [
+            0.029603547792209955,
+            0.09831498070452056
+          ],
+          "verdict": "within"
+        },
+        "0.2": {
+          "alarm_rate": 0.018,
+          "alarm_wilson95": [
+            0.009498085051756854,
+            0.03385204721203399
+          ],
+          "missed_salt": 0.08892628085002546,
+          "missed_ci95": [
+            0.051819870633180026,
+            0.13332538913752207
+          ],
+          "verdict": "borderline"
+        },
+        "0.3": {
+          "alarm_rate": 0.112,
+          "alarm_wilson95": [
+            0.0872623972834597,
+            0.14265430669652132
+          ],
+          "missed_salt": 0.11589389999784896,
+          "missed_ci95": [
+            0.07074096875845408,
+            0.16567029702614564
+          ],
+          "verdict": "borderline"
+        },
+        "0.5": {
+          "alarm_rate": 0.906,
+          "alarm_wilson95": [
+            0.8772348563464386,
+            0.928573953406468
+          ],
+          "missed_salt": 0.17244261099214925,
+          "missed_ci95": [
+            0.11859701578123648,
+            0.23055912237919743
+          ],
+          "verdict": "harmful"
+        }
+      }
+    },
+    {
+      "label": "band noise A=0.1 L=4",
+      "full_share_missed": 0.39803456771569173,
+      "full_share_alarm": 1.0,
+      "mixed": {
+        "0.1": {
+          "alarm_rate": 0.004,
+          "alarm_wilson95": [
+            0.0010976075412372681,
+            0.014466014041418871
+          ],
+          "missed_salt": 0.06930430492648824,
+          "missed_ci95": [
+            0.03723342666005502,
+            0.1077545686518071
+          ],
+          "verdict": "borderline"
+        },
+        "0.2": {
+          "alarm_rate": 0.032,
+          "alarm_wilson95": [
+            0.01979134135128301,
+            0.05134530159364255
+          ],
+          "missed_salt": 0.10542877583987399,
+          "missed_ci95": [
+            0.06254935429477301,
+            0.15347168265429675
+          ],
+          "verdict": "borderline"
+        },
+        "0.3": {
+          "alarm_rate": 0.358,
+          "alarm_wilson95": [
+            0.3172068787655445,
+            0.400958512897232
+          ],
+          "missed_salt": 0.14206331583857537,
+          "missed_ci95": [
+            0.09396968671410788,
+            0.19520514378415754
+          ],
+          "verdict": "borderline"
+        },
+        "0.5": {
+          "alarm_rate": 0.998,
+          "alarm_wilson95": [
+            0.9887590072528046,
+            0.9996468726904154
+          ],
+          "missed_salt": 0.21543892198312478,
+          "missed_ci95": [
+            0.15781353814680069,
+            0.28115009257539375
+          ],
+          "verdict": "harmful"
+        }
+      }
+    },
+    {
+      "label": "band noise A=0.2 L=4",
+      "full_share_missed": 0.8021849667439696,
+      "full_share_alarm": 1.0,
+      "mixed": {
+        "0.1": {
+          "alarm_rate": 0.008,
+          "alarm_wilson95": [
+            0.0031152647975077885,
+            0.020387359836901122
+          ],
+          "missed_salt": 0.10913606250933448,
+          "missed_ci95": [
+            0.06899402608148388,
+            0.15438190927637405
+          ],
+          "verdict": "borderline"
+        },
+        "0.2": {
+          "alarm_rate": 0.362,
+          "alarm_wilson95": [
+            0.32107531661676714,
+            0.4050290780977621
+          ],
+          "missed_salt": 0.18682100642619076,
+          "missed_ci95": [
+            0.13294074313073861,
+            0.24260404145986328
+          ],
+          "verdict": "harmful"
+        },
+        "0.3": {
+          "alarm_rate": 0.986,
+          "alarm_wilson95": [
+            0.9713865738597492,
+            0.9932022969282127
+          ],
+          "missed_salt": 0.2638038885634942,
+          "missed_ci95": [
+            0.19935803406673377,
+            0.32509005167445193
+          ],
+          "verdict": "harmful"
+        },
+        "0.5": {
+          "alarm_rate": 1.0,
+          "alarm_wilson95": [
+            0.9923753814690964,
+            0.9999999999999999
+          ],
+          "missed_salt": 0.4166953180520261,
+          "missed_ci95": [
+            0.348327816027354,
+            0.4875168493964144
+          ],
+          "verdict": "harmful"
+        }
+      }
+    },
+    {
+      "label": "band noise A=0.3 L=4",
+      "full_share_missed": 0.9017371818667552,
+      "full_share_alarm": 1.0,
+      "mixed": {
+        "0.1": {
+          "alarm_rate": 0.024,
+          "alarm_wilson95": [
+            0.013781177149521824,
+            0.04147745969189818
+          ],
+          "missed_salt": 0.11923762977269829,
+          "missed_ci95": [
+            0.07599598304292217,
+            0.16686749544422155
+          ],
+          "verdict": "borderline"
+        },
+        "0.2": {
+          "alarm_rate": 0.63,
+          "alarm_wilson95": [
+            0.5868391297107901,
+            0.671178469471175
+          ],
+          "missed_salt": 0.20609533004132938,
+          "missed_ci95": [
+            0.14817689638279502,
+            0.26677893445384304
+          ],
+          "verdict": "harmful"
+        },
+        "0.3": {
+          "alarm_rate": 1.0,
+          "alarm_wilson95": [
+            0.9923753814690964,
+            0.9999999999999999
+          ],
+          "missed_salt": 0.29220983054183547,
+          "missed_ci95": [
+            0.22519366257503384,
+            0.3581189464533425
+          ],
+          "verdict": "harmful"
+        },
+        "0.5": {
+          "alarm_rate": 1.0,
+          "alarm_wilson95": [
+            0.9923753814690964,
+            0.9999999999999999
+          ],
+          "missed_salt": 0.4667933093105428,
+          "missed_ci95": [
+            0.39823236792791084,
+            0.5393172237899948
+          ],
+          "verdict": "harmful"
+        }
+      }
+    },
+    {
+      "label": "band noise A=0.05 L=10",
+      "full_share_missed": 0.38087803271950266,
+      "full_share_alarm": 1.0,
+      "mixed": {
+        "0.1": {
+          "alarm_rate": 0.006,
+          "alarm_wilson95": [
+            0.002042559297638913,
+            0.017490563810893606
+          ],
+          "missed_salt": 0.06765923041752617,
+          "missed_ci95": [
+            0.036053086456949594,
+            0.10478840932005741
+          ],
+          "verdict": "borderline"
+        },
+        "0.2": {
+          "alarm_rate": 0.004,
+          "alarm_wilson95": [
+            0.0010976075412372681,
+            0.014466014041418871
+          ],
+          "missed_salt": 0.10230171036378283,
+          "missed_ci95": [
+            0.06340603964617018,
+            0.14571308162612992
+          ],
+          "verdict": "borderline"
+        },
+        "0.3": {
+          "alarm_rate": 0.016,
+          "alarm_wilson95": [
+            0.008129155320203278,
+            0.03125147541771118
+          ],
+          "missed_salt": 0.13707670663907878,
+          "missed_ci95": [
+            0.09162888120188088,
+            0.18491528403685717
+          ],
+          "verdict": "borderline"
+        },
+        "0.5": {
+          "alarm_rate": 0.126,
+          "alarm_wilson95": [
+            0.09973485690292784,
+            0.1579683577581879
+          ],
+          "missed_salt": 0.20739344252413902,
+          "missed_ci95": [
+            0.15330926687380328,
+            0.262986273483419
+          ],
+          "verdict": "harmful"
+        }
+      }
+    },
+    {
+      "label": "band noise A=0.1 L=10",
+      "full_share_missed": 0.7573914527893066,
+      "full_share_alarm": 1.0,
+      "mixed": {
+        "0.1": {
+          "alarm_rate": 0.006,
+          "alarm_wilson95": [
+            0.002042559297638913,
+            0.017490563810893606
+          ],
+          "missed_salt": 0.10423143502776741,
+          "missed_ci95": [
+            0.062084866577728846,
+            0.15030746388508645
+          ],
+          "verdict": "borderline"
+        },
+        "0.2": {
+          "alarm_rate": 0.032,
+          "alarm_wilson95": [
+            0.01979134135128301,
+            0.05134530159364255
+          ],
+          "missed_salt": 0.1769501499030434,
+          "missed_ci95": [
+            0.1218782899931806,
+            0.23427155590692503
+          ],
+          "verdict": "harmful"
+        },
+        "0.3": {
+          "alarm_rate": 0.08,
+          "alarm_wilson95": [
+            0.05929780247392154,
+            0.1071068770920373
+          ],
+          "missed_salt": 0.24976124810329714,
+          "missed_ci95": [
+            0.18954055757551896,
+            0.31065777540817613
+          ],
+          "verdict": "harmful"
+        },
+        "0.5": {
+          "alarm_rate": 0.522,
+          "alarm_wilson95": [
+            0.4782146879120214,
+            0.565449828872619
+          ],
+          "missed_salt": 0.39539588094624833,
+          "missed_ci95": [
+            0.3252064855677671,
+            0.4649237854375702
+          ],
+          "verdict": "harmful"
+        }
+      }
+    },
+    {
+      "label": "band noise A=0.2 L=10",
+      "full_share_missed": 0.9593655945824795,
+      "full_share_alarm": 1.0,
+      "mixed": {
+        "0.1": {
+          "alarm_rate": 0.006,
+          "alarm_wilson95": [
+            0.002042559297638913,
+            0.017490563810893606
+          ],
+          "missed_salt": 0.125101796426734,
+          "missed_ci95": [
+            0.08133853465685102,
+            0.1737066362297437
+          ],
+          "verdict": "borderline"
+        },
+        "0.2": {
+          "alarm_rate": 0.034,
+          "alarm_wilson95": [
+            0.02133433944461342,
+            0.053771805026188516
+          ],
+          "missed_salt": 0.21817114887997263,
+          "missed_ci95": [
+            0.16073305096904764,
+            0.2778103136686516
+          ],
+          "verdict": "harmful"
+        },
+        "0.3": {
+          "alarm_rate": 0.178,
+          "alarm_wilson95": [
+            0.14696436225520904,
+            0.2139458920786927
+          ],
+          "missed_salt": 0.3106964600663938,
+          "missed_ci95": [
+            0.24497796381350423,
+            0.37661328788419235
+          ],
+          "verdict": "harmful"
+        },
+        "0.5": {
+          "alarm_rate": 0.938,
+          "alarm_wilson95": [
+            0.9133397667805389,
+            0.9559810673863897
+          ],
+          "missed_salt": 0.4980301181283154,
+          "missed_ci95": [
+            0.42434142428587696,
+            0.5695528050121226
+          ],
+          "verdict": "harmful"
+        }
+      }
+    },
+    {
+      "label": "band noise A=0.3 L=10",
+      "full_share_missed": 0.9434243499255571,
+      "full_share_alarm": 1.0,
+      "mixed": {
+        "0.1": {
+          "alarm_rate": 0.008,
+          "alarm_wilson95": [
+            0.0031152647975077885,
+            0.020387359836901122
+          ],
+          "missed_salt": 0.12509327391095337,
+          "missed_ci95": [
+            0.0801078061588475,
+            0.17379202748664088
+          ],
+          "verdict": "borderline"
+        },
+        "0.2": {
+          "alarm_rate": 0.112,
+          "alarm_wilson95": [
+            0.0872623972834597,
+            0.14265430669652132
+          ],
+          "missed_salt": 0.2145061786885633,
+          "missed_ci95": [
+            0.15593746570778674,
+            0.27516164368659746
+          ],
+          "verdict": "harmful"
+        },
+        "0.3": {
+          "alarm_rate": 0.728,
+          "alarm_wilson95": [
+            0.6873666188831685,
+            0.7651565550667395
+          ],
+          "missed_salt": 0.30516914036979925,
+          "missed_ci95": [
+            0.2399520889718513,
+            0.37182817363226023
+          ],
+          "verdict": "harmful"
+        },
+        "0.5": {
+          "alarm_rate": 1.0,
+          "alarm_wilson95": [
+            0.9923753814690964,
+            0.9999999999999999
+          ],
+          "missed_salt": 0.48828224846451984,
+          "missed_ci95": [
+            0.41762397077972774,
+            0.5571007806502404
+          ],
+          "verdict": "harmful"
+        }
+      }
+    },
+    {
+      "label": "band noise A=0.3 L=25",
+      "full_share_missed": 0.19425983018562443,
+      "full_share_alarm": 1.0,
+      "mixed": {
+        "0.1": {
+          "alarm_rate": 0.002,
+          "alarm_wilson95": [
+            0.000353127309584542,
+            0.011240992747195207
+          ],
+          "missed_salt": 0.049044909051207244,
+          "missed_ci95": [
+            0.026663584622447608,
+            0.07688737780954992
+          ],
+          "verdict": "within"
+        },
+        "0.2": {
+          "alarm_rate": 0.04,
+          "alarm_wilson95": [
+            0.026040593951356387,
+            0.06097405509707471
+          ],
+          "missed_salt": 0.06435036649103049,
+          "missed_ci95": [
+            0.03851254904856447,
+            0.09387532178862174
+          ],
+          "verdict": "within"
+        },
+        "0.3": {
+          "alarm_rate": 0.37,
+          "alarm_wilson95": [
+            0.328821530528825,
+            0.4131608702892099
+          ],
+          "missed_salt": 0.0805441416991783,
+          "missed_ci95": [
+            0.050888452031573314,
+            0.11328253859623533
+          ],
+          "verdict": "borderline"
+        },
+        "0.5": {
+          "alarm_rate": 1.0,
+          "alarm_wilson95": [
+            0.9923753814690964,
+            0.9999999999999999
+          ],
+          "missed_salt": 0.11321559654396088,
+          "missed_ci95": [
+            0.08064278075318845,
+            0.15006913359536497
+          ],
+          "verdict": "borderline"
+        }
+      }
+    }
+  ],
+  "definitions": "Clean-protocol analyses for the restructured results (CPU; cached outputs only).\n\nModels: set v2_mtl_cnaug_long_clean (three seeds). Fitting part = the 300 clean calibration images,\nevaluation part = the 400 clean test images (128 x 128). Ensemble probability = mean of the member\nsigmoids; single model = first member; MC dropout = mean of the 30 cached MC passes of the first\nmember (only if e01 has cached z_mc for both parts). Missed salt = Eq. 2 of the paper: per-image\nmissed-salt fraction, averaged over images that contain salt. Definitions below were fixed before\nany of these results were computed.\n\nParts (python e57_clean_analyses.py <part>; each writes results/clean_<part>.json):\n  rcps     the RCPS table on the clean protocol. Per regime (ensemble, single model, MC dropout) and\n           alpha in (0.05, 0.10, 0.20): RCPS (Hoeffding-Bentkus, delta 0.1) and CRC thresholds fitted\n           on the calibration salt images (e14 code); on test: missed salt with a 95% percentile\n           interval from 2000 resamples of the test salt images, share of test salt images above\n           alpha, 90th / 95th percentile of the per-image missed fraction, salt precision, Kaggle\n           mAP, share of salt-free tiles with any predicted salt; and over 1000 random re-splits of\n           the 700 calibration + test images into 300 + 400 (seed 57) the share of re-splits whose\n           test missed salt exceeds alpha (Wilson 95% interval).\n  policy   which tiles an interpreter must open, at matched missed salt (TGS). Screening model: a\n           policy flags tiles; a flagged tile is opened and its salt delineated by the interpreter;\n           salt on a tile that is not flagged is missed. Missed salt of a policy is therefore the\n           share of salt tiles it does not flag (Eq. 2 with the whole tile kept or dropped), and its\n           saving is the share of all tiles (salt and salt-free) it does not flag. Policies:\n             certified    flag a tile when any pixel has ensemble probability >= t\n             referral     flag a tile when any pixel has probability >= 0.5, or when its mean\n                          ensemble entropy (bits) is >= e (the 0.5 mask plus uncertainty referral)\n             depth prior  flag a tile when the calibration salt-presence rate of its depth decile\n                          is >= c (image-blind)\n             random       flag a random share r of the tiles (expected missed 1 - r)\n             review all   flag every tile\n           For a target m in (0.02, 0.05, 0.10) each knob (t, e, c) is set on the calibration part\n           to the setting that flags the fewest calibration tiles while its calibration missed salt\n           is <= m (plug-in, no guarantee). The certified policy is also run at the RCPS threshold\n           for alpha = m; since a salt tile with no predicted salt has loss 1, the RCPS bound on Eq.\n           2 also bounds the share of salt tiles left unflagged, so this row carries the guarantee.\n           On test: missed salt (share of salt tiles unflagged) and saving (share of tiles not\n           flagged), each with a 95% percentile interval from 2000 image resamples. The full\n           test curves (saving against missed salt) are stored for a figure.\n  ltt      Learn then Test (Angelopoulos et al.): missed salt and false salt controlled jointly.\n           False salt of an image = false-salt pixels / predicted-salt pixels at threshold t\n           (0 if no pixel is predicted), averaged over all images, salt-free ones included (a\n           salt-free tile with any predicted salt has false salt 1). Missed salt as Eq. 2 over salt\n           images. Targets: missed <= 0.10 and false salt <= 0.20 (also missed <= 0.05). Grid of 99\n           thresholds 0.01 ... 0.99; for each, Hoeffding-Bentkus p-values for H0: missed >= alpha_m\n           (n = calibration salt images) and H0: false salt >= alpha_f (n = all calibration images);\n           a threshold is certified when the larger p-value is <= delta / 99 (Bonferroni, delta\n           0.1). Selected threshold: the largest certified one (fewest flagged pixels). If no\n           threshold is certified the result is reported as infeasible. Descriptive only: the\n           smallest alpha_f in 0.05 ... 0.60 (step 0.05) for which a threshold is certified, and\n           the test risks at the selected threshold.\n           Added after the Bonferroni version was found infeasible (secondary, labelled as such):\n           fixed-sequence LTT with a data-split order. The calibration images are split at random\n           (seed 57) into halves A and B; thresholds are ordered by the larger of the two\n           p-values on A (ascending) and tested in that order on B at level delta, stopping at the\n           first threshold not certified. Valid for the same family-wise error, with half the data\n           for the test.\n",
+  "provenance": {
+    "script": "eval\\e57_clean_analyses.py",
+    "timestamp_utc": "2026-12-03T04:58:19+00:00",
+    "git": {
+      "commit": "c7711bdce13d159f8e72005848c917af22593f28",
+      "dirty": true
+    },
+    "seed": 57,
+    "python": "3.13.0",
+    "torch": "2.6.0+cu124",
+    "cuda": "12.4",
+    "gpu": "NVIDIA GeForce RTX 4050 Laptop GPU",
+    "part": "partial"
+  }
+}

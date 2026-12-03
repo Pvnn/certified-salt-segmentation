@@ -1,0 +1,855 @@
+{
+  "salt_share_by_offset": {
+    "0": [
+      0,
+      72
+    ],
+    "77": [
+      62,
+      132
+    ],
+    "154": [
+      330,
+      384
+    ]
+  },
+  "P": {
+    "80": [
+      {
+        "rcps": {
+          "threshold": 0.0,
+          "missed_salt": 0.0,
+          "salt_precision": 0.11871105073732267,
+          "predicted_area_over_gt_area": 6.378031804454511,
+          "background_fpr": 1.0,
+          "kaggle_map": 0.002857142857142857,
+          "empty_images_with_predicted_salt": 1.0
+        },
+        "crc": {
+          "threshold": 0.01200000000000001,
+          "missed_salt": 0.1530842467364531,
+          "salt_precision": 0.22546104006298354,
+          "predicted_area_over_gt_area": 4.047482540581352,
+          "background_fpr": 0.4424187433060756,
+          "kaggle_map": 0.10857142857142857,
+          "empty_images_with_predicted_salt": 0.5882352941176471
+        }
+      },
+      {
+        "rcps": {
+          "threshold": 0.04999999999999993,
+          "missed_salt": 0.23691656094728822,
+          "salt_precision": 0.27009271335959034,
+          "predicted_area_over_gt_area": 3.2823803066882737,
+          "background_fpr": 0.34209523866882074,
+          "kaggle_map": 0.24054054054054055,
+          "empty_images_with_predicted_salt": 0.1111111111111111
+        },
+        "crc": {
+          "threshold": 0.13,
+          "missed_salt": 0.30408482414474175,
+          "salt_precision": 0.36696697620072566,
+          "predicted_area_over_gt_area": 2.057611535535933,
+          "background_fpr": 0.18598597031150485,
+          "kaggle_map": 0.2608108108108108,
+          "empty_images_with_predicted_salt": 0.1111111111111111
+        }
+      },
+      {
+        "rcps": {
+          "threshold": 0.019000000000000017,
+          "missed_salt": 0.0028999369952460046,
+          "salt_precision": 0.17501024278130403,
+          "predicted_area_over_gt_area": 4.942510192341362,
+          "background_fpr": 0.5844105856041123,
+          "kaggle_map": 0.1295774647887324,
+          "empty_images_with_predicted_salt": 0.5909090909090909
+        },
+        "crc": {
+          "threshold": 0.031000000000000028,
+          "missed_salt": 0.10273206782179116,
+          "salt_precision": 0.2320670535604153,
+          "predicted_area_over_gt_area": 3.671831620019509,
+          "background_fpr": 0.3961670564899761,
+          "kaggle_map": 0.1422535211267606,
+          "empty_images_with_predicted_salt": 0.5909090909090909
+        }
+      },
+      {
+        "rcps": {
+          "threshold": 0.0,
+          "missed_salt": 0.0,
+          "salt_precision": 0.10515308956638238,
+          "predicted_area_over_gt_area": 6.086364201367309,
+          "background_fpr": 1.0,
+          "kaggle_map": 0.0013333333333333335,
+          "empty_images_with_predicted_salt": 1.0
+        },
+        "crc": {
+          "threshold": 0.007000000000000006,
+          "missed_salt": 0.009726872004887642,
+          "salt_precision": 0.16072119461389345,
+          "predicted_area_over_gt_area": 5.133486637663145,
+          "background_fpr": 0.6115245572393646,
+          "kaggle_map": 0.12400000000000001,
+          "empty_images_with_predicted_salt": 0.6666666666666666
+        }
+      },
+      {
+        "rcps": {
+          "threshold": 0.0,
+          "missed_salt": 0.0,
+          "salt_precision": 0.11309440803235253,
+          "predicted_area_over_gt_area": 6.351418002466091,
+          "background_fpr": 1.0,
+          "kaggle_map": 0.0,
+          "empty_images_with_predicted_salt": 1.0
+        },
+        "crc": {
+          "threshold": 0.006000000000000005,
+          "missed_salt": 0.011956437633096355,
+          "salt_precision": 0.18165149848318166,
+          "predicted_area_over_gt_area": 5.154130702836005,
+          "background_fpr": 0.5732299645058846,
+          "kaggle_map": 0.1295774647887324,
+          "empty_images_with_predicted_salt": 0.55
+        }
+      },
+      {
+        "rcps": {
+          "threshold": 0.02100000000000002,
+          "missed_salt": 0.0027862139758245926,
+          "salt_precision": 0.16880599499064297,
+          "predicted_area_over_gt_area": 5.1621602142917205,
+          "background_fpr": 0.6288356794390845,
+          "kaggle_map": 0.1,
+          "empty_images_with_predicted_salt": 0.6666666666666666
+        },
+        "crc": {
+          "threshold": 0.04599999999999993,
+          "missed_salt": 0.12247702363717988,
+          "salt_precision": 0.22532574927921686,
+          "predicted_area_over_gt_area": 3.8519056828146208,
+          "background_fpr": 0.42580015079366296,
+          "kaggle_map": 0.1111111111111111,
+          "empty_images_with_predicted_salt": 0.6666666666666666
+        }
+      },
+      {
+        "rcps": {
+          "threshold": 0.0050000000000000044,
+          "missed_salt": 0.00633237440054631,
+          "salt_precision": 0.1690818319765931,
+          "predicted_area_over_gt_area": 5.213917684998703,
+          "background_fpr": 0.5882577258246642,
+          "kaggle_map": 0.12432432432432432,
+          "empty_images_with_predicted_salt": 0.6086956521739131
+        },
+        "crc": {
+          "threshold": 0.02100000000000002,
+          "missed_salt": 0.09378149418084387,
+          "salt_precision": 0.2048445798958501,
+          "predicted_area_over_gt_area": 4.322884361138225,
+          "background_fpr": 0.4544982424277496,
+          "kaggle_map": 0.12432432432432432,
+          "empty_images_with_predicted_salt": 0.6086956521739131
+        }
+      },
+      {
+        "rcps": {
+          "threshold": 0.0,
+          "missed_salt": 0.0,
+          "salt_precision": 0.11822762474267229,
+          "predicted_area_over_gt_area": 5.977170464218987,
+          "background_fpr": 1.0,
+          "kaggle_map": 0.0,
+          "empty_images_with_predicted_salt": 1.0
+        },
+        "crc": {
+          "threshold": 0.0,
+          "missed_salt": 0.0,
+          "salt_precision": 0.11822762474267229,
+          "predicted_area_over_gt_area": 5.977170464218987,
+          "background_fpr": 1.0,
+          "kaggle_map": 0.0,
+          "empty_images_with_predicted_salt": 1.0
+        }
+      },
+      {
+        "rcps": {
+          "threshold": 0.0,
+          "missed_salt": 0.0,
+          "salt_precision": 0.11608404404796915,
+          "predicted_area_over_gt_area": 6.087543490254805,
+          "background_fpr": 1.0,
+          "kaggle_map": 0.0,
+          "empty_images_with_predicted_salt": 1.0
+        },
+        "crc": {
+          "threshold": 0.03500000000000003,
+          "missed_salt": 0.02156843429256596,
+          "salt_precision": 0.2051375215150308,
+          "predicted_area_over_gt_area": 4.240696744845912,
+          "background_fpr": 0.5046490857093848,
+          "kaggle_map": 0.14133333333333334,
+          "empty_images_with_predicted_salt": 0.5454545454545454
+        }
+      },
+      {
+        "rcps": {
+          "threshold": 0.0,
+          "missed_salt": 0.0,
+          "salt_precision": 0.1184276051367513,
+          "predicted_area_over_gt_area": 6.07966359843719,
+          "background_fpr": 1.0,
+          "kaggle_map": 0.0013333333333333335,
+          "empty_images_with_predicted_salt": 1.0
+        },
+        "crc": {
+          "threshold": 0.0,
+          "missed_salt": 0.0,
+          "salt_precision": 0.1184276051367513,
+          "predicted_area_over_gt_area": 6.07966359843719,
+          "background_fpr": 1.0,
+          "kaggle_map": 0.0013333333333333335,
+          "empty_images_with_predicted_salt": 1.0
+        }
+      }
+    ],
+    "100": [
+      {
+        "rcps": {
+          "threshold": 0.010000000000000009,
+          "missed_salt": 0.007336904911218218,
+          "salt_precision": 0.17217840083453817,
+          "predicted_area_over_gt_area": 4.764083510261854,
+          "background_fpr": 0.5379170919757796,
+          "kaggle_map": 0.14545454545454545,
+          "empty_images_with_predicted_salt": 0.6190476190476191
+        },
+        "crc": {
+          "threshold": 0.018000000000000016,
+          "missed_salt": 0.043711615909334256,
+          "salt_precision": 0.1935764308138131,
+          "predicted_area_over_gt_area": 4.278025477707007,
+          "background_fpr": 0.46331374433884664,
+          "kaggle_map": 0.14909090909090908,
+          "empty_images_with_predicted_salt": 0.6190476190476191
+        }
+      },
+      {
+        "rcps": {
+          "threshold": 0.01200000000000001,
+          "missed_salt": 0.019020687450998067,
+          "salt_precision": 0.1895431243765029,
+          "predicted_area_over_gt_area": 4.699728588661038,
+          "background_fpr": 0.6192438938957683,
+          "kaggle_map": 0.12352941176470587,
+          "empty_images_with_predicted_salt": 0.6
+        },
+        "crc": {
+          "threshold": 0.016000000000000014,
+          "missed_salt": 0.037361615734323755,
+          "salt_precision": 0.20389030053447824,
+          "predicted_area_over_gt_area": 4.370778045838359,
+          "background_fpr": 0.5604552233709529,
+          "kaggle_map": 0.12352941176470587,
+          "empty_images_with_predicted_salt": 0.6
+        }
+      },
+      {
+        "rcps": {
+          "threshold": 0.0,
+          "missed_salt": 0.0,
+          "salt_precision": 0.11740417606117047,
+          "predicted_area_over_gt_area": 5.962309208109281,
+          "background_fpr": 1.0,
+          "kaggle_map": 0.002,
+          "empty_images_with_predicted_salt": 1.0
+        },
+        "crc": {
+          "threshold": 0.014000000000000012,
+          "missed_salt": 0.07525026418830848,
+          "salt_precision": 0.1993580490124484,
+          "predicted_area_over_gt_area": 4.321198356768311,
+          "background_fpr": 0.5236289563007588,
+          "kaggle_map": 0.128,
+          "empty_images_with_predicted_salt": 0.6
+        }
+      },
+      {
+        "rcps": {
+          "threshold": 0.019000000000000017,
+          "missed_salt": 0.0122865751640686,
+          "salt_precision": 0.17312155243792932,
+          "predicted_area_over_gt_area": 5.2687407804747215,
+          "background_fpr": 0.5656493132216059,
+          "kaggle_map": 0.13454545454545455,
+          "empty_images_with_predicted_salt": 0.5882352941176471
+        },
+        "crc": {
+          "threshold": 0.027000000000000024,
+          "missed_salt": 0.03810158157403468,
+          "salt_precision": 0.19760220920051189,
+          "predicted_area_over_gt_area": 4.6389298645567925,
+          "background_fpr": 0.4751983948910947,
+          "kaggle_map": 0.13818181818181818,
+          "empty_images_with_predicted_salt": 0.5882352941176471
+        }
+      },
+      {
+        "rcps": {
+          "threshold": 0.0040000000000000036,
+          "missed_salt": 0.0075104905680898094,
+          "salt_precision": 0.17918916709543709,
+          "predicted_area_over_gt_area": 4.730745574156281,
+          "background_fpr": 0.7171064516264551,
+          "kaggle_map": 0.04259259259259259,
+          "empty_images_with_predicted_salt": 0.8181818181818182
+        },
+        "crc": {
+          "threshold": 0.010000000000000009,
+          "missed_salt": 0.061958898723584795,
+          "salt_precision": 0.20738238677903278,
+          "predicted_area_over_gt_area": 4.033895812162379,
+          "background_fpr": 0.5875445841542979,
+          "kaggle_map": 0.046296296296296294,
+          "empty_images_with_predicted_salt": 0.8181818181818182
+        }
+      },
+      {
+        "rcps": {
+          "threshold": 0.014000000000000012,
+          "missed_salt": 0.01711861870589826,
+          "salt_precision": 0.1848342285814324,
+          "predicted_area_over_gt_area": 4.839630374841643,
+          "background_fpr": 0.5938699489837234,
+          "kaggle_map": 0.11636363636363636,
+          "empty_images_with_predicted_salt": 0.6
+        },
+        "crc": {
+          "threshold": 0.02200000000000002,
+          "missed_salt": 0.04519554514464326,
+          "salt_precision": 0.2073835535484605,
+          "predicted_area_over_gt_area": 4.305238840450108,
+          "background_fpr": 0.5077536642643129,
+          "kaggle_map": 0.11818181818181818,
+          "empty_images_with_predicted_salt": 0.6
+        }
+      },
+      {
+        "rcps": {
+          "threshold": 0.04299999999999993,
+          "missed_salt": 0.07227987044569158,
+          "salt_precision": 0.21740480880920066,
+          "predicted_area_over_gt_area": 4.158232209164338,
+          "background_fpr": 0.41092441292842097,
+          "kaggle_map": 0.1510204081632653,
+          "empty_images_with_predicted_salt": 0.46153846153846156
+        },
+        "crc": {
+          "threshold": 0.11499999999999999,
+          "missed_salt": 0.3381683509281414,
+          "salt_precision": 0.3114432882568617,
+          "predicted_area_over_gt_area": 2.4009876354170654,
+          "background_fpr": 0.20726402638052024,
+          "kaggle_map": 0.24897959183673468,
+          "empty_images_with_predicted_salt": 0.15384615384615385
+        }
+      },
+      {
+        "rcps": {
+          "threshold": 0.017000000000000015,
+          "missed_salt": 0.0,
+          "salt_precision": 0.1575032411800068,
+          "predicted_area_over_gt_area": 5.370627548361385,
+          "background_fpr": 0.7185986458436295,
+          "kaggle_map": 0.05740740740740741,
+          "empty_images_with_predicted_salt": 0.7692307692307693
+        },
+        "crc": {
+          "threshold": 0.026000000000000023,
+          "missed_salt": 0.012356057808142876,
+          "salt_precision": 0.18150420282941226,
+          "predicted_area_over_gt_area": 4.6801404089641006,
+          "background_fpr": 0.6041584297057757,
+          "kaggle_map": 0.06111111111111111,
+          "empty_images_with_predicted_salt": 0.7692307692307693
+        }
+      },
+      {
+        "rcps": {
+          "threshold": 0.01100000000000001,
+          "missed_salt": 0.01711861870589826,
+          "salt_precision": 0.20004556425791833,
+          "predicted_area_over_gt_area": 4.59721162939687,
+          "background_fpr": 0.5589188072980077,
+          "kaggle_map": 0.12307692307692308,
+          "empty_images_with_predicted_salt": 0.5
+        },
+        "crc": {
+          "threshold": 0.016000000000000014,
+          "missed_salt": 0.03548958017871294,
+          "salt_precision": 0.22117267437050112,
+          "predicted_area_over_gt_area": 4.128862991549467,
+          "background_fpr": 0.48595163628698157,
+          "kaggle_map": 0.125,
+          "empty_images_with_predicted_salt": 0.5
+        }
+      },
+      {
+        "rcps": {
+          "threshold": 0.015000000000000013,
+          "missed_salt": 0.0,
+          "salt_precision": 0.17310176741358346,
+          "predicted_area_over_gt_area": 5.019990906097618,
+          "background_fpr": 0.625507365395473,
+          "kaggle_map": 0.13148148148148148,
+          "empty_images_with_predicted_salt": 0.5882352941176471
+        },
+        "crc": {
+          "threshold": 0.02100000000000002,
+          "missed_salt": 0.019802693736805075,
+          "salt_precision": 0.21581547467723872,
+          "predicted_area_over_gt_area": 4.015992724878095,
+          "background_fpr": 0.46863830005645946,
+          "kaggle_map": 0.1425925925925926,
+          "empty_images_with_predicted_salt": 0.5882352941176471
+        }
+      }
+    ]
+  },
+  "T": {
+    "100": [
+      {
+        "rcps": {
+          "threshold": 0.0,
+          "missed_salt": 0.0,
+          "salt_precision": 0.11198712333705424,
+          "predicted_area_over_gt_area": 6.221913491350829,
+          "background_fpr": 1.0,
+          "kaggle_map": 0.0012903225806451613,
+          "empty_images_with_predicted_salt": 1.0
+        },
+        "crc": {
+          "threshold": 0.0030000000000000027,
+          "missed_salt": 0.03680328638097248,
+          "salt_precision": 0.19470202363318448,
+          "predicted_area_over_gt_area": 4.471929022019665,
+          "background_fpr": 0.5149748662118987,
+          "kaggle_map": 0.12193548387096775,
+          "empty_images_with_predicted_salt": 0.6170212765957447
+        }
+      },
+      {
+        "rcps": {
+          "threshold": 0.10699999999999998,
+          "missed_salt": 0.05532768420756417,
+          "salt_precision": 0.20886454808328225,
+          "predicted_area_over_gt_area": 4.138815941807996,
+          "background_fpr": 0.46687880941765675,
+          "kaggle_map": 0.12387096774193548,
+          "empty_images_with_predicted_salt": 0.6170212765957447
+        },
+        "crc": {
+          "threshold": 0.11599999999999999,
+          "missed_salt": 0.08308394753937198,
+          "salt_precision": 0.22006245161025684,
+          "predicted_area_over_gt_area": 3.9106562978274004,
+          "background_fpr": 0.4333409776894008,
+          "kaggle_map": 0.12903225806451613,
+          "empty_images_with_predicted_salt": 0.6170212765957447
+        }
+      },
+      {
+        "rcps": {
+          "threshold": 0.009000000000000008,
+          "missed_salt": 0.01451289397629231,
+          "salt_precision": 0.17951967148938947,
+          "predicted_area_over_gt_area": 4.8415476452682285,
+          "background_fpr": 0.5731977955766242,
+          "kaggle_map": 0.12064516129032257,
+          "empty_images_with_predicted_salt": 0.6170212765957447
+        },
+        "crc": {
+          "threshold": 0.10299999999999998,
+          "missed_salt": 0.07843005322044148,
+          "salt_precision": 0.20833778972022704,
+          "predicted_area_over_gt_area": 4.173039888405085,
+          "background_fpr": 0.4691827993441997,
+          "kaggle_map": 0.12387096774193548,
+          "empty_images_with_predicted_salt": 0.6170212765957447
+        }
+      },
+      {
+        "rcps": {
+          "threshold": 0.03600000000000003,
+          "missed_salt": 0.03680328638097248,
+          "salt_precision": 0.19470202363318448,
+          "predicted_area_over_gt_area": 4.471929022019665,
+          "background_fpr": 0.5149748662118987,
+          "kaggle_map": 0.12193548387096775,
+          "empty_images_with_predicted_salt": 0.6170212765957447
+        },
+        "crc": {
+          "threshold": 0.05499999999999994,
+          "missed_salt": 0.07921238986291398,
+          "salt_precision": 0.21062238967259558,
+          "predicted_area_over_gt_area": 4.120563170289548,
+          "background_fpr": 0.46198024907306245,
+          "kaggle_map": 0.12387096774193548,
+          "empty_images_with_predicted_salt": 0.6170212765957447
+        }
+      },
+      {
+        "rcps": {
+          "threshold": 0.040999999999999925,
+          "missed_salt": 0.027944382312966917,
+          "salt_precision": 0.1893904689465018,
+          "predicted_area_over_gt_area": 4.595135229769186,
+          "background_fpr": 0.5343483233932964,
+          "kaggle_map": 0.12129032258064516,
+          "empty_images_with_predicted_salt": 0.6170212765957447
+        },
+        "crc": {
+          "threshold": 0.04699999999999993,
+          "missed_salt": 0.052093393351167985,
+          "salt_precision": 0.20024108956856687,
+          "predicted_area_over_gt_area": 4.348722814270143,
+          "background_fpr": 0.4956697809108559,
+          "kaggle_map": 0.1232258064516129,
+          "empty_images_with_predicted_salt": 0.6170212765957447
+        }
+      },
+      {
+        "rcps": {
+          "threshold": 0.038000000000000034,
+          "missed_salt": 0.03680328638097248,
+          "salt_precision": 0.19470202363318448,
+          "predicted_area_over_gt_area": 4.471929022019665,
+          "background_fpr": 0.5149748662118987,
+          "kaggle_map": 0.12193548387096775,
+          "empty_images_with_predicted_salt": 0.6170212765957447
+        },
+        "crc": {
+          "threshold": 0.09599999999999997,
+          "missed_salt": 0.07780550274186086,
+          "salt_precision": 0.2060443277605152,
+          "predicted_area_over_gt_area": 4.225516606520622,
+          "background_fpr": 0.4764245210051236,
+          "kaggle_map": 0.1232258064516129,
+          "empty_images_with_predicted_salt": 0.6170212765957447
+        }
+      },
+      {
+        "rcps": {
+          "threshold": 0.02100000000000002,
+          "missed_salt": 0.02011518392930843,
+          "salt_precision": 0.1843537500603207,
+          "predicted_area_over_gt_area": 4.718341437518707,
+          "background_fpr": 0.5537445712014791,
+          "kaggle_map": 0.12129032258064516,
+          "empty_images_with_predicted_salt": 0.6170212765957447
+        },
+        "crc": {
+          "threshold": 0.061999999999999944,
+          "missed_salt": 0.052093393351167985,
+          "salt_precision": 0.20024108956856687,
+          "predicted_area_over_gt_area": 4.348722814270143,
+          "background_fpr": 0.4956697809108559,
+          "kaggle_map": 0.1232258064516129,
+          "empty_images_with_predicted_salt": 0.6170212765957447
+        }
+      },
+      {
+        "rcps": {
+          "threshold": 0.04799999999999993,
+          "missed_salt": 0.03680328638097248,
+          "salt_precision": 0.19470202363318448,
+          "predicted_area_over_gt_area": 4.471929022019665,
+          "background_fpr": 0.5149748662118987,
+          "kaggle_map": 0.12193548387096775,
+          "empty_images_with_predicted_salt": 0.6170212765957447
+        },
+        "crc": {
+          "threshold": 0.07399999999999995,
+          "missed_salt": 0.07843005322044148,
+          "salt_precision": 0.20833778972022704,
+          "predicted_area_over_gt_area": 4.173039888405085,
+          "background_fpr": 0.4691827993441997,
+          "kaggle_map": 0.12387096774193548,
+          "empty_images_with_predicted_salt": 0.6170212765957447
+        }
+      },
+      {
+        "rcps": {
+          "threshold": 0.007000000000000006,
+          "missed_salt": 0.01451289397629231,
+          "salt_precision": 0.17951967148938947,
+          "predicted_area_over_gt_area": 4.8415476452682285,
+          "background_fpr": 0.5731977955766242,
+          "kaggle_map": 0.12064516129032257,
+          "empty_images_with_predicted_salt": 0.6170212765957447
+        },
+        "crc": {
+          "threshold": 0.04399999999999993,
+          "missed_salt": 0.037427836859553115,
+          "salt_precision": 0.1967195012433985,
+          "predicted_area_over_gt_area": 4.419452303904127,
+          "background_fpr": 0.5077331445509748,
+          "kaggle_map": 0.12258064516129032,
+          "empty_images_with_predicted_salt": 0.6170212765957447
+        }
+      },
+      {
+        "rcps": {
+          "threshold": 0.05999999999999994,
+          "missed_salt": 0.027944382312966917,
+          "salt_precision": 0.1893904689465018,
+          "predicted_area_over_gt_area": 4.595135229769186,
+          "background_fpr": 0.5343483233932964,
+          "kaggle_map": 0.12129032258064516,
+          "empty_images_with_predicted_salt": 0.6170212765957447
+        },
+        "crc": {
+          "threshold": 0.09599999999999997,
+          "missed_salt": 0.052093393351167985,
+          "salt_precision": 0.20024108956856687,
+          "predicted_area_over_gt_area": 4.348722814270143,
+          "background_fpr": 0.4956697809108559,
+          "kaggle_map": 0.1232258064516129,
+          "empty_images_with_predicted_salt": 0.6170212765957447
+        }
+      }
+    ],
+    "164": [
+      {
+        "rcps": {
+          "threshold": 0.016000000000000014,
+          "missed_salt": 0.027944382312966917,
+          "salt_precision": 0.1893904689465018,
+          "predicted_area_over_gt_area": 4.595135229769186,
+          "background_fpr": 0.5343483233932964,
+          "kaggle_map": 0.12129032258064516,
+          "empty_images_with_predicted_salt": 0.6170212765957447
+        },
+        "crc": {
+          "threshold": 0.03300000000000003,
+          "missed_salt": 0.052093393351167985,
+          "salt_precision": 0.20024108956856687,
+          "predicted_area_over_gt_area": 4.348722814270143,
+          "background_fpr": 0.4956697809108559,
+          "kaggle_map": 0.1232258064516129,
+          "empty_images_with_predicted_salt": 0.6170212765957447
+        }
+      },
+      {
+        "rcps": {
+          "threshold": 0.018000000000000016,
+          "missed_salt": 0.027944382312966917,
+          "salt_precision": 0.1893904689465018,
+          "predicted_area_over_gt_area": 4.595135229769186,
+          "background_fpr": 0.5343483233932964,
+          "kaggle_map": 0.12129032258064516,
+          "empty_images_with_predicted_salt": 0.6170212765957447
+        },
+        "crc": {
+          "threshold": 0.051999999999999935,
+          "missed_salt": 0.052093393351167985,
+          "salt_precision": 0.20024108956856687,
+          "predicted_area_over_gt_area": 4.348722814270143,
+          "background_fpr": 0.4956697809108559,
+          "kaggle_map": 0.1232258064516129,
+          "empty_images_with_predicted_salt": 0.6170212765957447
+        }
+      },
+      {
+        "rcps": {
+          "threshold": 0.026000000000000023,
+          "missed_salt": 0.027944382312966917,
+          "salt_precision": 0.1893904689465018,
+          "predicted_area_over_gt_area": 4.595135229769186,
+          "background_fpr": 0.5343483233932964,
+          "kaggle_map": 0.12129032258064516,
+          "empty_images_with_predicted_salt": 0.6170212765957447
+        },
+        "crc": {
+          "threshold": 0.05999999999999994,
+          "missed_salt": 0.052093393351167985,
+          "salt_precision": 0.20024108956856687,
+          "predicted_area_over_gt_area": 4.348722814270143,
+          "background_fpr": 0.4956697809108559,
+          "kaggle_map": 0.1232258064516129,
+          "empty_images_with_predicted_salt": 0.6170212765957447
+        }
+      },
+      {
+        "rcps": {
+          "threshold": 0.02300000000000002,
+          "missed_salt": 0.027944382312966917,
+          "salt_precision": 0.1893904689465018,
+          "predicted_area_over_gt_area": 4.595135229769186,
+          "background_fpr": 0.5343483233932964,
+          "kaggle_map": 0.12129032258064516,
+          "empty_images_with_predicted_salt": 0.6170212765957447
+        },
+        "crc": {
+          "threshold": 0.04499999999999993,
+          "missed_salt": 0.052093393351167985,
+          "salt_precision": 0.20024108956856687,
+          "predicted_area_over_gt_area": 4.348722814270143,
+          "background_fpr": 0.4956697809108559,
+          "kaggle_map": 0.1232258064516129,
+          "empty_images_with_predicted_salt": 0.6170212765957447
+        }
+      },
+      {
+        "rcps": {
+          "threshold": 0.14100000000000001,
+          "missed_salt": 0.07921238986291398,
+          "salt_precision": 0.21062238967259558,
+          "predicted_area_over_gt_area": 4.120563170289548,
+          "background_fpr": 0.46198024907306245,
+          "kaggle_map": 0.12387096774193548,
+          "empty_images_with_predicted_salt": 0.6170212765957447
+        },
+        "crc": {
+          "threshold": 0.16200000000000003,
+          "missed_salt": 0.1205075218677267,
+          "salt_precision": 0.2324764502954989,
+          "predicted_area_over_gt_area": 3.6824966538468056,
+          "background_fpr": 0.3999427385502028,
+          "kaggle_map": 0.13483870967741934,
+          "empty_images_with_predicted_salt": 0.6170212765957447
+        }
+      },
+      {
+        "rcps": {
+          "threshold": 0.016000000000000014,
+          "missed_salt": 0.027944382312966917,
+          "salt_precision": 0.1893904689465018,
+          "predicted_area_over_gt_area": 4.595135229769186,
+          "background_fpr": 0.5343483233932964,
+          "kaggle_map": 0.12129032258064516,
+          "empty_images_with_predicted_salt": 0.6170212765957447
+        },
+        "crc": {
+          "threshold": 0.025000000000000022,
+          "missed_salt": 0.052093393351167985,
+          "salt_precision": 0.20024108956856687,
+          "predicted_area_over_gt_area": 4.348722814270143,
+          "background_fpr": 0.4956697809108559,
+          "kaggle_map": 0.1232258064516129,
+          "empty_images_with_predicted_salt": 0.6170212765957447
+        }
+      },
+      {
+        "rcps": {
+          "threshold": 0.06799999999999995,
+          "missed_salt": 0.037427836859553115,
+          "salt_precision": 0.1967195012433985,
+          "predicted_area_over_gt_area": 4.419452303904127,
+          "background_fpr": 0.5077331445509748,
+          "kaggle_map": 0.12258064516129032,
+          "empty_images_with_predicted_salt": 0.6170212765957447
+        },
+        "crc": {
+          "threshold": 0.08499999999999996,
+          "missed_salt": 0.07921238986291398,
+          "salt_precision": 0.21062238967259558,
+          "predicted_area_over_gt_area": 4.120563170289548,
+          "background_fpr": 0.46198024907306245,
+          "kaggle_map": 0.12387096774193548,
+          "empty_images_with_predicted_salt": 0.6170212765957447
+        }
+      },
+      {
+        "rcps": {
+          "threshold": 0.03300000000000003,
+          "missed_salt": 0.027944382312966917,
+          "salt_precision": 0.1893904689465018,
+          "predicted_area_over_gt_area": 4.595135229769186,
+          "background_fpr": 0.5343483233932964,
+          "kaggle_map": 0.12129032258064516,
+          "empty_images_with_predicted_salt": 0.6170212765957447
+        },
+        "crc": {
+          "threshold": 0.06699999999999995,
+          "missed_salt": 0.052093393351167985,
+          "salt_precision": 0.20024108956856687,
+          "predicted_area_over_gt_area": 4.348722814270143,
+          "background_fpr": 0.4956697809108559,
+          "kaggle_map": 0.1232258064516129,
+          "empty_images_with_predicted_salt": 0.6170212765957447
+        }
+      },
+      {
+        "rcps": {
+          "threshold": 0.05799999999999994,
+          "missed_salt": 0.03680328638097248,
+          "salt_precision": 0.19470202363318448,
+          "predicted_area_over_gt_area": 4.471929022019665,
+          "background_fpr": 0.5149748662118987,
+          "kaggle_map": 0.12193548387096775,
+          "empty_images_with_predicted_salt": 0.6170212765957447
+        },
+        "crc": {
+          "threshold": 0.07799999999999996,
+          "missed_salt": 0.07843005322044148,
+          "salt_precision": 0.20833778972022704,
+          "predicted_area_over_gt_area": 4.173039888405085,
+          "background_fpr": 0.4691827993441997,
+          "kaggle_map": 0.12387096774193548,
+          "empty_images_with_predicted_salt": 0.6170212765957447
+        }
+      },
+      {
+        "rcps": {
+          "threshold": 0.027000000000000024,
+          "missed_salt": 0.027944382312966917,
+          "salt_precision": 0.1893904689465018,
+          "predicted_area_over_gt_area": 4.595135229769186,
+          "background_fpr": 0.5343483233932964,
+          "kaggle_map": 0.12129032258064516,
+          "empty_images_with_predicted_salt": 0.6170212765957447
+        },
+        "crc": {
+          "threshold": 0.061999999999999944,
+          "missed_salt": 0.05271794382974861,
+          "salt_precision": 0.20239051979907258,
+          "predicted_area_over_gt_area": 4.296246096154606,
+          "background_fpr": 0.488428059249932,
+          "kaggle_map": 0.1232258064516129,
+          "empty_images_with_predicted_salt": 0.6170212765957447
+        }
+      }
+    ]
+  },
+  "definitions": "Depth-only baseline for the F3 re-certification (depth-shortcut check). CPU.\n\nOn F3 the salt label (Zechstein interval) lies deep: no tile at the shallowest offset contains\nsalt, most tiles at the deepest offset do. A model could renew the certificate by learning\ndepth, not salt. This baseline sees no image at all. For every split of e34 (same sections,\nsame seeds), it estimates the salt frequency of each absolute depth sample (tile offset + row)\nfrom the labels of the fine-tuning half and uses it as the probability for every pixel at that\ndepth. The same RCPS / CRC calibration and the same cost metrics as e34 are then applied on the\nsame held-out sections. If the depth prior certifies at a cost similar to the fine-tuned\nensemble, depth explains much of the F3 result; if it is far worse, the model uses the image.\nNative 101 x 101 tiles (the e34 numbers are at 128 x 128; the comparison is approximate).\n",
+  "provenance": {
+    "script": "eval\\e38_f3_depth_baseline.py",
+    "timestamp_utc": "2026-12-03T05:08:28+00:00",
+    "git": {
+      "commit": "c7711bdce13d159f8e72005848c917af22593f28",
+      "dirty": true
+    },
+    "seed": 0,
+    "python": "3.13.0",
+    "torch": "2.6.0+cu124",
+    "cuda": "12.4",
+    "gpu": "NVIDIA GeForce RTX 4050 Laptop GPU",
+    "tiles": "E:\\Pvn\\NIMISHA MA'AM PAPER\\Trustworthy_SaltFormer\\data_external\\f3_facies\\tiles\\f3_tiles.npz",
+    "draws": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ]
+  }
+}

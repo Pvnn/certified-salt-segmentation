@@ -1,0 +1,176 @@
+{
+  "set": "v2_mtl_cnaug_long_clean",
+  "alphas": [
+    0.01,
+    0.02,
+    0.05,
+    0.1,
+    0.15,
+    0.2
+  ],
+  "fit": "calibration",
+  "regimes": {
+    "ensemble": {
+      "rcps": {
+        "0.01": {
+          "probability_threshold": 0.0,
+          "test_missed_salt": 0.0
+        },
+        "0.02": {
+          "probability_threshold": 0.017000000000000015,
+          "test_missed_salt": 0.0008692570379642783
+        },
+        "0.05": {
+          "probability_threshold": 0.05599999999999994,
+          "test_missed_salt": 0.015534179434492928
+        },
+        "0.1": {
+          "probability_threshold": 0.10699999999999998,
+          "test_missed_salt": 0.03246716396140222
+        },
+        "0.15": {
+          "probability_threshold": 0.19199999999999995,
+          "test_missed_salt": 0.07825300657790855
+        },
+        "0.2": {
+          "probability_threshold": 0.28300000000000003,
+          "test_missed_salt": 0.11581425936526042
+        }
+      },
+      "crc": {
+        "0.01": {
+          "probability_threshold": 0.02100000000000002,
+          "test_missed_salt": 0.001098314818443737
+        },
+        "0.02": {
+          "probability_threshold": 0.051999999999999935,
+          "test_missed_salt": 0.014443361290630143
+        },
+        "0.05": {
+          "probability_threshold": 0.09399999999999997,
+          "test_missed_salt": 0.027746349097920696
+        },
+        "0.1": {
+          "probability_threshold": 0.17699999999999994,
+          "test_missed_salt": 0.07231235544201525
+        },
+        "0.15": {
+          "probability_threshold": 0.29500000000000004,
+          "test_missed_salt": 0.11885679495751687
+        },
+        "0.2": {
+          "probability_threshold": 0.41100000000000003,
+          "test_missed_salt": 0.17833437091034118
+        }
+      }
+    },
+    "deterministic": {
+      "rcps": {
+        "0.01": {
+          "probability_threshold": 0.0,
+          "test_missed_salt": 0.0
+        },
+        "0.02": {
+          "probability_threshold": 0.01200000000000001,
+          "test_missed_salt": 0.0030915893360270075
+        },
+        "0.05": {
+          "probability_threshold": 0.027000000000000024,
+          "test_missed_salt": 0.011184711695854459
+        },
+        "0.1": {
+          "probability_threshold": 0.07499999999999996,
+          "test_missed_salt": 0.04258094664801153
+        },
+        "0.15": {
+          "probability_threshold": 0.14900000000000002,
+          "test_missed_salt": 0.08163894466467873
+        },
+        "0.2": {
+          "probability_threshold": 0.258,
+          "test_missed_salt": 0.13874369008236856
+        }
+      },
+      "crc": {
+        "0.01": {
+          "probability_threshold": 0.014000000000000012,
+          "test_missed_salt": 0.0038228491262284146
+        },
+        "0.02": {
+          "probability_threshold": 0.02200000000000002,
+          "test_missed_salt": 0.007944460268475733
+        },
+        "0.05": {
+          "probability_threshold": 0.06399999999999995,
+          "test_missed_salt": 0.038072138885599176
+        },
+        "0.1": {
+          "probability_threshold": 0.14600000000000002,
+          "test_missed_salt": 0.08065287974125007
+        },
+        "0.15": {
+          "probability_threshold": 0.268,
+          "test_missed_salt": 0.14155136216018815
+        },
+        "0.2": {
+          "probability_threshold": 0.363,
+          "test_missed_salt": 0.16743779574958725
+        }
+      }
+    },
+    "mc_dropout": {
+      "rcps": {
+        "0.01": {
+          "probability_threshold": 0.0,
+          "test_missed_salt": 0.0
+        },
+        "0.02": {
+          "probability_threshold": 0.02300000000000002,
+          "test_missed_salt": 0.0021540223011287532
+        },
+        "0.05": {
+          "probability_threshold": 0.04499999999999993,
+          "test_missed_salt": 0.012580009126516212
+        },
+        "0.1": {
+          "probability_threshold": 0.09399999999999997,
+          "test_missed_salt": 0.04162970585287485
+        },
+        "0.15": {
+          "probability_threshold": 0.16799999999999993,
+          "test_missed_salt": 0.08208088283484
+        },
+        "0.2": {
+          "probability_threshold": 0.267,
+          "test_missed_salt": 0.13912076055923678
+        }
+      },
+      "crc": {
+        "0.01": {
+          "probability_threshold": 0.025000000000000022,
+          "test_missed_salt": 0.002674075020638035
+        },
+        "0.02": {
+          "probability_threshold": 0.03700000000000003,
+          "test_missed_salt": 0.0078023052828505735
+        },
+        "0.05": {
+          "probability_threshold": 0.07399999999999995,
+          "test_missed_salt": 0.03343255539077233
+        },
+        "0.1": {
+          "probability_threshold": 0.15900000000000003,
+          "test_missed_salt": 0.07832353668999383
+        },
+        "0.15": {
+          "probability_threshold": 0.276,
+          "test_missed_salt": 0.14162495548580162
+        },
+        "0.2": {
+          "probability_threshold": 0.369,
+          "test_missed_salt": 0.16854852962279834
+        }
+      }
+    }
+  }
+}

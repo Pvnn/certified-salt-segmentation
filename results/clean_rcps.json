@@ -1,0 +1,404 @@
+{
+  "set": "v2_mtl_cnaug_long_clean",
+  "delta": 0.1,
+  "n_boot": 2000,
+  "n_resplits": 1000,
+  "regimes": {
+    "ensemble": {
+      "n_cal_salt": 183,
+      "n_test_salt": 244,
+      "default_0.5": {
+        "missed_salt": 0.20949017371775655,
+        "salt_precision": 0.9314766277100889,
+        "kaggle_map": 0.8095
+      },
+      "rcps": {
+        "0.05": {
+          "threshold": 0.05599999999999994,
+          "missed_salt": 0.015534179434492928,
+          "missed_ci95": [
+            0.00336301909331492,
+            0.031560976166103656
+          ],
+          "share_salt_images_above_alpha": 0.028688524590163935,
+          "per_image_missed_p90": 0.0010079946754342661,
+          "per_image_missed_p95": 0.011491312090224751,
+          "salt_precision": 0.6169968191671492,
+          "kaggle_map": 0.32425,
+          "salt_free_tiles_with_predicted_salt": 1.0,
+          "resplits_above_alpha": 0.031,
+          "resplits_wilson95": [
+            0.02192386473850233,
+            0.04366576613553198
+          ]
+        },
+        "0.1": {
+          "threshold": 0.10699999999999998,
+          "missed_salt": 0.03246716396140222,
+          "missed_ci95": [
+            0.01415629460842706,
+            0.05349344120430528
+          ],
+          "share_salt_images_above_alpha": 0.045081967213114756,
+          "per_image_missed_p90": 0.013835145153900635,
+          "per_image_missed_p95": 0.04730835020522157,
+          "salt_precision": 0.7212294418980857,
+          "kaggle_map": 0.57075,
+          "salt_free_tiles_with_predicted_salt": 0.4551282051282051,
+          "resplits_above_alpha": 0.041,
+          "resplits_wilson95": [
+            0.03036480400090244,
+            0.055148288901404066
+          ]
+        },
+        "0.2": {
+          "threshold": 0.28300000000000003,
+          "missed_salt": 0.11581425936526042,
+          "missed_ci95": [
+            0.0814344785172389,
+            0.15504141977414085
+          ],
+          "share_salt_images_above_alpha": 0.12295081967213115,
+          "per_image_missed_p90": 0.5091506410256414,
+          "per_image_missed_p95": 1.0,
+          "salt_precision": 0.8565552758932019,
+          "kaggle_map": 0.7815000000000001,
+          "salt_free_tiles_with_predicted_salt": 0.07051282051282051,
+          "resplits_above_alpha": 0.048,
+          "resplits_wilson95": [
+            0.036393116113688354,
+            0.06306640020840869
+          ]
+        }
+      },
+      "crc": {
+        "0.05": {
+          "threshold": 0.09399999999999997,
+          "missed_salt": 0.027746349097920696,
+          "missed_ci95": [
+            0.011424291707716923,
+            0.04857537044393837
+          ],
+          "share_salt_images_above_alpha": 0.04918032786885246,
+          "per_image_missed_p90": 0.0054686857886412695,
+          "per_image_missed_p95": 0.021458708205276535,
+          "salt_precision": 0.6986017556075896,
+          "kaggle_map": 0.48650000000000004,
+          "salt_free_tiles_with_predicted_salt": 0.6538461538461539,
+          "resplits_above_alpha": 0.377,
+          "resplits_wilson95": [
+            0.3474865616414689,
+            0.40745485541078325
+          ]
+        },
+        "0.1": {
+          "threshold": 0.17699999999999994,
+          "missed_salt": 0.07231235544201525,
+          "missed_ci95": [
+            0.045816475278910127,
+            0.103536000166217
+          ],
+          "share_salt_images_above_alpha": 0.10245901639344263,
+          "per_image_missed_p90": 0.12544211919741882,
+          "per_image_missed_p95": 0.7958722559035623,
+          "salt_precision": 0.7935031381184398,
+          "kaggle_map": 0.7265,
+          "salt_free_tiles_with_predicted_salt": 0.1282051282051282,
+          "resplits_above_alpha": 0.435,
+          "resplits_wilson95": [
+            0.40457925418599516,
+            0.46591824263023573
+          ]
+        },
+        "0.2": {
+          "threshold": 0.41100000000000003,
+          "missed_salt": 0.17833437091034118,
+          "missed_ci95": [
+            0.13579244412964697,
+            0.22207777552775465
+          ],
+          "share_salt_images_above_alpha": 0.18032786885245902,
+          "per_image_missed_p90": 1.0,
+          "per_image_missed_p95": 1.0,
+          "salt_precision": 0.9074722717970646,
+          "kaggle_map": 0.8030000000000002,
+          "salt_free_tiles_with_predicted_salt": 0.04487179487179487,
+          "resplits_above_alpha": 0.458,
+          "resplits_wilson95": [
+            0.42733866245855345,
+            0.48898279702270353
+          ]
+        }
+      }
+    },
+    "single": {
+      "n_cal_salt": 183,
+      "n_test_salt": 244,
+      "default_0.5": {
+        "missed_salt": 0.21578319894511902,
+        "salt_precision": 0.9238459775323177,
+        "kaggle_map": 0.7880000000000001
+      },
+      "rcps": {
+        "0.05": {
+          "threshold": 0.027000000000000024,
+          "missed_salt": 0.011184711695854459,
+          "missed_ci95": [
+            0.004037728423621708,
+            0.020221045846255465
+          ],
+          "share_salt_images_above_alpha": 0.040983606557377046,
+          "per_image_missed_p90": 0.002172277046305273,
+          "per_image_missed_p95": 0.023489221539474445,
+          "salt_precision": 0.5907111150698307,
+          "kaggle_map": 0.3,
+          "salt_free_tiles_with_predicted_salt": 1.0,
+          "resplits_above_alpha": 0.032,
+          "resplits_wilson95": [
+            0.02275696612786701,
+            0.04482501094899452
+          ]
+        },
+        "0.1": {
+          "threshold": 0.07499999999999996,
+          "missed_salt": 0.04258094664801153,
+          "missed_ci95": [
+            0.02184433049076571,
+            0.06712260317668212
+          ],
+          "share_salt_images_above_alpha": 0.06557377049180328,
+          "per_image_missed_p90": 0.022898586599616768,
+          "per_image_missed_p95": 0.17606760337878863,
+          "salt_precision": 0.7190581968213621,
+          "kaggle_map": 0.4795,
+          "salt_free_tiles_with_predicted_salt": 0.6410256410256411,
+          "resplits_above_alpha": 0.037,
+          "resplits_wilson95": [
+            0.02696102468045289,
+            0.05058268341054474
+          ]
+        },
+        "0.2": {
+          "threshold": 0.258,
+          "missed_salt": 0.13874369008236856,
+          "missed_ci95": [
+            0.10150499853286508,
+            0.1784598374843867
+          ],
+          "share_salt_images_above_alpha": 0.14754098360655737,
+          "per_image_missed_p90": 0.9187179487179492,
+          "per_image_missed_p95": 1.0,
+          "salt_precision": 0.8600591068301225,
+          "kaggle_map": 0.76875,
+          "salt_free_tiles_with_predicted_salt": 0.0641025641025641,
+          "resplits_above_alpha": 0.049,
+          "resplits_wilson95": [
+            0.03726084730617148,
+            0.06419101521875278
+          ]
+        }
+      },
+      "crc": {
+        "0.05": {
+          "threshold": 0.06399999999999995,
+          "missed_salt": 0.038072138885599176,
+          "missed_ci95": [
+            0.019040006534256537,
+            0.060619776930862596
+          ],
+          "share_salt_images_above_alpha": 0.0778688524590164,
+          "per_image_missed_p90": 0.018829458553572754,
+          "per_image_missed_p95": 0.1441855610791545,
+          "salt_precision": 0.6979439595352518,
+          "kaggle_map": 0.40725,
+          "salt_free_tiles_with_predicted_salt": 0.8076923076923077,
+          "resplits_above_alpha": 0.38,
+          "resplits_wilson95": [
+            0.35042877333574113,
+            0.41048968232499267
+          ]
+        },
+        "0.1": {
+          "threshold": 0.14600000000000002,
+          "missed_salt": 0.08065287974125007,
+          "missed_ci95": [
+            0.050942389840705066,
+            0.11195872445829841
+          ],
+          "share_salt_images_above_alpha": 0.11475409836065574,
+          "per_image_missed_p90": 0.1736514626925589,
+          "per_image_missed_p95": 0.95472955355332,
+          "salt_precision": 0.8031997829195596,
+          "kaggle_map": 0.7030000000000001,
+          "salt_free_tiles_with_predicted_salt": 0.16025641025641027,
+          "resplits_above_alpha": 0.459,
+          "resplits_wilson95": [
+            0.42832970302474194,
+            0.4899841026593422
+          ]
+        },
+        "0.2": {
+          "threshold": 0.363,
+          "missed_salt": 0.16743779574958725,
+          "missed_ci95": [
+            0.1290639452874893,
+            0.21143714818939735
+          ],
+          "share_salt_images_above_alpha": 0.1885245901639344,
+          "per_image_missed_p90": 1.0,
+          "per_image_missed_p95": 1.0,
+          "salt_precision": 0.8977587572201936,
+          "kaggle_map": 0.79,
+          "salt_free_tiles_with_predicted_salt": 0.05128205128205128,
+          "resplits_above_alpha": 0.465,
+          "resplits_wilson95": [
+            0.434278558838385,
+            0.49598932406266244
+          ]
+        }
+      }
+    },
+    "mc_dropout": {
+      "n_cal_salt": 183,
+      "n_test_salt": 244,
+      "default_0.5": {
+        "missed_salt": 0.21504766942368567,
+        "salt_precision": 0.9238988639653684,
+        "kaggle_map": 0.7880000000000001
+      },
+      "rcps": {
+        "0.05": {
+          "threshold": 0.04499999999999993,
+          "missed_salt": 0.012580009126516212,
+          "missed_ci95": [
+            0.00407552639271574,
+            0.02353450609032062
+          ],
+          "share_salt_images_above_alpha": 0.028688524590163935,
+          "per_image_missed_p90": 0.0014417809371739727,
+          "per_image_missed_p95": 0.016178661465580786,
+          "salt_precision": 0.5879332294827334,
+          "kaggle_map": 0.293,
+          "salt_free_tiles_with_predicted_salt": 1.0,
+          "resplits_above_alpha": 0.028,
+          "resplits_wilson95": [
+            0.019442147463132154,
+            0.040170444802420505
+          ]
+        },
+        "0.1": {
+          "threshold": 0.09399999999999997,
+          "missed_salt": 0.04162970585287485,
+          "missed_ci95": [
+            0.020324271982379315,
+            0.06478585350363139
+          ],
+          "share_salt_images_above_alpha": 0.06147540983606557,
+          "per_image_missed_p90": 0.021402700643856565,
+          "per_image_missed_p95": 0.1687813204710598,
+          "salt_precision": 0.719348382265171,
+          "kaggle_map": 0.48325,
+          "salt_free_tiles_with_predicted_salt": 0.6153846153846154,
+          "resplits_above_alpha": 0.04,
+          "resplits_wilson95": [
+            0.02951080927390945,
+            0.05400993742556984
+          ]
+        },
+        "0.2": {
+          "threshold": 0.267,
+          "missed_salt": 0.13912076055923678,
+          "missed_ci95": [
+            0.1020002201773896,
+            0.17967717152105928
+          ],
+          "share_salt_images_above_alpha": 0.15163934426229508,
+          "per_image_missed_p90": 0.9602262443438921,
+          "per_image_missed_p95": 1.0,
+          "salt_precision": 0.8631982069553162,
+          "kaggle_map": 0.7705,
+          "salt_free_tiles_with_predicted_salt": 0.0641025641025641,
+          "resplits_above_alpha": 0.053,
+          "resplits_wilson95": [
+            0.040746308422339304,
+            0.06867493891389383
+          ]
+        }
+      },
+      "crc": {
+        "0.05": {
+          "threshold": 0.07399999999999995,
+          "missed_salt": 0.03343255539077233,
+          "missed_ci95": [
+            0.015844479625724595,
+            0.05325654935337271
+          ],
+          "share_salt_images_above_alpha": 0.07377049180327869,
+          "per_image_missed_p90": 0.016360218888134243,
+          "per_image_missed_p95": 0.08545861091787953,
+          "salt_precision": 0.6773749428373987,
+          "kaggle_map": 0.37125,
+          "salt_free_tiles_with_predicted_salt": 0.8653846153846154,
+          "resplits_above_alpha": 0.382,
+          "resplits_wilson95": [
+            0.3523909215155227,
+            0.41251222655086556
+          ]
+        },
+        "0.1": {
+          "threshold": 0.15900000000000003,
+          "missed_salt": 0.07832353668999383,
+          "missed_ci95": [
+            0.051554832925638686,
+            0.10960073420856616
+          ],
+          "share_salt_images_above_alpha": 0.11065573770491803,
+          "per_image_missed_p90": 0.17017838326057563,
+          "per_image_missed_p95": 0.7997877857287713,
+          "salt_precision": 0.8019969341585566,
+          "kaggle_map": 0.6945,
+          "salt_free_tiles_with_predicted_salt": 0.1794871794871795,
+          "resplits_above_alpha": 0.454,
+          "resplits_wilson95": [
+            0.42337574645433246,
+            0.4849763282156156
+          ]
+        },
+        "0.2": {
+          "threshold": 0.369,
+          "missed_salt": 0.16854852962279834,
+          "missed_ci95": [
+            0.12947554382368007,
+            0.21057410963010012
+          ],
+          "share_salt_images_above_alpha": 0.1885245901639344,
+          "per_image_missed_p90": 1.0,
+          "per_image_missed_p95": 1.0,
+          "salt_precision": 0.9058822196513746,
+          "kaggle_map": 0.79,
+          "salt_free_tiles_with_predicted_salt": 0.05128205128205128,
+          "resplits_above_alpha": 0.46,
+          "resplits_wilson95": [
+            0.4293208680902404,
+            0.49098528379667095
+          ]
+        }
+      }
+    }
+  },
+  "definitions": "Clean-protocol analyses for the restructured results (CPU; cached outputs only).\n\nModels: set v2_mtl_cnaug_long_clean (three seeds). Fitting part = the 300 clean calibration images,\nevaluation part = the 400 clean test images (128 x 128). Ensemble probability = mean of the member\nsigmoids; single model = first member; MC dropout = mean of the 30 cached MC passes of the first\nmember (only if e01 has cached z_mc for both parts). Missed salt = Eq. 2 of the paper: per-image\nmissed-salt fraction, averaged over images that contain salt. Definitions below were fixed before\nany of these results were computed.\n\nParts (python e57_clean_analyses.py <part>; each writes results/clean_<part>.json):\n  rcps     the RCPS table on the clean protocol. Per regime (ensemble, single model, MC dropout) and\n           alpha in (0.05, 0.10, 0.20): RCPS (Hoeffding-Bentkus, delta 0.1) and CRC thresholds fitted\n           on the calibration salt images (e14 code); on test: missed salt with a 95% percentile\n           interval from 2000 resamples of the test salt images, share of test salt images above\n           alpha, 90th / 95th percentile of the per-image missed fraction, salt precision, Kaggle\n           mAP, share of salt-free tiles with any predicted salt; and over 1000 random re-splits of\n           the 700 calibration + test images into 300 + 400 (seed 57) the share of re-splits whose\n           test missed salt exceeds alpha (Wilson 95% interval).\n  policy   which tiles an interpreter must open, at matched missed salt (TGS). Screening model: a\n           policy flags tiles; a flagged tile is opened and its salt delineated by the interpreter;\n           salt on a tile that is not flagged is missed. Missed salt of a policy is therefore the\n           share of salt tiles it does not flag (Eq. 2 with the whole tile kept or dropped), and its\n           saving is the share of all tiles (salt and salt-free) it does not flag. Policies:\n             certified    flag a tile when any pixel has ensemble probability >= t\n             referral     flag a tile when any pixel has probability >= 0.5, or when its mean\n                          ensemble entropy (bits) is >= e (the 0.5 mask plus uncertainty referral)\n             depth prior  flag a tile when the calibration salt-presence rate of its depth decile\n                          is >= c (image-blind)\n             random       flag a random share r of the tiles (expected missed 1 - r)\n             review all   flag every tile\n           For a target m in (0.02, 0.05, 0.10) each knob (t, e, c) is set on the calibration part\n           to the setting that flags the fewest calibration tiles while its calibration missed salt\n           is <= m (plug-in, no guarantee). The certified policy is also run at the RCPS threshold\n           for alpha = m; since a salt tile with no predicted salt has loss 1, the RCPS bound on Eq.\n           2 also bounds the share of salt tiles left unflagged, so this row carries the guarantee.\n           On test: missed salt (share of salt tiles unflagged) and saving (share of tiles not\n           flagged), each with a 95% percentile interval from 2000 image resamples. The full\n           test curves (saving against missed salt) are stored for a figure.\n  ltt      Learn then Test (Angelopoulos et al.): missed salt and false salt controlled jointly.\n           False salt of an image = false-salt pixels / predicted-salt pixels at threshold t\n           (0 if no pixel is predicted), averaged over all images, salt-free ones included (a\n           salt-free tile with any predicted salt has false salt 1). Missed salt as Eq. 2 over salt\n           images. Targets: missed <= 0.10 and false salt <= 0.20 (also missed <= 0.05). Grid of 99\n           thresholds 0.01 ... 0.99; for each, Hoeffding-Bentkus p-values for H0: missed >= alpha_m\n           (n = calibration salt images) and H0: false salt >= alpha_f (n = all calibration images);\n           a threshold is certified when the larger p-value is <= delta / 99 (Bonferroni, delta\n           0.1). Selected threshold: the largest certified one (fewest flagged pixels). If no\n           threshold is certified the result is reported as infeasible. Descriptive only: the\n           smallest alpha_f in 0.05 ... 0.60 (step 0.05) for which a threshold is certified, and\n           the test risks at the selected threshold.\n           Added after the Bonferroni version was found infeasible (secondary, labelled as such):\n           fixed-sequence LTT with a data-split order. The calibration images are split at random\n           (seed 57) into halves A and B; thresholds are ordered by the larger of the two\n           p-values on A (ascending) and tested in that order on B at level delta, stopping at the\n           first threshold not certified. Valid for the same family-wise error, with half the data\n           for the test.\n",
+  "provenance": {
+    "script": "eval\\e57_clean_analyses.py",
+    "timestamp_utc": "2026-12-03T05:15:21+00:00",
+    "git": {
+      "commit": "c7711bdce13d159f8e72005848c917af22593f28",
+      "dirty": true
+    },
+    "seed": 57,
+    "python": "3.13.0",
+    "torch": "2.6.0+cu124",
+    "cuda": "12.4",
+    "gpu": null,
+    "part": "rcps"
+  }
+}

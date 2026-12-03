@@ -1,0 +1,704 @@
+{
+  "fit_split": "calibration",
+  "alphas": [
+    0.02,
+    0.05,
+    0.1,
+    0.15,
+    0.2
+  ],
+  "delta": 0.1,
+  "radii": [
+    1,
+    2,
+    3,
+    5,
+    8,
+    12,
+    16
+  ],
+  "n_depth_bins": 10,
+  "model_sets": {
+    "v2_mtl_cnaug_long_clean": {
+      "set": "v2_mtl_cnaug_long_clean",
+      "members": [
+        "mtl_cnaug_long_clean_seed0",
+        "mtl_cnaug_long_clean_seed1",
+        "mtl_cnaug_long_clean_seed2"
+      ],
+      "fit_split": "calibration",
+      "n_val": 300,
+      "n_test": 400,
+      "n_val_salt": 183,
+      "n_test_salt": 244,
+      "rules": {
+        "default_0.5": {
+          "threshold": 0.5,
+          "test_missed_salt": 0.20949017371775652,
+          "test_missed_salt_ci95": [
+            0.16620463830489104,
+            0.2531686696340949
+          ],
+          "test_share_salt_tiles_above_alpha": null,
+          "salt_precision": 0.9314766277100889,
+          "predicted_area_over_gt_area": 0.9132890928610443,
+          "false_salt_pixels_per_tile": 258.495,
+          "salt_free_tiles_with_predicted_salt": 0.02564102564102564,
+          "kaggle_map": 0.8095,
+          "tiles_to_review_per_1000": 535.0,
+          "false_salt_pixels_per_1000_tiles": 258495.0
+        },
+        "rcps": {
+          "0.02": {
+            "probability_threshold": 0.017000000000000015,
+            "val_missed_salt": 0.0017157527776218882,
+            "test_missed_salt": 0.0008692570379642791,
+            "test_missed_salt_ci95": [
+              3.94395006453651e-05,
+              0.002221066209771777
+            ],
+            "test_share_salt_tiles_above_alpha": 0.00819672131147541,
+            "salt_precision": 0.49383114002294554,
+            "predicted_area_over_gt_area": 1.4736578750761233,
+            "false_salt_pixels_per_tile": 4078.8175,
+            "salt_free_tiles_with_predicted_salt": 1.0,
+            "kaggle_map": 0.282,
+            "tiles_to_review_per_1000": 1000.0,
+            "false_salt_pixels_per_1000_tiles": 4078817.5
+          },
+          "0.05": {
+            "probability_threshold": 0.05599999999999994,
+            "val_missed_salt": 0.01881757725157174,
+            "test_missed_salt": 0.015534179434492925,
+            "test_missed_salt_ci95": [
+              0.0032009096948569654,
+              0.030717145447935513
+            ],
+            "test_share_salt_tiles_above_alpha": 0.028688524590163935,
+            "salt_precision": 0.6169968191671492,
+            "predicted_area_over_gt_area": 1.2915369692555922,
+            "false_salt_pixels_per_tile": 2428.965,
+            "salt_free_tiles_with_predicted_salt": 1.0,
+            "kaggle_map": 0.32425,
+            "tiles_to_review_per_1000": 1000.0,
+            "false_salt_pixels_per_1000_tiles": 2428965.0
+          },
+          "0.1": {
+            "probability_threshold": 0.10699999999999998,
+            "val_missed_salt": 0.055961872574571594,
+            "test_missed_salt": 0.032467163961402215,
+            "test_missed_salt_ci95": [
+              0.01400545068445441,
+              0.05330894860394837
+            ],
+            "test_share_salt_tiles_above_alpha": 0.045081967213114756,
+            "salt_precision": 0.7212294418980857,
+            "predicted_area_over_gt_area": 1.1755030417940622,
+            "false_salt_pixels_per_tile": 1486.3175,
+            "salt_free_tiles_with_predicted_salt": 0.4551282051282051,
+            "kaggle_map": 0.57075,
+            "tiles_to_review_per_1000": 780.0,
+            "false_salt_pixels_per_1000_tiles": 1486317.5
+          },
+          "0.15": {
+            "probability_threshold": 0.19199999999999995,
+            "val_missed_salt": 0.09830097098304948,
+            "test_missed_salt": 0.07825300657790855,
+            "test_missed_salt_ci95": [
+              0.04993996341644772,
+              0.10822612701570503
+            ],
+            "test_share_salt_tiles_above_alpha": 0.10245901639344263,
+            "salt_precision": 0.8059082592722853,
+            "predicted_area_over_gt_area": 1.0710360934449181,
+            "false_salt_pixels_per_tile": 900.92,
+            "salt_free_tiles_with_predicted_salt": 0.11538461538461539,
+            "kaggle_map": 0.7347499999999999,
+            "tiles_to_review_per_1000": 627.5,
+            "false_salt_pixels_per_1000_tiles": 900920.0
+          },
+          "0.2": {
+            "probability_threshold": 0.28300000000000003,
+            "val_missed_salt": 0.1419450615277922,
+            "test_missed_salt": 0.11581425936526042,
+            "test_missed_salt_ci95": [
+              0.08108880983002759,
+              0.15315682858561364
+            ],
+            "test_share_salt_tiles_above_alpha": 0.12295081967213115,
+            "salt_precision": 0.8565552758932019,
+            "predicted_area_over_gt_area": 1.0143419491339205,
+            "false_salt_pixels_per_tile": 617.6425,
+            "salt_free_tiles_with_predicted_salt": 0.07051282051282051,
+            "kaggle_map": 0.7815000000000001,
+            "tiles_to_review_per_1000": 597.5,
+            "false_salt_pixels_per_1000_tiles": 617642.5
+          }
+        },
+        "crc": {
+          "0.02": {
+            "probability_threshold": 0.051999999999999935,
+            "val_missed_salt": 0.013774445695535589,
+            "test_missed_salt": 0.014443361290630145,
+            "test_missed_salt_ci95": [
+              0.00329165238053874,
+              0.029178834593393477
+            ],
+            "test_share_salt_tiles_above_alpha": 0.03278688524590164,
+            "salt_precision": 0.6051982272678464,
+            "predicted_area_over_gt_area": 1.3032998286047928,
+            "false_salt_pixels_per_tile": 2555.3525,
+            "salt_free_tiles_with_predicted_salt": 1.0,
+            "kaggle_map": 0.32175000000000004,
+            "tiles_to_review_per_1000": 1000.0,
+            "false_salt_pixels_per_1000_tiles": 2555352.5
+          },
+          "0.05": {
+            "probability_threshold": 0.09399999999999997,
+            "val_missed_salt": 0.04436921664765103,
+            "test_missed_salt": 0.027746349097920696,
+            "test_missed_salt_ci95": [
+              0.010448133334101136,
+              0.04791209388165744
+            ],
+            "test_share_salt_tiles_above_alpha": 0.04918032786885246,
+            "salt_precision": 0.6986017556075896,
+            "predicted_area_over_gt_area": 1.2003622528738518,
+            "false_salt_pixels_per_tile": 1670.765,
+            "salt_free_tiles_with_predicted_salt": 0.6538461538461539,
+            "kaggle_map": 0.48650000000000004,
+            "tiles_to_review_per_1000": 865.0,
+            "false_salt_pixels_per_1000_tiles": 1670765.0
+          },
+          "0.1": {
+            "probability_threshold": 0.17699999999999994,
+            "val_missed_salt": 0.09504836687879427,
+            "test_missed_salt": 0.07231235544201527,
+            "test_missed_salt_ci95": [
+              0.046086109897801326,
+              0.10220194874221718
+            ],
+            "test_share_salt_tiles_above_alpha": 0.10245901639344263,
+            "salt_precision": 0.7935031381184398,
+            "predicted_area_over_gt_area": 1.0845938938103101,
+            "false_salt_pixels_per_tile": 976.6775,
+            "salt_free_tiles_with_predicted_salt": 0.1282051282051282,
+            "kaggle_map": 0.7265,
+            "tiles_to_review_per_1000": 637.5,
+            "false_salt_pixels_per_1000_tiles": 976677.5
+          },
+          "0.15": {
+            "probability_threshold": 0.29500000000000004,
+            "val_missed_salt": 0.14516246622724296,
+            "test_missed_salt": 0.11885679495751687,
+            "test_missed_salt_ci95": [
+              0.08288466687493377,
+              0.15676744446716637
+            ],
+            "test_share_salt_tiles_above_alpha": 0.13114754098360656,
+            "salt_precision": 0.8628546450956277,
+            "predicted_area_over_gt_area": 1.0073681104463181,
+            "false_salt_pixels_per_tile": 585.155,
+            "salt_free_tiles_with_predicted_salt": 0.07051282051282051,
+            "kaggle_map": 0.7842500000000001,
+            "tiles_to_review_per_1000": 595.0,
+            "false_salt_pixels_per_1000_tiles": 585155.0
+          },
+          "0.2": {
+            "probability_threshold": 0.41100000000000003,
+            "val_missed_salt": 0.19512886681080943,
+            "test_missed_salt": 0.17833437091034116,
+            "test_missed_salt_ci95": [
+              0.13568949124632637,
+              0.22149645003148105
+            ],
+            "test_share_salt_tiles_above_alpha": 0.18032786885245902,
+            "salt_precision": 0.9074722717970646,
+            "predicted_area_over_gt_area": 0.9443681292809563,
+            "false_salt_pixels_per_tile": 364.0825,
+            "salt_free_tiles_with_predicted_salt": 0.04487179487179487,
+            "kaggle_map": 0.8030000000000002,
+            "tiles_to_review_per_1000": 560.0,
+            "false_salt_pixels_per_1000_tiles": 364082.5
+          }
+        },
+        "fixed_val": {
+          "0.02": {
+            "probability_threshold": 0.05699999999999994,
+            "val_missed_salt": 0.019734041967656265,
+            "test_missed_salt": 0.015726801970913813,
+            "test_missed_salt_ci95": [
+              0.00333123914971554,
+              0.031098792912732005
+            ],
+            "test_share_salt_tiles_above_alpha": 0.03278688524590164,
+            "salt_precision": 0.6204453040005836,
+            "predicted_area_over_gt_area": 1.2886176003415348,
+            "false_salt_pixels_per_tile": 2393.3125,
+            "salt_free_tiles_with_predicted_salt": 1.0,
+            "kaggle_map": 0.32549999999999996,
+            "tiles_to_review_per_1000": 1000.0,
+            "false_salt_pixels_per_1000_tiles": 2393312.5
+          },
+          "0.05": {
+            "probability_threshold": 0.09999999999999998,
+            "val_missed_salt": 0.04973930070084269,
+            "test_missed_salt": 0.029590784346412907,
+            "test_missed_salt_ci95": [
+              0.01209638745416558,
+              0.04844040134657526
+            ],
+            "test_share_salt_tiles_above_alpha": 0.04918032786885246,
+            "salt_precision": 0.7087593423842196,
+            "predicted_area_over_gt_area": 1.1890828159039684,
+            "false_salt_pixels_per_tile": 1587.3475,
+            "salt_free_tiles_with_predicted_salt": 0.5576923076923077,
+            "kaggle_map": 0.52625,
+            "tiles_to_review_per_1000": 825.0,
+            "false_salt_pixels_per_1000_tiles": 1587347.5
+          },
+          "0.1": {
+            "probability_threshold": 0.19799999999999995,
+            "val_missed_salt": 0.09997976450046968,
+            "test_missed_salt": 0.08042499758336832,
+            "test_missed_salt_ci95": [
+              0.0500161207008723,
+              0.11067640737235679
+            ],
+            "test_share_salt_tiles_above_alpha": 0.10245901639344263,
+            "salt_precision": 0.8108748365818067,
+            "predicted_area_over_gt_area": 1.0661516439500003,
+            "false_salt_pixels_per_tile": 871.5975,
+            "salt_free_tiles_with_predicted_salt": 0.11538461538461539,
+            "kaggle_map": 0.7367500000000001,
+            "tiles_to_review_per_1000": 627.5,
+            "false_salt_pixels_per_1000_tiles": 871597.5
+          },
+          "0.15": {
+            "probability_threshold": 0.30999999999999994,
+            "val_missed_salt": 0.14987412737882347,
+            "test_missed_salt": 0.12479841195654917,
+            "test_missed_salt_ci95": [
+              0.08667190333218194,
+              0.16381168318946082
+            ],
+            "test_share_salt_tiles_above_alpha": 0.13524590163934427,
+            "salt_precision": 0.8711424039963721,
+            "predicted_area_over_gt_area": 0.9981667618862262,
+            "false_salt_pixels_per_tile": 542.725,
+            "salt_free_tiles_with_predicted_salt": 0.0641025641025641,
+            "kaggle_map": 0.79125,
+            "tiles_to_review_per_1000": 592.5,
+            "false_salt_pixels_per_1000_tiles": 542725.0
+          },
+          "0.2": {
+            "probability_threshold": 0.42200000000000004,
+            "val_missed_salt": 0.19979083446719875,
+            "test_missed_salt": 0.18296828413824726,
+            "test_missed_salt_ci95": [
+              0.1399013669459706,
+              0.2297032670579359
+            ],
+            "test_share_salt_tiles_above_alpha": 0.18442622950819673,
+            "salt_precision": 0.9134081381121738,
+            "predicted_area_over_gt_area": 0.9401391251938398,
+            "false_salt_pixels_per_tile": 337.76,
+            "salt_free_tiles_with_predicted_salt": 0.04487179487179487,
+            "kaggle_map": 0.8025,
+            "tiles_to_review_per_1000": 557.5,
+            "false_salt_pixels_per_1000_tiles": 337760.0
+          }
+        },
+        "dilation": {
+          "radii": {
+            "1": {
+              "test_missed_salt": 0.19821281361710655,
+              "test_missed_salt_ci95": [
+                0.1538247148626811,
+                0.2446469362729955
+              ],
+              "test_share_salt_tiles_above_alpha": null,
+              "salt_precision": 0.9222426304106042,
+              "predicted_area_over_gt_area": 0.9293129751822251,
+              "false_salt_pixels_per_tile": 298.3525,
+              "salt_free_tiles_with_predicted_salt": 0.02564102564102564,
+              "kaggle_map": 0.8042500000000001,
+              "tiles_to_review_per_1000": 535.0,
+              "false_salt_pixels_per_1000_tiles": 298352.5
+            },
+            "2": {
+              "test_missed_salt": 0.19091656629931444,
+              "test_missed_salt_ci95": [
+                0.14735661085217702,
+                0.2370214758925576
+              ],
+              "test_share_salt_tiles_above_alpha": null,
+              "salt_precision": 0.9112426983604077,
+              "predicted_area_over_gt_area": 0.9451284208411549,
+              "false_salt_pixels_per_tile": 346.2125,
+              "salt_free_tiles_with_predicted_salt": 0.02564102564102564,
+              "kaggle_map": 0.795,
+              "tiles_to_review_per_1000": 535.0,
+              "false_salt_pixels_per_1000_tiles": 346212.5
+            },
+            "3": {
+              "test_missed_salt": 0.18524326141578237,
+              "test_missed_salt_ci95": [
+                0.13989872328333436,
+                0.2357015459472496
+              ],
+              "test_share_salt_tiles_above_alpha": null,
+              "salt_precision": 0.8978066819046852,
+              "predicted_area_over_gt_area": 0.9629748683144882,
+              "false_salt_pixels_per_tile": 405.965,
+              "salt_free_tiles_with_predicted_salt": 0.02564102564102564,
+              "kaggle_map": 0.77875,
+              "tiles_to_review_per_1000": 535.0,
+              "false_salt_pixels_per_1000_tiles": 405965.0
+            },
+            "5": {
+              "test_missed_salt": 0.17859249634001814,
+              "test_missed_salt_ci95": [
+                0.1328382588030511,
+                0.22326865030638032
+              ],
+              "test_share_salt_tiles_above_alpha": null,
+              "salt_precision": 0.8703301750107981,
+              "predicted_area_over_gt_area": 0.9984976236964861,
+              "false_salt_pixels_per_tile": 533.6325,
+              "salt_free_tiles_with_predicted_salt": 0.02564102564102564,
+              "kaggle_map": 0.7375,
+              "tiles_to_review_per_1000": 535.0,
+              "false_salt_pixels_per_1000_tiles": 533632.5
+            },
+            "8": {
+              "test_missed_salt": 0.1727560556114498,
+              "test_missed_salt_ci95": [
+                0.13093144956538566,
+                0.22290230375316789
+              ],
+              "test_share_salt_tiles_above_alpha": null,
+              "salt_precision": 0.8335927224964889,
+              "predicted_area_over_gt_area": 1.047762131076525,
+              "false_salt_pixels_per_tile": 717.7175,
+              "salt_free_tiles_with_predicted_salt": 0.02564102564102564,
+              "kaggle_map": 0.693,
+              "tiles_to_review_per_1000": 535.0,
+              "false_salt_pixels_per_1000_tiles": 717717.5
+            },
+            "12": {
+              "test_missed_salt": 0.16381363113408,
+              "test_missed_salt_ci95": [
+                0.11975405191342428,
+                0.20726071453620382
+              ],
+              "test_share_salt_tiles_above_alpha": null,
+              "salt_precision": 0.7876101800259635,
+              "predicted_area_over_gt_area": 1.114768867598772,
+              "false_salt_pixels_per_tile": 973.0475,
+              "salt_free_tiles_with_predicted_salt": 0.02564102564102564,
+              "kaggle_map": 0.6455000000000001,
+              "tiles_to_review_per_1000": 535.0,
+              "false_salt_pixels_per_1000_tiles": 973047.5
+            },
+            "16": {
+              "test_missed_salt": 0.15965554201750942,
+              "test_missed_salt_ci95": [
+                0.11783442679576049,
+                0.20619041964158294
+              ],
+              "test_share_salt_tiles_above_alpha": null,
+              "salt_precision": 0.7450910334005366,
+              "predicted_area_over_gt_area": 1.1833244391986488,
+              "false_salt_pixels_per_tile": 1237.815,
+              "salt_free_tiles_with_predicted_salt": 0.02564102564102564,
+              "kaggle_map": 0.6084999999999999,
+              "tiles_to_review_per_1000": 535.0,
+              "false_salt_pixels_per_1000_tiles": 1237815.0
+            }
+          },
+          "val_missed_salt": {
+            "1": 0.22646505625861368,
+            "2": 0.2182835250360772,
+            "3": 0.21216232112690733,
+            "5": 0.2043618305840494,
+            "8": 0.19812768111183543,
+            "12": 0.19280877603773405,
+            "16": 0.18770545005094877
+          },
+          "by_alpha": {
+            "0.02": {
+              "r_fitted_on_val": null,
+              "r_needed_on_test": null
+            },
+            "0.05": {
+              "r_fitted_on_val": null,
+              "r_needed_on_test": null
+            },
+            "0.1": {
+              "r_fitted_on_val": null,
+              "r_needed_on_test": null
+            },
+            "0.15": {
+              "r_fitted_on_val": null,
+              "r_needed_on_test": null
+            },
+            "0.2": {
+              "r_fitted_on_val": 8,
+              "r_needed_on_test": 1,
+              "test_missed_salt": 0.1727560556114498,
+              "test_missed_salt_ci95": [
+                0.13093144956538566,
+                0.22290230375316789
+              ],
+              "test_share_salt_tiles_above_alpha": 0.18032786885245902,
+              "salt_precision": 0.8335927224964889,
+              "predicted_area_over_gt_area": 1.047762131076525,
+              "false_salt_pixels_per_tile": 717.7175,
+              "salt_free_tiles_with_predicted_salt": 0.02564102564102564,
+              "kaggle_map": 0.693,
+              "tiles_to_review_per_1000": 535.0,
+              "false_salt_pixels_per_1000_tiles": 717717.5
+            }
+          }
+        }
+      }
+    }
+  },
+  "depth_prior": {
+    "v2_mtl_cnaug_long_clean": {
+      "bin_edges_ft": [
+        229.70000000000002,
+        311.6,
+        381.2000000000001,
+        452.6,
+        515.5,
+        577.8000000000001,
+        653.5,
+        728.2,
+        803.0
+      ],
+      "val_presence_rate_by_bin": [
+        0.4,
+        0.6,
+        0.7666666666666667,
+        0.6,
+        0.6333333333333333,
+        0.7666666666666667,
+        0.6666666666666666,
+        0.6333333333333333,
+        0.4827586206896552,
+        0.5483870967741935
+      ],
+      "val_n_by_bin": [
+        30,
+        30,
+        30,
+        30,
+        30,
+        30,
+        30,
+        30,
+        29,
+        31
+      ],
+      "hard": {
+        "0.02": {
+          "presence_cut": 0.4,
+          "n_bins_flagged": 10,
+          "test_missed_salt": 0.0,
+          "test_missed_salt_ci95": [
+            0.0,
+            0.0
+          ],
+          "test_share_salt_tiles_above_alpha": 0.0,
+          "salt_precision": 0.24304351806640626,
+          "predicted_area_over_gt_area": 2.50983858715101,
+          "false_salt_pixels_per_tile": 12401.975,
+          "salt_free_tiles_with_predicted_salt": 1.0,
+          "kaggle_map": 0.1235,
+          "tiles_to_review_per_1000": 1000.0,
+          "false_salt_pixels_per_1000_tiles": 12401975.0
+        },
+        "0.05": {
+          "presence_cut": 0.4,
+          "n_bins_flagged": 10,
+          "test_missed_salt": 0.0,
+          "test_missed_salt_ci95": [
+            0.0,
+            0.0
+          ],
+          "test_share_salt_tiles_above_alpha": 0.0,
+          "salt_precision": 0.24304351806640626,
+          "predicted_area_over_gt_area": 2.50983858715101,
+          "false_salt_pixels_per_tile": 12401.975,
+          "salt_free_tiles_with_predicted_salt": 1.0,
+          "kaggle_map": 0.1235,
+          "tiles_to_review_per_1000": 1000.0,
+          "false_salt_pixels_per_1000_tiles": 12401975.0
+        },
+        "0.1": {
+          "presence_cut": 0.4827586206896552,
+          "n_bins_flagged": 9,
+          "test_missed_salt": 0.06967213114754098,
+          "test_missed_salt_ci95": [
+            0.040983606557377046,
+            0.10245901639344263
+          ],
+          "test_share_salt_tiles_above_alpha": 0.06967213114754098,
+          "salt_precision": 0.2632361805371645,
+          "predicted_area_over_gt_area": 2.334972783947866,
+          "false_salt_pixels_per_tile": 10682.9575,
+          "salt_free_tiles_with_predicted_salt": 0.8141025641025641,
+          "kaggle_map": 0.193,
+          "tiles_to_review_per_1000": 885.0,
+          "false_salt_pixels_per_1000_tiles": 10682957.5
+        },
+        "0.15": {
+          "presence_cut": 0.5483870967741935,
+          "n_bins_flagged": 8,
+          "test_missed_salt": 0.1557377049180328,
+          "test_missed_salt_ci95": [
+            0.11475409836065574,
+            0.20081967213114754
+          ],
+          "test_share_salt_tiles_above_alpha": 0.1557377049180328,
+          "salt_precision": 0.26410800237035603,
+          "predicted_area_over_gt_area": 2.1189620858733935,
+          "false_salt_pixels_per_tile": 9735.91,
+          "salt_free_tiles_with_predicted_salt": 0.75,
+          "kaggle_map": 0.2115,
+          "tiles_to_review_per_1000": 807.5,
+          "false_salt_pixels_per_1000_tiles": 9735910.0
+        },
+        "0.2": {
+          "presence_cut": 0.5483870967741935,
+          "n_bins_flagged": 8,
+          "test_missed_salt": 0.1557377049180328,
+          "test_missed_salt_ci95": [
+            0.11065573770491803,
+            0.20081967213114754
+          ],
+          "test_share_salt_tiles_above_alpha": 0.1557377049180328,
+          "salt_precision": 0.26410800237035603,
+          "predicted_area_over_gt_area": 2.1189620858733935,
+          "false_salt_pixels_per_tile": 9735.91,
+          "salt_free_tiles_with_predicted_salt": 0.75,
+          "kaggle_map": 0.2115,
+          "tiles_to_review_per_1000": 807.5,
+          "false_salt_pixels_per_1000_tiles": 9735910.0
+        }
+      },
+      "soft_rcps": {
+        "0.02": {
+          "probability_threshold": 0.04899999999999993,
+          "test_missed_salt": 0.0,
+          "test_missed_salt_ci95": [
+            0.0,
+            0.0
+          ],
+          "test_share_salt_tiles_above_alpha": 0.0,
+          "salt_precision": 0.24304351806640626,
+          "predicted_area_over_gt_area": 2.50983858715101,
+          "false_salt_pixels_per_tile": 12401.975,
+          "salt_free_tiles_with_predicted_salt": 1.0,
+          "kaggle_map": 0.1235,
+          "tiles_to_review_per_1000": 1000.0,
+          "false_salt_pixels_per_1000_tiles": 12401975.0
+        },
+        "0.05": {
+          "probability_threshold": 0.05499999999999994,
+          "test_missed_salt": 0.016699585099849118,
+          "test_missed_salt_ci95": [
+            0.008257499617694902,
+            0.027193523138118483
+          ],
+          "test_share_salt_tiles_above_alpha": 0.05737704918032787,
+          "salt_precision": 0.2447459118000601,
+          "predicted_area_over_gt_area": 2.4432995774762842,
+          "false_salt_pixels_per_tile": 12063.5225,
+          "salt_free_tiles_with_predicted_salt": 1.0,
+          "kaggle_map": 0.121,
+          "tiles_to_review_per_1000": 1000.0,
+          "false_salt_pixels_per_1000_tiles": 12063522.5
+        },
+        "0.1": {
+          "probability_threshold": 0.10399999999999998,
+          "test_missed_salt": 0.0571729604680922,
+          "test_missed_salt_ci95": [
+            0.03847933192382919,
+            0.07694016787378417
+          ],
+          "test_share_salt_tiles_above_alpha": 0.13934426229508196,
+          "salt_precision": 0.254333055923625,
+          "predicted_area_over_gt_area": 2.2648175237473396,
+          "false_salt_pixels_per_tile": 10984.8075,
+          "salt_free_tiles_with_predicted_salt": 1.0,
+          "kaggle_map": 0.12200000000000001,
+          "tiles_to_review_per_1000": 1000.0,
+          "false_salt_pixels_per_1000_tiles": 10984807.5
+        },
+        "0.15": {
+          "probability_threshold": 0.14,
+          "test_missed_salt": 0.1023381797454689,
+          "test_missed_salt_ci95": [
+            0.07678641274270151,
+            0.13040359887926112
+          ],
+          "test_share_salt_tiles_above_alpha": 0.20491803278688525,
+          "salt_precision": 0.26180005722848915,
+          "predicted_area_over_gt_area": 2.0827192194925948,
+          "false_salt_pixels_per_tile": 10009.755,
+          "salt_free_tiles_with_predicted_salt": 1.0,
+          "kaggle_map": 0.11475000000000002,
+          "tiles_to_review_per_1000": 1000.0,
+          "false_salt_pixels_per_1000_tiles": 10009755.0
+        },
+        "0.2": {
+          "probability_threshold": 0.15300000000000002,
+          "test_missed_salt": 0.15700667132507864,
+          "test_missed_salt_ci95": [
+            0.12578539765255659,
+            0.190569077848024
+          ],
+          "test_share_salt_tiles_above_alpha": 0.29508196721311475,
+          "salt_precision": 0.26356040015039894,
+          "predicted_area_over_gt_area": 1.9117911113064332,
+          "false_salt_pixels_per_tile": 9244.7325,
+          "salt_free_tiles_with_predicted_salt": 1.0,
+          "kaggle_map": 0.10400000000000001,
+          "tiles_to_review_per_1000": 1000.0,
+          "false_salt_pixels_per_1000_tiles": 9244732.5
+        }
+      }
+    }
+  },
+  "split_replay_check": {
+    "val": {
+      "n": 300,
+      "masks_identical": true,
+      "n_tiles_mismatch": 0
+    },
+    "test": {
+      "n": 400,
+      "masks_identical": true,
+      "n_tiles_mismatch": 0
+    }
+  },
+  "definitions": "Cost of the missed-salt certificate against simple alternatives. CPU only, from the cache.\n\nAll rules are fitted on the 360 validation images and evaluated on the 400 test images\n(128 x 128, ensemble probability = mean of the member sigmoids):\n  rcps / crc        conformal thresholds of e14 (delta 0.1), threshold = 1 - lam_hat\n  fixed_val         validation-tuned threshold: the largest probability threshold on the same\n                    1001-point grid whose validation mean missed-salt fraction is <= alpha\n                    (plug-in, no finite-sample correction, no guarantee)\n  dilation_r        the default 0.5 mask dilated by a disk of radius r px; per alpha the\n                    smallest r whose validation missed fraction is <= alpha is the fitted rule,\n                    and the smallest r reaching alpha on test is reported for reference\n  depth_hard        model-free: depth bins = validation deciles of the TGS per-image depth;\n                    predict salt on the whole tile when the validation salt-presence rate of\n                    its bin is >= cut; cut = largest value whose validation missed <= alpha\n  depth_soft_rcps   model-free: per-pixel probability = validation salt frequency of the\n                    tile's depth bin at that row (column-averaged), thresholded by RCPS\nMetrics on test, for every rule: missed salt (mean over salt tiles, 95% image-bootstrap CI),\nshare of salt tiles whose own missed fraction exceeds alpha, salt precision, predicted/true\nsalt area on salt tiles, false-salt pixels per tile, share of salt-free tiles with predicted\nsalt, Kaggle mAP (src/utils/metric.indiv_scores), and interpreter workload: tiles to review\nper 1000 tiles if every tile with predicted salt is checked, false-salt pixels per 1000 tiles.\nThe depth of each tile is not in the cache; the split of SaltDataModule (train_test_split,\nrandom_state 42, no stratification, splits .8/.1/.1) is replayed on the image ids and checked\nagainst the cached masks.\nClean protocol (--fit-split calibration): every rule is fitted on the 300 calibration images and\nevaluated on the 400 clean test images; the clean split is replayed with e55.splits() and checked\nagainst the cached masks in the same way.\n",
+  "provenance": {
+    "script": "eval\\e40_cost_baselines.py",
+    "timestamp_utc": "2026-12-03T04:50:33+00:00",
+    "git": {
+      "commit": "c7711bdce13d159f8e72005848c917af22593f28",
+      "dirty": true
+    },
+    "seed": 0,
+    "python": "3.13.0",
+    "torch": "2.6.0+cu124",
+    "cuda": "12.4",
+    "gpu": "NVIDIA GeForce RTX 4050 Laptop GPU",
+    "n_boot": 1000,
+    "grid": 1001
+  }
+}

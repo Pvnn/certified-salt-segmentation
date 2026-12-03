@@ -1,0 +1,77 @@
+{
+  "set": "v2_mtl_cnaug_long_clean",
+  "members": [
+    "mtl_cnaug_long_clean_seed0",
+    "mtl_cnaug_long_clean_seed1",
+    "mtl_cnaug_long_clean_seed2"
+  ],
+  "primary": "mtl_cnaug_long_clean_seed0",
+  "splits": {
+    "calibration": {
+      "sdm_det": [
+        300,
+        128,
+        128
+      ],
+      "sdm_mc_mean": [
+        300,
+        128,
+        128
+      ],
+      "z_mc": [
+        300,
+        30,
+        128,
+        128
+      ]
+    },
+    "test": {
+      "sdm_det": [
+        400,
+        128,
+        128
+      ],
+      "sdm_mc_mean": [
+        400,
+        128,
+        128
+      ],
+      "z_mc": [
+        400,
+        30,
+        128,
+        128
+      ]
+    }
+  },
+  "provenance": {
+    "script": "eval\\e01_cache_predictions.py",
+    "timestamp_utc": "2026-12-03T05:04:12+00:00",
+    "git": {
+      "commit": "c7711bdce13d159f8e72005848c917af22593f28",
+      "dirty": true
+    },
+    "seed": 0,
+    "python": "3.13.0",
+    "torch": "2.6.0+cu124",
+    "cuda": "12.4",
+    "gpu": "NVIDIA GeForce RTX 4050 Laptop GPU",
+    "mc_passes": 30,
+    "checkpoints": {
+      "mtl_cnaug_long_clean_seed0": {
+        "path": "mtl_cnaug_long_clean_seed0-epoch=71-val_mAP=0.8027.ckpt",
+        "sha256": "5e1f32653d60c7c5f39c138109bb0904805af33f7dbf65a5c7395265befb47fb"
+      },
+      "mtl_cnaug_long_clean_seed1": {
+        "path": "mtl_cnaug_long_clean_seed1-epoch=56-val_mAP=0.8123.ckpt",
+        "sha256": "f6f6c023a437e5897ce65e2750eca7d96acd10cbdad4647b8016390f51a82f30"
+      },
+      "mtl_cnaug_long_clean_seed2": {
+        "path": "mtl_cnaug_long_clean_seed2-epoch=39-val_mAP=0.7860.ckpt",
+        "sha256": "05ef296b9fccf70bb7da26cf7e1bf28d0999e6ec1c4891b0dfffe8ff533d59fd"
+      }
+    }
+  },
+  "splits_requested": "calibration,test",
+  "keys": "z_mc,sdm_det,sdm_mc_mean"
+}
