@@ -1,0 +1,108 @@
+{
+  "set": "v2_mtl_cnaug_long_clean",
+  "alpha": 0.1,
+  "K": 100,
+  "draws": [
+    {
+      "draw": 0,
+      "threshold": 0.06999999999999995,
+      "n_sections": 13,
+      "sections_opened": 13,
+      "tiles_per_section_mean": 4.230769230769231,
+      "flagged_share": 0.9636363636363636,
+      "false_salt_px_per_tile": 2147.418181818182,
+      "salt_tile_share": 0.6181818181818182
+    },
+    {
+      "draw": 1,
+      "threshold": 0.09599999999999997,
+      "n_sections": 19,
+      "sections_opened": 18,
+      "tiles_per_section_mean": 2.6842105263157894,
+      "flagged_share": 0.803921568627451,
+      "false_salt_px_per_tile": 1269.1176470588234,
+      "salt_tile_share": 0.7058823529411765
+    },
+    {
+      "draw": 2,
+      "threshold": 0.05799999999999994,
+      "n_sections": 17,
+      "sections_opened": 17,
+      "tiles_per_section_mean": 2.9411764705882355,
+      "flagged_share": 1.0,
+      "false_salt_px_per_tile": 2694.5,
+      "salt_tile_share": 0.7
+    },
+    {
+      "draw": 3,
+      "threshold": 0.015000000000000013,
+      "n_sections": 18,
+      "sections_opened": 18,
+      "tiles_per_section_mean": 3.0555555555555554,
+      "flagged_share": 1.0,
+      "false_salt_px_per_tile": 2965.5272727272727,
+      "salt_tile_share": 0.6909090909090909
+    },
+    {
+      "draw": 4,
+      "threshold": 0.02400000000000002,
+      "n_sections": 20,
+      "sections_opened": 20,
+      "tiles_per_section_mean": 2.7,
+      "flagged_share": 1.0,
+      "false_salt_px_per_tile": 3736.574074074074,
+      "salt_tile_share": 0.7962962962962963
+    },
+    {
+      "draw": 5,
+      "threshold": 0.04499999999999993,
+      "n_sections": 22,
+      "sections_opened": 22,
+      "tiles_per_section_mean": 2.5,
+      "flagged_share": 1.0,
+      "false_salt_px_per_tile": 2671.327272727273,
+      "salt_tile_share": 0.7272727272727273
+    },
+    {
+      "draw": 6,
+      "threshold": 0.031000000000000028,
+      "n_sections": 13,
+      "sections_opened": 13,
+      "tiles_per_section_mean": 3.769230769230769,
+      "flagged_share": 1.0,
+      "false_salt_px_per_tile": 3321.3673469387754,
+      "salt_tile_share": 0.7346938775510204
+    },
+    {
+      "draw": 7,
+      "threshold": 0.15600000000000003,
+      "n_sections": 20,
+      "sections_opened": 18,
+      "tiles_per_section_mean": 2.7,
+      "flagged_share": 0.8333333333333334,
+      "false_salt_px_per_tile": 2046.5185185185185,
+      "salt_tile_share": 0.7592592592592593
+    },
+    {
+      "draw": 8,
+      "threshold": 0.052999999999999936,
+      "n_sections": 19,
+      "sections_opened": 19,
+      "tiles_per_section_mean": 2.736842105263158,
+      "flagged_share": 1.0,
+      "false_salt_px_per_tile": 2194.2115384615386,
+      "salt_tile_share": 0.7692307692307693
+    },
+    {
+      "draw": 9,
+      "threshold": 0.07699999999999996,
+      "n_sections": 20,
+      "sections_opened": 19,
+      "tiles_per_section_mean": 2.7,
+      "flagged_share": 0.8703703703703703,
+      "false_salt_px_per_tile": 1672.6296296296296,
+      "salt_tile_share": 0.6851851851851852
+    }
+  ],
+  "definitions": "F3 interpreter workload after adaptation on the clean ten-draw run. CPU only; reads cached outputs.\n\nFor each draw of protocol P at K = 100 (results/cache/v2_mtl_cnaug_long_clean/f3_blocked_tiles_10,\nwritten by e34), the RCPS threshold for alpha = 0.10 is fitted on the calibration salt tiles,\nas in e51 part workload, and the held-out tiles are scored per inline section:\n  sections_opened  held-out sections with at least one tile that has predicted salt\n  flagged_share    share of held-out tiles with predicted salt\n  false_salt_px_per_tile  mean false-salt pixels per held-out tile (128 x 128 grid)\n\nWrites results/f3_workload_v2_mtl_cnaug_long_clean.json. Used for the F3 rows of the\ninterpreter-workload table in the Supplementary Material and Section 6.3.\n"
+}
