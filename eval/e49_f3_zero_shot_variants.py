@@ -117,7 +117,8 @@ def main():
     print('baseline vs e20 images, max abs grey difference:', base_diff, flush=True)
 
     conf = json.load(open(os.path.join(RESULTS_DIR, result_file('conformal', args.set))))['regimes']['ensemble']
-    thr = 1 - conf['rcps']['0.1']['lambda_hat']
+    r = conf['rcps']['0.1']
+    thr = 1 - r['lambda_hat'] if 'lambda_hat' in r else r['probability_threshold']  # clean file stores the threshold
     members = cached_members(args.set)
     runner = Runner(members)
     out = {'set': args.set, 'members': members, 'tgs_threshold_rcps_0.1': thr, 'n_tiles': len(meta),

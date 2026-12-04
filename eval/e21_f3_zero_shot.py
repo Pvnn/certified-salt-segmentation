@@ -91,6 +91,8 @@ def main():
     else:   # no post-hoc calibrator fitted for this set (clean protocol): the *_ts entries equal the raw ones
         temps = {'deterministic': 1.0, 'ensemble': 1.0}
     conf = json.load(open(os.path.join(RESULTS_DIR, result_file('conformal', args.set))))['regimes']['ensemble']
+    # clean-protocol file stores the probability threshold (1 - lambda) instead of lambda_hat
+    lam_of = lambda r: r['lambda_hat'] if 'lambda_hat' in r else 1 - r['probability_threshold']
 
     dm = data_module(batch_size=16)
     train_ds = SaltDataset(dm.datasets[0], dm.orig_img_size, dm.orig_img_size, dm.valid_transform)
@@ -141,7 +143,7 @@ def main():
         key = str(a)
         row = {}
         for method in ('crc', 'rcps'):
-            lam_tgs = conf[method][key]['lambda_hat'] if key in conf[method] else None
+            lam_tgs = lam_of(conf[method][key]) if key in conf[method] else None
             if lam_tgs is not None:
                 row[method] = {'threshold': 1 - lam_tgs, 'missed_salt_f3_all': float(L[:, idx(lam_tgs)].mean()),
                                'missed_salt_f3_eval_volumes': float(L[eval_vol, idx(lam_tgs)].mean())}
