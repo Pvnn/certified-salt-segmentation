@@ -1,0 +1,120 @@
+{
+  "set": "v2_mtl_cnaug_long_clean",
+  "reference": "clean calibration part (e48 cache)",
+  "reference_check_vs_e48": {
+    "maha": 0.0,
+    "gda": 0.0,
+    "knn": 0.0,
+    "amplitude": 0.0,
+    "ens_mi": 0.0,
+    "ens_entropy": 0.0,
+    "pred_share": 0.0
+  },
+  "n": 50,
+  "level": 0.01,
+  "permutations": 200,
+  "f3": {
+    "random_all_588": {
+      "n_batches": 500,
+      "alarm_rate": 1.0
+    },
+    "test1_inline": {
+      "n_tiles": 101,
+      "n_sections": 20,
+      "contiguous": {
+        "n_windows": 52,
+        "alarm_rate": 1.0,
+        "alarms": 52,
+        "sections_per_window_mean": 10.615384615384615
+      },
+      "random": {
+        "n_batches": 500,
+        "alarm_rate": 1.0
+      }
+    },
+    "test1_crossline": {
+      "n_tiles": 50,
+      "n_sections": 27,
+      "contiguous": {
+        "n_windows": 1,
+        "alarm_rate": 1.0,
+        "alarms": 1,
+        "sections_per_window_mean": 27.0
+      },
+      "random": {
+        "n_batches": 500,
+        "alarm_rate": 1.0
+      }
+    },
+    "test2_inline": {
+      "n_tiles": 54,
+      "n_sections": 30,
+      "contiguous": {
+        "n_windows": 5,
+        "alarm_rate": 1.0,
+        "alarms": 5,
+        "sections_per_window_mean": 28.8
+      },
+      "random": {
+        "n_batches": 500,
+        "alarm_rate": 1.0
+      }
+    },
+    "test2_crossline": {
+      "n_tiles": 79,
+      "n_sections": 19,
+      "contiguous": {
+        "n_windows": 30,
+        "alarm_rate": 1.0,
+        "alarms": 30,
+        "sections_per_window_mean": 13.333333333333334
+      },
+      "random": {
+        "n_batches": 500,
+        "alarm_rate": 1.0
+      }
+    },
+    "train_inline": {
+      "n_tiles": 164,
+      "n_sections": 35,
+      "contiguous": {
+        "n_windows": 115,
+        "alarm_rate": 1.0,
+        "alarms": 115,
+        "sections_per_window_mean": 10.71304347826087
+      },
+      "random": {
+        "n_batches": 500,
+        "alarm_rate": 1.0
+      }
+    },
+    "train_crossline": {
+      "n_tiles": 140,
+      "n_sections": 48,
+      "contiguous": {
+        "n_windows": 91,
+        "alarm_rate": 1.0,
+        "alarms": 91,
+        "sections_per_window_mean": 13.846153846153847
+      },
+      "random": {
+        "n_batches": 500,
+        "alarm_rate": 1.0
+      }
+    }
+  },
+  "definitions": "MMD survey monitor of the clean protocol on the F3 tiles, zero-shot (GPU feature pass, then CPU).\n\nSame monitor as e48 (seven per-tile statistics; encoder densities fitted on the clean train part;\nreference = the 300 clean calibration tiles; Gaussian-kernel MMD, 200 permutations, alarm at\np < 0.01, batches of 50), applied to all 588 F3 tiles of e20 through the zero-shot clean ensemble\n(set v2_mtl_cnaug_long_clean). Batches as e42.f3_batches: 500 random batches of all tiles, and per\nvolume and orientation every window of 50 consecutive tiles in survey order (section, lateral,\ndepth) plus 500 random batches of that pool. The reference statistics are recomputed here and\ncompared with e48's cache (they must agree up to GPU nondeterminism).\nOutput: results/clean_f3_monitor_<set>.json; statistics in <cache>/clean_f3_monitor_stats.npz.\nRun with SALT_SPLIT=clean.\n",
+  "provenance": {
+    "script": "eval\\e58_clean_f3_monitor.py",
+    "timestamp_utc": "2026-12-03T19:00:23+00:00",
+    "git": {
+      "commit": "d44767cdd3190a7dda981e25b0fc72011d0a6c27",
+      "dirty": true
+    },
+    "seed": 58,
+    "python": "3.13.0",
+    "torch": "2.6.0+cu124",
+    "cuda": "12.4",
+    "gpu": "NVIDIA GeForce RTX 4050 Laptop GPU"
+  }
+}
