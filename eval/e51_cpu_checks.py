@@ -42,8 +42,10 @@ import numpy as np
 
 from common import RESULTS_DIR, ROOT, cache_dir, cached_members, sigmoid, write_json
 
-TILE_DIR = os.path.join(cache_dir('v2_mtl_cnaug_long'), 'f3_blocked_tiles')
-DRAWS = [(K, r) for K in (80, 100) for r in (0, 1, 2)]
+TILE_DIR = os.environ.get('F3_TILE_DIR', os.path.join(cache_dir('v2_mtl_cnaug_long'), 'f3_blocked_tiles'))
+# F3_TILE_DIR / F3_N_DRAWS / F3_OUT_SUFFIX: run the F3 part on another e34 tile folder (e.g. the clean 10-draw run)
+N_DRAWS = int(os.environ.get('F3_N_DRAWS', 3))
+DRAWS = [(K, r) for K in (80, 100) for r in range(N_DRAWS)]
 DELTAS = (0.05, 0.10, 0.20)
 ALPHA = 0.10
 
@@ -413,4 +415,4 @@ if __name__ == '__main__':
     res = {'f3': part_f3, 'tgsdelta': part_tgsdelta, 'resplits': part_resplits, 'workload': part_workload,
            'tgscontig': part_tgscontig, 'f3counts': part_f3counts}[part]()
     res['definitions'] = __doc__
-    write_json(res, f'cpu_checks_{part}.json')
+    write_json(res, f'cpu_checks_{part}' + os.environ.get('F3_OUT_SUFFIX', '') + '.json')

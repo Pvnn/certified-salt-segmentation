@@ -1,0 +1,818 @@
+{
+  "distance_unit": "inlines",
+  "bins": [
+    "10",
+    "20",
+    "30-40",
+    "50-80",
+    ">=90"
+  ],
+  "draws": {
+    "K80_draw0": {
+      "threshold": 0.05899999999999994,
+      "heldout_salt_tiles": 53,
+      "by_distance": {
+        "10": {
+          "salt_tiles": 44,
+          "sections": 13,
+          "missed_salt": 0.01539825174599595
+        },
+        "20": {
+          "salt_tiles": 4,
+          "sections": 2,
+          "missed_salt": 0.0
+        },
+        "30-40": {
+          "salt_tiles": 0,
+          "sections": 0,
+          "missed_salt": null
+        },
+        "50-80": {
+          "salt_tiles": 2,
+          "sections": 2,
+          "missed_salt": 0.006502890173410405
+        },
+        ">=90": {
+          "salt_tiles": 3,
+          "sections": 2,
+          "missed_salt": 0.1924398625429553
+        }
+      },
+      "distance_values": [
+        10,
+        20,
+        40,
+        70,
+        80,
+        90,
+        100
+      ]
+    },
+    "K80_draw1": {
+      "threshold": 0.007000000000000006,
+      "heldout_salt_tiles": 56,
+      "by_distance": {
+        "10": {
+          "salt_tiles": 42,
+          "sections": 15,
+          "missed_salt": 0.0003666697202983917
+        },
+        "20": {
+          "salt_tiles": 14,
+          "sections": 4,
+          "missed_salt": 0.0005449849536762789
+        },
+        "30-40": {
+          "salt_tiles": 0,
+          "sections": 0,
+          "missed_salt": null
+        },
+        "50-80": {
+          "salt_tiles": 0,
+          "sections": 0,
+          "missed_salt": null
+        },
+        ">=90": {
+          "salt_tiles": 0,
+          "sections": 0,
+          "missed_salt": null
+        }
+      },
+      "distance_values": [
+        10,
+        20,
+        40,
+        70
+      ]
+    },
+    "K80_draw2": {
+      "threshold": 0.04399999999999993,
+      "heldout_salt_tiles": 49,
+      "by_distance": {
+        "10": {
+          "salt_tiles": 38,
+          "sections": 13,
+          "missed_salt": 0.013983456840306677
+        },
+        "20": {
+          "salt_tiles": 6,
+          "sections": 1,
+          "missed_salt": 0.01985369499236662
+        },
+        "30-40": {
+          "salt_tiles": 5,
+          "sections": 1,
+          "missed_salt": 0.04065632759598612
+        },
+        "50-80": {
+          "salt_tiles": 0,
+          "sections": 0,
+          "missed_salt": null
+        },
+        ">=90": {
+          "salt_tiles": 0,
+          "sections": 0,
+          "missed_salt": null
+        }
+      },
+      "distance_values": [
+        10,
+        20,
+        30,
+        40,
+        50
+      ]
+    },
+    "K80_draw3": {
+      "threshold": 0.050999999999999934,
+      "heldout_salt_tiles": 48,
+      "by_distance": {
+        "10": {
+          "salt_tiles": 40,
+          "sections": 13,
+          "missed_salt": 0.01268117814718596
+        },
+        "20": {
+          "salt_tiles": 8,
+          "sections": 3,
+          "missed_salt": 0.0016252229113113475
+        },
+        "30-40": {
+          "salt_tiles": 0,
+          "sections": 0,
+          "missed_salt": null
+        },
+        "50-80": {
+          "salt_tiles": 0,
+          "sections": 0,
+          "missed_salt": null
+        },
+        ">=90": {
+          "salt_tiles": 0,
+          "sections": 0,
+          "missed_salt": null
+        }
+      },
+      "distance_values": [
+        10,
+        20,
+        30,
+        50
+      ]
+    },
+    "K80_draw4": {
+      "threshold": 0.014000000000000012,
+      "heldout_salt_tiles": 51,
+      "by_distance": {
+        "10": {
+          "salt_tiles": 33,
+          "sections": 12,
+          "missed_salt": 0.0017286211952402613
+        },
+        "20": {
+          "salt_tiles": 8,
+          "sections": 4,
+          "missed_salt": 0.004940538649877579
+        },
+        "30-40": {
+          "salt_tiles": 4,
+          "sections": 2,
+          "missed_salt": 0.0
+        },
+        "50-80": {
+          "salt_tiles": 6,
+          "sections": 3,
+          "missed_salt": 0.0004314063848144952
+        },
+        ">=90": {
+          "salt_tiles": 0,
+          "sections": 0,
+          "missed_salt": null
+        }
+      },
+      "distance_values": [
+        10,
+        20,
+        30,
+        40,
+        50,
+        60,
+        70
+      ]
+    },
+    "K80_draw5": {
+      "threshold": 0.09799999999999998,
+      "heldout_salt_tiles": 51,
+      "by_distance": {
+        "10": {
+          "salt_tiles": 27,
+          "sections": 7,
+          "missed_salt": 0.018692538786895918
+        },
+        "20": {
+          "salt_tiles": 5,
+          "sections": 3,
+          "missed_salt": 0.04182107559588932
+        },
+        "30-40": {
+          "salt_tiles": 11,
+          "sections": 6,
+          "missed_salt": 0.0390655762877618
+        },
+        "50-80": {
+          "salt_tiles": 8,
+          "sections": 4,
+          "missed_salt": 0.18468481085552577
+        },
+        ">=90": {
+          "salt_tiles": 0,
+          "sections": 0,
+          "missed_salt": null
+        }
+      },
+      "distance_values": [
+        10,
+        20,
+        30,
+        40,
+        50,
+        60,
+        70,
+        80
+      ]
+    },
+    "K80_draw6": {
+      "threshold": 0.02300000000000002,
+      "heldout_salt_tiles": 51,
+      "by_distance": {
+        "10": {
+          "salt_tiles": 45,
+          "sections": 14,
+          "missed_salt": 0.0007023237971921334
+        },
+        "20": {
+          "salt_tiles": 6,
+          "sections": 3,
+          "missed_salt": 3.0424729219909943e-05
+        },
+        "30-40": {
+          "salt_tiles": 0,
+          "sections": 0,
+          "missed_salt": null
+        },
+        "50-80": {
+          "salt_tiles": 0,
+          "sections": 0,
+          "missed_salt": null
+        },
+        ">=90": {
+          "salt_tiles": 0,
+          "sections": 0,
+          "missed_salt": null
+        }
+      },
+      "distance_values": [
+        10,
+        20,
+        50,
+        80
+      ]
+    },
+    "K80_draw7": {
+      "threshold": 0.01200000000000001,
+      "heldout_salt_tiles": 53,
+      "by_distance": {
+        "10": {
+          "salt_tiles": 45,
+          "sections": 13,
+          "missed_salt": 0.0024786405063341333
+        },
+        "20": {
+          "salt_tiles": 8,
+          "sections": 3,
+          "missed_salt": 0.0004846594740391099
+        },
+        "30-40": {
+          "salt_tiles": 0,
+          "sections": 0,
+          "missed_salt": null
+        },
+        "50-80": {
+          "salt_tiles": 0,
+          "sections": 0,
+          "missed_salt": null
+        },
+        ">=90": {
+          "salt_tiles": 0,
+          "sections": 0,
+          "missed_salt": null
+        }
+      },
+      "distance_values": [
+        10,
+        20,
+        70
+      ]
+    },
+    "K80_draw8": {
+      "threshold": 0.050999999999999934,
+      "heldout_salt_tiles": 53,
+      "by_distance": {
+        "10": {
+          "salt_tiles": 45,
+          "sections": 15,
+          "missed_salt": 0.011411075765388495
+        },
+        "20": {
+          "salt_tiles": 7,
+          "sections": 3,
+          "missed_salt": 0.0
+        },
+        "30-40": {
+          "salt_tiles": 1,
+          "sections": 1,
+          "missed_salt": 0.0
+        },
+        "50-80": {
+          "salt_tiles": 0,
+          "sections": 0,
+          "missed_salt": null
+        },
+        ">=90": {
+          "salt_tiles": 0,
+          "sections": 0,
+          "missed_salt": null
+        }
+      },
+      "distance_values": [
+        10,
+        20,
+        30
+      ]
+    },
+    "K80_draw9": {
+      "threshold": 0.014000000000000012,
+      "heldout_salt_tiles": 54,
+      "by_distance": {
+        "10": {
+          "salt_tiles": 34,
+          "sections": 9,
+          "missed_salt": 0.007814173055592186
+        },
+        "20": {
+          "salt_tiles": 11,
+          "sections": 3,
+          "missed_salt": 0.018345162862278018
+        },
+        "30-40": {
+          "salt_tiles": 9,
+          "sections": 3,
+          "missed_salt": 0.00605009047195269
+        },
+        "50-80": {
+          "salt_tiles": 0,
+          "sections": 0,
+          "missed_salt": null
+        },
+        ">=90": {
+          "salt_tiles": 0,
+          "sections": 0,
+          "missed_salt": null
+        }
+      },
+      "distance_values": [
+        10,
+        20,
+        30,
+        40
+      ]
+    },
+    "K100_draw0": {
+      "threshold": 0.06999999999999995,
+      "heldout_salt_tiles": 34,
+      "by_distance": {
+        "10": {
+          "salt_tiles": 32,
+          "sections": 11,
+          "missed_salt": 0.009422081249557186
+        },
+        "20": {
+          "salt_tiles": 2,
+          "sections": 1,
+          "missed_salt": 0.0
+        },
+        "30-40": {
+          "salt_tiles": 0,
+          "sections": 0,
+          "missed_salt": null
+        },
+        "50-80": {
+          "salt_tiles": 0,
+          "sections": 0,
+          "missed_salt": null
+        },
+        ">=90": {
+          "salt_tiles": 0,
+          "sections": 0,
+          "missed_salt": null
+        }
+      },
+      "distance_values": [
+        10,
+        20
+      ]
+    },
+    "K100_draw1": {
+      "threshold": 0.09599999999999997,
+      "heldout_salt_tiles": 36,
+      "by_distance": {
+        "10": {
+          "salt_tiles": 33,
+          "sections": 12,
+          "missed_salt": 0.033135932888268056
+        },
+        "20": {
+          "salt_tiles": 3,
+          "sections": 2,
+          "missed_salt": 0.0
+        },
+        "30-40": {
+          "salt_tiles": 0,
+          "sections": 0,
+          "missed_salt": null
+        },
+        "50-80": {
+          "salt_tiles": 0,
+          "sections": 0,
+          "missed_salt": null
+        },
+        ">=90": {
+          "salt_tiles": 0,
+          "sections": 0,
+          "missed_salt": null
+        }
+      },
+      "distance_values": [
+        10,
+        20,
+        40
+      ]
+    },
+    "K100_draw2": {
+      "threshold": 0.05799999999999994,
+      "heldout_salt_tiles": 35,
+      "by_distance": {
+        "10": {
+          "salt_tiles": 35,
+          "sections": 11,
+          "missed_salt": 0.00162759760173194
+        },
+        "20": {
+          "salt_tiles": 0,
+          "sections": 0,
+          "missed_salt": null
+        },
+        "30-40": {
+          "salt_tiles": 0,
+          "sections": 0,
+          "missed_salt": null
+        },
+        "50-80": {
+          "salt_tiles": 0,
+          "sections": 0,
+          "missed_salt": null
+        },
+        ">=90": {
+          "salt_tiles": 0,
+          "sections": 0,
+          "missed_salt": null
+        }
+      },
+      "distance_values": [
+        10,
+        20,
+        70
+      ]
+    },
+    "K100_draw3": {
+      "threshold": 0.015000000000000013,
+      "heldout_salt_tiles": 38,
+      "by_distance": {
+        "10": {
+          "salt_tiles": 37,
+          "sections": 11,
+          "missed_salt": 0.000974735304891507
+        },
+        "20": {
+          "salt_tiles": 1,
+          "sections": 1,
+          "missed_salt": 0.0
+        },
+        "30-40": {
+          "salt_tiles": 0,
+          "sections": 0,
+          "missed_salt": null
+        },
+        "50-80": {
+          "salt_tiles": 0,
+          "sections": 0,
+          "missed_salt": null
+        },
+        ">=90": {
+          "salt_tiles": 0,
+          "sections": 0,
+          "missed_salt": null
+        }
+      },
+      "distance_values": [
+        10,
+        20,
+        30
+      ]
+    },
+    "K100_draw4": {
+      "threshold": 0.02400000000000002,
+      "heldout_salt_tiles": 43,
+      "by_distance": {
+        "10": {
+          "salt_tiles": 34,
+          "sections": 10,
+          "missed_salt": 0.005353509651362561
+        },
+        "20": {
+          "salt_tiles": 4,
+          "sections": 2,
+          "missed_salt": 0.00920666362006639
+        },
+        "30-40": {
+          "salt_tiles": 0,
+          "sections": 0,
+          "missed_salt": null
+        },
+        "50-80": {
+          "salt_tiles": 2,
+          "sections": 2,
+          "missed_salt": 0.0
+        },
+        ">=90": {
+          "salt_tiles": 3,
+          "sections": 2,
+          "missed_salt": 0.0
+        }
+      },
+      "distance_values": [
+        10,
+        20,
+        70,
+        80,
+        90,
+        100
+      ]
+    },
+    "K100_draw5": {
+      "threshold": 0.04499999999999993,
+      "heldout_salt_tiles": 40,
+      "by_distance": {
+        "10": {
+          "salt_tiles": 32,
+          "sections": 11,
+          "missed_salt": 0.0010971689183935293
+        },
+        "20": {
+          "salt_tiles": 5,
+          "sections": 3,
+          "missed_salt": 0.003689006637941074
+        },
+        "30-40": {
+          "salt_tiles": 3,
+          "sections": 2,
+          "missed_salt": 0.0
+        },
+        "50-80": {
+          "salt_tiles": 0,
+          "sections": 0,
+          "missed_salt": null
+        },
+        ">=90": {
+          "salt_tiles": 0,
+          "sections": 0,
+          "missed_salt": null
+        }
+      },
+      "distance_values": [
+        10,
+        20,
+        30,
+        50,
+        70
+      ]
+    },
+    "K100_draw6": {
+      "threshold": 0.031000000000000028,
+      "heldout_salt_tiles": 36,
+      "by_distance": {
+        "10": {
+          "salt_tiles": 31,
+          "sections": 9,
+          "missed_salt": 0.00032353234124589023
+        },
+        "20": {
+          "salt_tiles": 5,
+          "sections": 1,
+          "missed_salt": 0.0
+        },
+        "30-40": {
+          "salt_tiles": 0,
+          "sections": 0,
+          "missed_salt": null
+        },
+        "50-80": {
+          "salt_tiles": 0,
+          "sections": 0,
+          "missed_salt": null
+        },
+        ">=90": {
+          "salt_tiles": 0,
+          "sections": 0,
+          "missed_salt": null
+        }
+      },
+      "distance_values": [
+        10,
+        20
+      ]
+    },
+    "K100_draw7": {
+      "threshold": 0.15600000000000003,
+      "heldout_salt_tiles": 41,
+      "by_distance": {
+        "10": {
+          "salt_tiles": 37,
+          "sections": 12,
+          "missed_salt": 0.013851058071366176
+        },
+        "20": {
+          "salt_tiles": 2,
+          "sections": 1,
+          "missed_salt": 0.0036574068004736997
+        },
+        "30-40": {
+          "salt_tiles": 2,
+          "sections": 1,
+          "missed_salt": 0.38870151636864914
+        },
+        "50-80": {
+          "salt_tiles": 0,
+          "sections": 0,
+          "missed_salt": null
+        },
+        ">=90": {
+          "salt_tiles": 0,
+          "sections": 0,
+          "missed_salt": null
+        }
+      },
+      "distance_values": [
+        10,
+        20,
+        30,
+        100
+      ]
+    },
+    "K100_draw8": {
+      "threshold": 0.052999999999999936,
+      "heldout_salt_tiles": 40,
+      "by_distance": {
+        "10": {
+          "salt_tiles": 34,
+          "sections": 10,
+          "missed_salt": 0.039461788542171895
+        },
+        "20": {
+          "salt_tiles": 5,
+          "sections": 3,
+          "missed_salt": 0.09978144183019469
+        },
+        "30-40": {
+          "salt_tiles": 1,
+          "sections": 1,
+          "missed_salt": 0.0
+        },
+        "50-80": {
+          "salt_tiles": 0,
+          "sections": 0,
+          "missed_salt": null
+        },
+        ">=90": {
+          "salt_tiles": 0,
+          "sections": 0,
+          "missed_salt": null
+        }
+      },
+      "distance_values": [
+        10,
+        20,
+        30,
+        40
+      ]
+    },
+    "K100_draw9": {
+      "threshold": 0.07699999999999996,
+      "heldout_salt_tiles": 37,
+      "by_distance": {
+        "10": {
+          "salt_tiles": 34,
+          "sections": 11,
+          "missed_salt": 0.021526269434639388
+        },
+        "20": {
+          "salt_tiles": 3,
+          "sections": 2,
+          "missed_salt": 0.006292766373411535
+        },
+        "30-40": {
+          "salt_tiles": 0,
+          "sections": 0,
+          "missed_salt": null
+        },
+        "50-80": {
+          "salt_tiles": 0,
+          "sections": 0,
+          "missed_salt": null
+        },
+        ">=90": {
+          "salt_tiles": 0,
+          "sections": 0,
+          "missed_salt": null
+        }
+      },
+      "distance_values": [
+        10,
+        20,
+        50,
+        80
+      ]
+    }
+  },
+  "pooled_over_draws": {
+    "K80": {
+      "10": {
+        "salt_tiles": 393,
+        "missed_salt": 0.0081822097317452
+      },
+      "20": {
+        "salt_tiles": 77,
+        "missed_salt": 0.007717403187367742
+      },
+      "30-40": {
+        "salt_tiles": 30,
+        "missed_salt": 0.022915126379762816
+      },
+      "50-80": {
+        "salt_tiles": 16,
+        "missed_salt": 0.09331704409374462
+      },
+      ">=90": {
+        "salt_tiles": 3,
+        "missed_salt": 0.1924398625429553
+      }
+    },
+    "K100": {
+      "10": {
+        "salt_tiles": 339,
+        "missed_salt": 0.012688096942790423
+      },
+      "20": {
+        "salt_tiles": 30,
+        "missed_salt": 0.019345733651404216
+      },
+      "30-40": {
+        "salt_tiles": 6,
+        "missed_salt": 0.12956717212288305
+      },
+      "50-80": {
+        "salt_tiles": 2,
+        "missed_salt": 0.0
+      },
+      ">=90": {
+        "salt_tiles": 3,
+        "missed_salt": 0.0
+      }
+    }
+  },
+  "definitions": "Further CPU analyses (test-image overlap, per-image and per-body missed salt, F3 distance, ensemble size, native resolution, trace statistics). Cached outputs only.\n\nParts (python e55_cpu_checks3.py <part>; each writes results/cpu_checks3_<part>.json):\n  overlap  replays the original split (train_test_split on train.csv order, seed 42: test 0.1,\n           then validation 0.1 of the rest) and the clean split (CLEAN_SPLIT seed, coverage-\n           stratified). Counts clean-test images that were in the original test or validation part\n           (both informed design choices). Then, with the clean RCPS threshold refitted on the\n           unchanged calibration part, missed salt, precision and mAP on the clean test part with\n           and without those images, and the fixed MMD monitor's clean false-alarm rate on 1000\n           batches of 50 drawn only from the non-overlapping clean-test tiles.\n  tails    distribution of per-image missed salt over test images with salt, at the original\n           (0.215, original test) and clean (0.107, clean test) RCPS thresholds: mean, median,\n           75/90/95th percentiles, max, share above alpha.\n  bodies   salt bodies = 8-connected components of the true mask (128 x 128 cache). A body is\n           found if at least one of its pixels is predicted at the threshold, and covered if at\n           least half are. Recall overall and by body size (pixels: < 100, 100-999, >= 1000),\n           original (0.215) and clean (0.107) protocols, 95% percentile intervals from 2000\n           resamples of images.\n  f3dist   F3 held-out tiles of the six K = 80 / 100 draws (e34 re-run per-tile outputs).\n           Distance of each held-out tile's inline section to the nearest labelled (fine-tune or\n           calibration) section of the same volume, in inlines. Missed salt of held-out salt tiles\n           at each draw's renewed RCPS threshold (alpha 0.10, delta 0.1), by distance bin.\n           Three draws per K: descriptive only.\n",
+  "runtime_min": 0.05,
+  "provenance": {
+    "script": "eval\\e55_cpu_checks3.py",
+    "timestamp_utc": "2026-12-04T03:24:14+00:00",
+    "git": {
+      "commit": "d44767cdd3190a7dda981e25b0fc72011d0a6c27",
+      "dirty": true
+    },
+    "seed": 55,
+    "python": "3.13.0",
+    "torch": "2.6.0+cu124",
+    "cuda": "12.4",
+    "gpu": null
+  }
+}

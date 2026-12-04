@@ -180,7 +180,7 @@ def part_bodies():
 def part_f3dist():
     from e14_conformal import loss_curves, rcps_lambda, GRID
     from e21_f3_zero_shot import TILES
-    tdir = os.path.join(cache_dir('v2_mtl_cnaug_long'), 'f3_blocked_tiles')
+    tdir = os.environ.get('F3_TILE_DIR', os.path.join(cache_dir('v2_mtl_cnaug_long'), 'f3_blocked_tiles'))
     t = np.load(TILES)
     vol, ori, sec = t['volume'], t['orientation'], t['section']
     z0 = np.load(os.path.join(tdir, 'zero_shot.npz'))
@@ -192,7 +192,7 @@ def part_f3dist():
     out = {'distance_unit': 'inlines', 'bins': labels, 'draws': {}}
     pooled = {k: {lb: [] for lb in labels} for k in (80, 100)}
     for K in (80, 100):
-        for r in range(3):
+        for r in range(int(os.environ.get('F3_N_DRAWS', 3))):
             d = np.load(os.path.join(tdir, f'P_K{K}_draw{r}.npz'))
             p = d['p'].astype(np.float32)
             ft, cal, held = d['ft'], d['cal'], d['held']
@@ -446,7 +446,7 @@ if __name__ == '__main__':
         res['definitions'] = part_spectral.__doc__
         res['runtime_min'] = round((time.time() - t0) / 60, 2)
         res['provenance'] = provenance(__file__, 59)
-        write_json(res, f'cpu_checks3_{part}.json')
+        write_json(res, f'cpu_checks3_{part}' + os.environ.get('F3_OUT_SUFFIX', '') + '.json')
         print(f'done {part} in {res["runtime_min"]} min', flush=True)
         sys.exit(0)
     t0 = time.time()
@@ -455,5 +455,5 @@ if __name__ == '__main__':
     res['definitions'] = __doc__
     res['runtime_min'] = round((time.time() - t0) / 60, 2)
     res['provenance'] = provenance(__file__, 55)
-    write_json(res, f'cpu_checks3_{part}.json')
+    write_json(res, f'cpu_checks3_{part}' + os.environ.get('F3_OUT_SUFFIX', '') + '.json')
     print(f'done {part} in {res["runtime_min"]} min', flush=True)

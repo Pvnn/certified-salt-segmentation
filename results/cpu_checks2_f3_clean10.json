@@ -1,0 +1,553 @@
+{
+  "draw0": {
+    "thresholds": {
+      "model": 0.06999999999999995,
+      "prior": 0.010000000000000009
+    },
+    "precision": {
+      "model": 0.4273690334779763,
+      "prior": 0.17048768014167073,
+      "difference": 0.2568813533363056,
+      "difference_ci95": [
+        0.17951302248899284,
+        0.36957257494545614
+      ]
+    },
+    "area_ratio": {
+      "model": 2.1987300593607815,
+      "prior": 4.8107497792136655,
+      "difference": -2.612019719852884,
+      "difference_ci95": [
+        -3.875466529011472,
+        -1.8484570542299545
+      ]
+    },
+    "sections": {
+      "heldout": 13,
+      "opened_with_model": 13,
+      "with_salt": 12,
+      "opened_without_salt": 1,
+      "salt_sections_not_opened": 0
+    },
+    "monitor": {
+      "calibration_half": {
+        "n_reference": 49,
+        "false_alarm_heldout": {
+          "10": 0.004,
+          "25": 0.004
+        },
+        "alarm_tgs": {
+          "25": 0.358,
+          "50": 0.604
+        }
+      },
+      "all_labelled": {
+        "n_reference": 100,
+        "false_alarm_heldout": {
+          "10": 0.012,
+          "25": 0.002
+        },
+        "alarm_tgs": {
+          "25": 0.572,
+          "50": 0.9
+        }
+      }
+    }
+  },
+  "draw1": {
+    "thresholds": {
+      "model": 0.09599999999999997,
+      "prior": 0.010000000000000009
+    },
+    "precision": {
+      "model": 0.6119813679118034,
+      "prior": 0.18409126068856885,
+      "difference": 0.4278901072232345,
+      "difference_ci95": [
+        0.3330115122271744,
+        0.5245195256802181
+      ]
+    },
+    "area_ratio": {
+      "model": 1.4739369779802582,
+      "prior": 4.837661351556568,
+      "difference": -3.3637243735763094,
+      "difference_ci95": [
+        -4.62181033542815,
+        -2.524524977244452
+      ]
+    },
+    "sections": {
+      "heldout": 19,
+      "opened_with_model": 18,
+      "with_salt": 16,
+      "opened_without_salt": 2,
+      "salt_sections_not_opened": 0
+    },
+    "monitor": {
+      "calibration_half": {
+        "n_reference": 49,
+        "false_alarm_heldout": {
+          "10": 0.004,
+          "25": 0.022
+        },
+        "alarm_tgs": {
+          "25": 0.286,
+          "50": 0.466
+        }
+      },
+      "all_labelled": {
+        "n_reference": 104,
+        "false_alarm_heldout": {
+          "10": 0.0,
+          "25": 0.0
+        },
+        "alarm_tgs": {
+          "25": 0.294,
+          "50": 0.692
+        }
+      }
+    }
+  },
+  "draw2": {
+    "thresholds": {
+      "model": 0.05799999999999994,
+      "prior": 0.0
+    },
+    "precision": {
+      "model": 0.4126763387797095,
+      "prior": 0.115987548828125,
+      "difference": 0.2966887899515845,
+      "difference_ci95": [
+        0.23173060854590502,
+        0.378636707525322
+      ]
+    },
+    "area_ratio": {
+      "model": 2.125251270825221,
+      "prior": 6.03513055558479,
+      "difference": -3.9098792847595694,
+      "difference_ci95": [
+        -5.058348410555737,
+        -3.2139358612723328
+      ]
+    },
+    "sections": {
+      "heldout": 17,
+      "opened_with_model": 17,
+      "with_salt": 14,
+      "opened_without_salt": 3,
+      "salt_sections_not_opened": 0
+    },
+    "monitor": {
+      "calibration_half": {
+        "n_reference": 56,
+        "false_alarm_heldout": {
+          "10": 0.012,
+          "25": 0.004
+        },
+        "alarm_tgs": {
+          "25": 0.552,
+          "50": 0.852
+        }
+      },
+      "all_labelled": {
+        "n_reference": 105,
+        "false_alarm_heldout": {
+          "10": 0.004,
+          "25": 0.0
+        },
+        "alarm_tgs": {
+          "25": 0.506,
+          "50": 0.948
+        }
+      }
+    }
+  },
+  "draw3": {
+    "thresholds": {
+      "model": 0.015000000000000013,
+      "prior": 0.017000000000000015
+    },
+    "precision": {
+      "model": 0.3662787761049053,
+      "prior": 0.1671083815849228,
+      "difference": 0.19917039451998247,
+      "difference_ci95": [
+        0.1484828930137808,
+        0.2513645156479956
+      ]
+    },
+    "area_ratio": {
+      "model": 2.644577356692955,
+      "prior": 5.447096808341714,
+      "difference": -2.8025194516487586,
+      "difference_ci95": [
+        -4.3265299253676,
+        -1.8578641805937384
+      ]
+    },
+    "sections": {
+      "heldout": 18,
+      "opened_with_model": 18,
+      "with_salt": 16,
+      "opened_without_salt": 2,
+      "salt_sections_not_opened": 0
+    },
+    "monitor": {
+      "calibration_half": {
+        "n_reference": 47,
+        "false_alarm_heldout": {
+          "10": 0.004,
+          "25": 0.0
+        },
+        "alarm_tgs": {
+          "25": 0.052,
+          "50": 0.104
+        }
+      },
+      "all_labelled": {
+        "n_reference": 100,
+        "false_alarm_heldout": {
+          "10": 0.004,
+          "25": 0.0
+        },
+        "alarm_tgs": {
+          "25": 0.416,
+          "50": 0.758
+        }
+      }
+    }
+  },
+  "draw4": {
+    "thresholds": {
+      "model": 0.02400000000000002,
+      "prior": 0.0040000000000000036
+    },
+    "precision": {
+      "model": 0.3675557923771314,
+      "prior": 0.17743735599078342,
+      "difference": 0.19011843638634796,
+      "difference_ci95": [
+        0.13593058478137968,
+        0.24910919783055427
+      ]
+    },
+    "area_ratio": {
+      "model": 2.6041942251468146,
+      "prior": 4.778686798048649,
+      "difference": -2.1744925729018343,
+      "difference_ci95": [
+        -3.109006124932819,
+        -1.5182672049639891
+      ]
+    },
+    "sections": {
+      "heldout": 20,
+      "opened_with_model": 20,
+      "with_salt": 18,
+      "opened_without_salt": 2,
+      "salt_sections_not_opened": 0
+    },
+    "monitor": {
+      "calibration_half": {
+        "n_reference": 43,
+        "false_alarm_heldout": {
+          "10": 0.0,
+          "25": 0.0
+        },
+        "alarm_tgs": {
+          "25": 0.142,
+          "50": 0.278
+        }
+      },
+      "all_labelled": {
+        "n_reference": 101,
+        "false_alarm_heldout": {
+          "10": 0.03,
+          "25": 0.054
+        },
+        "alarm_tgs": {
+          "25": 0.53,
+          "50": 0.926
+        }
+      }
+    }
+  },
+  "draw5": {
+    "thresholds": {
+      "model": 0.04499999999999993,
+      "prior": 0.01200000000000001
+    },
+    "precision": {
+      "model": 0.41921240295368656,
+      "prior": 0.17885667099848387,
+      "difference": 0.24035573195520268,
+      "difference_ci95": [
+        0.1604318570818269,
+        0.3256055108679172
+      ]
+    },
+    "area_ratio": {
+      "model": 2.215406749856596,
+      "prior": 5.001175441731003,
+      "difference": -2.7857686918744067,
+      "difference_ci95": [
+        -3.955029034787775,
+        -1.933494075803917
+      ]
+    },
+    "sections": {
+      "heldout": 22,
+      "opened_with_model": 22,
+      "with_salt": 17,
+      "opened_without_salt": 5,
+      "salt_sections_not_opened": 0
+    },
+    "monitor": {
+      "calibration_half": {
+        "n_reference": 54,
+        "false_alarm_heldout": {
+          "10": 0.0,
+          "25": 0.0
+        },
+        "alarm_tgs": {
+          "25": 0.19,
+          "50": 0.456
+        }
+      },
+      "all_labelled": {
+        "n_reference": 100,
+        "false_alarm_heldout": {
+          "10": 0.0,
+          "25": 0.0
+        },
+        "alarm_tgs": {
+          "25": 0.438,
+          "50": 0.774
+        }
+      }
+    }
+  },
+  "draw6": {
+    "thresholds": {
+      "model": 0.031000000000000028,
+      "prior": 0.04299999999999993
+    },
+    "precision": {
+      "model": 0.3369308806453584,
+      "prior": 0.21640357448630138,
+      "difference": 0.12052730615905705,
+      "difference_ci95": [
+        0.05855384912670143,
+        0.2146407892565715
+      ]
+    },
+    "area_ratio": {
+      "model": 2.8308536482190987,
+      "prior": 4.176990294782388,
+      "difference": -1.3461366465632891,
+      "difference_ci95": [
+        -2.8564190949172175,
+        -0.4572750763232101
+      ]
+    },
+    "sections": {
+      "heldout": 13,
+      "opened_with_model": 13,
+      "with_salt": 12,
+      "opened_without_salt": 1,
+      "salt_sections_not_opened": 0
+    },
+    "monitor": {
+      "calibration_half": {
+        "n_reference": 53,
+        "false_alarm_heldout": {
+          "10": 0.058,
+          "25": 0.27
+        },
+        "alarm_tgs": {
+          "25": 0.898,
+          "50": 1.0
+        }
+      },
+      "all_labelled": {
+        "n_reference": 106,
+        "false_alarm_heldout": {
+          "10": 0.07,
+          "25": 0.078
+        },
+        "alarm_tgs": {
+          "25": 0.792,
+          "50": 0.972
+        }
+      }
+    }
+  },
+  "draw7": {
+    "thresholds": {
+      "model": 0.15600000000000003,
+      "prior": 0.017000000000000015
+    },
+    "precision": {
+      "model": 0.4753264017471395,
+      "prior": 0.15592014893001735,
+      "difference": 0.3194062528171222,
+      "difference_ci95": [
+        0.21545523051347884,
+        0.42451941898491663
+      ]
+    },
+    "area_ratio": {
+      "model": 1.795365191603636,
+      "prior": 5.426840930825629,
+      "difference": -3.6314757392219934,
+      "difference_ci95": [
+        -4.777269228561079,
+        -2.9054835870271196
+      ]
+    },
+    "sections": {
+      "heldout": 20,
+      "opened_with_model": 18,
+      "with_salt": 17,
+      "opened_without_salt": 1,
+      "salt_sections_not_opened": 0
+    },
+    "monitor": {
+      "calibration_half": {
+        "n_reference": 50,
+        "false_alarm_heldout": {
+          "10": 0.0,
+          "25": 0.0
+        },
+        "alarm_tgs": {
+          "25": 0.252,
+          "50": 0.478
+        }
+      },
+      "all_labelled": {
+        "n_reference": 101,
+        "false_alarm_heldout": {
+          "10": 0.018,
+          "25": 0.016
+        },
+        "alarm_tgs": {
+          "25": 0.362,
+          "50": 0.688
+        }
+      }
+    }
+  },
+  "draw8": {
+    "thresholds": {
+      "model": 0.052999999999999936,
+      "prior": 0.010000000000000009
+    },
+    "precision": {
+      "model": 0.463891029375834,
+      "prior": 0.1937264052013423,
+      "difference": 0.2701646241744917,
+      "difference_ci95": [
+        0.17450666806706308,
+        0.39058824463286274
+      ]
+    },
+    "area_ratio": {
+      "model": 1.9293152474638795,
+      "prior": 4.75130648632032,
+      "difference": -2.82199123885644,
+      "difference_ci95": [
+        -4.0974656039924,
+        -2.0651089582950735
+      ]
+    },
+    "sections": {
+      "heldout": 19,
+      "opened_with_model": 19,
+      "with_salt": 16,
+      "opened_without_salt": 3,
+      "salt_sections_not_opened": 0
+    },
+    "monitor": {
+      "calibration_half": {
+        "n_reference": 47,
+        "false_alarm_heldout": {
+          "10": 0.0,
+          "25": 0.0
+        },
+        "alarm_tgs": {
+          "25": 0.158,
+          "50": 0.286
+        }
+      },
+      "all_labelled": {
+        "n_reference": 103,
+        "false_alarm_heldout": {
+          "10": 0.012,
+          "25": 0.002
+        },
+        "alarm_tgs": {
+          "25": 0.568,
+          "50": 0.918
+        }
+      }
+    }
+  },
+  "draw9": {
+    "thresholds": {
+      "model": 0.07699999999999996,
+      "prior": 0.015000000000000013
+    },
+    "precision": {
+      "model": 0.5201559777296103,
+      "prior": 0.17144821699544766,
+      "difference": 0.34870776073416265,
+      "difference_ci95": [
+        0.24914231984224583,
+        0.47232701774547786
+      ]
+    },
+    "area_ratio": {
+      "model": 1.776626429855582,
+      "prior": 5.071497718157931,
+      "difference": -3.294871288302349,
+      "difference_ci95": [
+        -4.5696319770730085,
+        -2.4789512210222906
+      ]
+    },
+    "sections": {
+      "heldout": 20,
+      "opened_with_model": 19,
+      "with_salt": 16,
+      "opened_without_salt": 3,
+      "salt_sections_not_opened": 0
+    },
+    "monitor": {
+      "calibration_half": {
+        "n_reference": 46,
+        "false_alarm_heldout": {
+          "10": 0.114,
+          "25": 0.244
+        },
+        "alarm_tgs": {
+          "25": 0.158,
+          "50": 0.276
+        }
+      },
+      "all_labelled": {
+        "n_reference": 101,
+        "false_alarm_heldout": {
+          "10": 0.002,
+          "25": 0.002
+        },
+        "alarm_tgs": {
+          "25": 0.358,
+          "50": 0.728
+        }
+      }
+    }
+  },
+  "definitions": "Further CPU analyses (monitor partitions, F3 after adaptation, boundary misses, AUROC intervals, near-duplicates, interpreter effort). Cached outputs only.\n\nParts (python e54_cpu_checks2.py <part>; each writes results/cpu_checks2_<part>.json):\n  partitions clean-protocol monitor over 100 random partitions of the 700 clean calibration + test tiles\n         into a 300-tile reference and a 400-tile pool (statistics from e48's cache, unshifted):\n         per partition the false-alarm rate on 500 batches of 50 and the two-in-a-row alarm rate on\n         200 surveys of 20 batches; spread over partitions (2.5 / 50 / 97.5 percentiles)\n  f3     from the e34 re-run per-tile outputs (K = 100, three draws):\n           model vs image-blind depth prior (e38 construction) at each one's RCPS alpha 0.10\n               threshold on held-out tiles: precision and predicted-over-true area, difference with a\n               95% percentile interval from 2000 bootstrap resamples of held-out sections\n           held-out sections with at least one tile carrying predicted salt at the renewed threshold\n               (sections an interpreter opens) vs all held-out sections (no model), and the share of\n               salt-bearing sections among them\n           monitor after adaptation (four statistics, KS, Bonferroni, 0.01, as e34) with the\n               calibration half as reference vs all labelled tiles (fine-tune + calibration) as\n               reference: false alarms on 500 random held-out batches (n = 10, 25) and alarm rate on\n               500 batches of TGS test tiles (n = 25, 50)\n  boundary missed salt at the certified threshold split into boundary band (salt pixels within 5 px of\n         the true boundary) and interior, original (0.215) and clean (0.107) protocols\n  auroc_ci error-detection AUROC with a 95% percentile interval over 1000 image-bootstrap resamples, same\n         seeded pixel subsample as e05 (analysis model v2_mtl_long), for every row of Table 3\n  duplicates nearest-neighbour similarity of each TGS test image to the training images (Pearson correlation\n         of the 101 x 101 grey images): share of test images with r >= 0.95 / 0.99 to some training image\n  effort interpreter effort model and monitor break-even (pure arithmetic from stated counts)\n"
+}

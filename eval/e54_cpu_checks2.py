@@ -32,7 +32,7 @@ import numpy as np
 
 from common import ROOT, cache_dir, cached_members, sigmoid, write_json
 
-TILE_DIR = os.path.join(cache_dir('v2_mtl_cnaug_long'), 'f3_blocked_tiles')
+TILE_DIR = os.environ.get('F3_TILE_DIR', os.path.join(cache_dir('v2_mtl_cnaug_long'), 'f3_blocked_tiles'))
 ALPHA = 0.10
 
 
@@ -97,7 +97,7 @@ def part_f3():
         return a / B
 
     out = {}
-    for r in (0, 1, 2):
+    for r in range(int(os.environ.get('F3_N_DRAWS', 3))):
         d = np.load(os.path.join(TILE_DIR, f'P_K100_draw{r}.npz'))
         p = d['p'].astype(np.float32); ft, cal, held = d['ft'], d['cal'], d['held']
         cs = cal[salt[cal]]
@@ -265,4 +265,4 @@ if __name__ == '__main__':
     res = {'partitions': part_partitions, 'f3': part_f3, 'boundary': part_boundary, 'auroc_ci': part_auroc_ci, 'duplicates': part_duplicates,
            'effort': part_effort}[part]()
     res['definitions'] = __doc__
-    write_json(res, f'cpu_checks2_{part}.json')
+    write_json(res, f'cpu_checks2_{part}' + os.environ.get('F3_OUT_SUFFIX', '') + '.json')
