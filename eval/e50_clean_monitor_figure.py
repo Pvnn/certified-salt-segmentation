@@ -14,7 +14,7 @@ import matplotlib.pyplot as plt
 
 from common import RESULTS_DIR, ROOT
 
-GROUPS = [('e07 perturbation', 'artifacts (e07)', '#555555', 's'),
+GROUPS = [('e07 perturbation', 'artifacts', '#555555', 's'),
           ('e10 coherent sweep', 'coherent sweep', '#2a78d6', 'o'),
           ('held-out coherent (outside augmentation range)', 'held-out coherent', '#8fb8ea', '^'),
           ('band-limited noise (new)', 'band-limited noise', '#eb6834', 'D')]

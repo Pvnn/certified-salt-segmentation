@@ -94,7 +94,7 @@ def section_axes(ax, x0, x1, y0, y1, title, show_y, show_x):
     if show_x:
         ax.set_xlabel('crossline (trace index)')
     if show_y:
-        ax.set_ylabel('time sample')
+        ax.set_ylabel('depth sample')
     else:
         ax.set_yticklabels([])
     for s in ax.spines.values():
