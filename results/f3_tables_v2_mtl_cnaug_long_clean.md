@@ -25,14 +25,14 @@ $K = 100$, fine-tuned, CRC & 0.127--0.316 & 0.025--0.134 & 21\%--36\% & 0.54--0.
 % K = 80 monitor after adaptation (calibration-half reference): F3 false alarms n=25 0.000--0.902, TGS detection n=50 0.27--1.00
 % K = 100 monitor after adaptation (calibration-half reference): F3 false alarms n=25 0.000--0.256, TGS detection n=50 0.09--1.00
 % protocol T (training-volume labels), K = 100:
-Training volume, $K = 100$, fine-tuned, RCPS & 0.008--0.249 & 0.003--0.118 & 0\%--1\% & 0.20--0.47 & 1.7--4.0 & 0.008--0.366 & 0.780--0.790 \\
+Training volume, $K = 100$, fine-tuned, RCPS & 0.008--0.249 & 0.003--0.118 & 0\%--87\% & 0.20--0.47 & 1.7--4.0 & 0.008--0.366 & 0.780--0.790 \\
 %   median missed 0.044, draws above alpha 1 of 10, median precision 0.34, n = 10
-Training volume, $K = 100$, fine-tuned, CRC & 0.060--0.401 & 0.022--0.330 & 20\%--42\% & 0.29--0.57 & 1.0--2.8 & 0.074--0.452 & 0.780--0.790 \\
+Training volume, $K = 100$, fine-tuned, CRC & 0.060--0.401 & 0.022--0.330 & 0\%--100\% & 0.29--0.57 & 1.0--2.8 & 0.074--0.452 & 0.780--0.790 \\
 %   median missed 0.182, draws above alpha 7 of 10, median precision 0.46, n = 10
 % protocol T (training-volume labels), K = 164:
-Training volume, $K = 164$, fine-tuned, RCPS & 0.044--0.223 & 0.033--0.087 & 0\%--8\% & 0.33--0.50 & 1.7--2.4 & 0.035--0.341 & 0.782--0.795 \\
+Training volume, $K = 164$, fine-tuned, RCPS & 0.044--0.223 & 0.033--0.087 & 0\%--26\% & 0.33--0.50 & 1.7--2.4 & 0.035--0.341 & 0.782--0.795 \\
 %   median missed 0.059, draws above alpha 0 of 10, median precision 0.39, n = 10
-Training volume, $K = 164$, fine-tuned, CRC & 0.172--0.378 & 0.123--0.252 & 30\%--45\% & 0.42--0.57 & 1.2--1.7 & 0.301--0.418 & 0.782--0.795 \\
+Training volume, $K = 164$, fine-tuned, CRC & 0.172--0.378 & 0.123--0.252 & 80\%--100\% & 0.42--0.57 & 1.2--1.7 & 0.301--0.418 & 0.782--0.795 \\
 %   median missed 0.191, draws above alpha 10 of 10, median precision 0.50, n = 10
 ## e38 depth prior (f3_depth_baseline_10draws), paired with e34 by draw
 % P, K = 80: prior RCPS missed 0.000--0.237 (above alpha 1 of 10), precision 0.11--0.27, area 3.3--6.4, trivial threshold in 6 of 10

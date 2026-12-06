@@ -144,7 +144,7 @@ def e34(out, s, name, e38name):
         for m in ('rcps', 'crc'):
             table_row(out, f'Training volume, $K = {K}$, fine-tuned, {m.upper()}', T[K],
                       f'finetuned_train_volume_thresholds_on_eval/{m}_0.1',
-                      rs=f'resplits/finetuned/eval_volumes/0.1/{m}/share_splits_above_alpha')
+                      rs=f'resplits/finetuned/train_volume/0.1/{m}/share_splits_above_alpha')
     dp = load(f'{e38name}_{s}.json')
     if dp is None:
         return out(f'e38 ({e38name}): missing')
