@@ -119,7 +119,7 @@ def main():
     ax.set_ylabel('Error rate')
     ax2 = ax.twinx()
     ax2.plot(x, [r['mc_mi'] for r in rows], 'o-', color='#eb6834', label=f'MC dropout MI (T={T})')
-    ax2.plot(x, [r['ens_mi'] for r in rows], 's-', color='#2a78d6', label=f'Ensemble MI (K={len(members)})')
+    ax2.plot(x, [r['ens_mi'] for r in rows], 's-', color='#2a78d6', label=f'Ensemble MI (N={len(members)})')
     ax2.set_ylabel('Mean MI (bits)')
     h1, l1 = ax.get_legend_handles_labels()
     h2, l2 = ax2.get_legend_handles_labels()

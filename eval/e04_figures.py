@@ -22,7 +22,7 @@ SET = 'legacy'
 INK, INK2, GRID = '#0b0b0b', '#52514e', '#e4e3df'
 SERIES = {'uncalibrated': ('#2a78d6', 'o'), 'temperature': ('#eb6834', 's'),
           'platt': ('#1baf7a', '^'), 'vector': ('#eda100', 'D')}
-REGIME_LABEL = {'deterministic': 'Deterministic', 'mc_dropout': 'MC dropout (T=30)',
+REGIME_LABEL = {'deterministic': 'Single model', 'mc_dropout': 'MC dropout (T=30)',
                 'ensemble': 'Deep ensemble (N=3)'}
 
 plt.rcParams.update({'font.family': 'serif', 'font.size': 9, 'axes.edgecolor': INK2,

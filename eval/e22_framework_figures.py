@@ -102,7 +102,7 @@ def fusion(set_name, out_dir):
         ax.plot(a, y, '-o', color=COLOR['deterministic'], ms=3.5)
         ax.axvline(sel, color=MUTED, lw=1, ls='--')
         ax.axvline(1.0, color=MUTED, lw=1, ls=':')
-        ax.set_xlabel('Fusion weight α (1 = network only)')
+        ax.set_xlabel(r'Fusion weight $\alpha_f$ (1 = network only)')
         ax.set_ylabel(lab)
         ax.set_ylim(*lim)
         ax.text(-0.22, 1.02, f'({tag})', transform=ax.transAxes, fontsize=8, va='bottom', color=INK)
